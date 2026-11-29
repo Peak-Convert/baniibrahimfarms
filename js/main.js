@@ -76,6 +76,9 @@ const T = {
     svc8_name:    "Premium Lamb Cuts",
     svc8_desc:    "Local lamb cuts from Malaysia's largest established lamb farm in Desaru. Less than 1 month from slaughter, with no gamey smell. Mutton Rack, Shoulder, Shabu Shabu, Meatballs, Sausages and more. Halal. Self-collect JB or delivery within Johor.",
     svc8_link:    "View Lamb Cuts",
+    svc9_name:    "ELIXIR Natural Health Tonic",
+    svc9_desc:    "A halal herbal wellness tonic made from 5 pure ingredients: Bentong Ginger, Yemeni Honey, Garlic, Lemon and Apple Cider Vinegar. Supports digestion, energy, immunity and more. No preservatives.",
+    svc9_link:    "Learn More",
 
     // WHY
     why_label:    "Why Choose Us",
@@ -248,6 +251,9 @@ const T = {
     svc8_name:    "Potongan Daging Biri-Biri Premium",
     svc8_desc:    "Daging biri-biri tempatan, kurang 1 bulan dari sembelih dan tidak berbau hamis. Mutton Rack, Shoulder, Shabu Shabu, Meatballs, Sausages dan lain-lain. Halal. Ambil di JB atau penghantaran dalam Johor.",
     svc8_link:    "Lihat Potongan Daging",
+    svc9_name:    "ELIXIR Tonik Kesihatan Semulajadi",
+    svc9_desc:    "Tonik herba halal dibuat daripada 5 bahan tulen: Halia Bentong, Madu Yaman, Bawang Putih, Lemon dan Cuka Epal. Membantu penghadaman, tenaga, imuniti dan lebih lagi. Tiada bahan pengawet.",
+    svc9_link:    "Ketahui Lebih Lanjut",
 
     // WHY
     why_label:    "Kenapa Pilih Kami",
