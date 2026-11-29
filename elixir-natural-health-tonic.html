@@ -238,6 +238,10 @@
       line-height: 1.6;
       margin-bottom: 16px;
     }
+    /* Override subpage.css steps-grid (default is repeat(5,1fr) — only 3 cards here) */
+    .steps-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
     @media (max-width: 600px) {
       .ingredient-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
       .ingredient-card { padding: 20px 14px; }
@@ -247,6 +251,8 @@
       .testi-grid { grid-template-columns: 1fr; }
       .usage-steps { grid-template-columns: 1fr; }
       .order-options { grid-template-columns: 1fr; }
+      .steps-grid { grid-template-columns: 1fr; }
+      .steps-grid .step-card:last-child { grid-column: auto; max-width: none; margin: 0; }
     }
   </style>
 
