@@ -138,24 +138,13 @@
 
 <!-- SUCCESS CONTENT -->
 <div class="success-wrapper">
-  <div class="success-card">
+  <div class="success-card" id="statusCard">
 
-    <div class="success-check" aria-hidden="true">&#10003;</div>
-
-    <h1 class="success-heading">Order Received. Thank You.</h1>
-
-    <p class="success-subtext">
-      Your payment has been confirmed. We will prepare your order and contact you on WhatsApp to arrange collection or delivery.<br><br>
-      For any questions, WhatsApp us at
-      <a href="https://wa.me/60132481071" target="_blank" rel="noopener">+60 13-248 1071</a>.
-    </p>
-
-    <div class="success-actions">
-      <a href="/" class="btn btn-green">Back to Home</a>
-      <a href="https://wa.me/60132481071?text=Hello%2C%20I%20just%20placed%20an%20order%20on%20Bani%20Ibrahim%20Farms."
-         target="_blank" rel="noopener"
-         class="btn btn-outline" style="color:var(--green);border-color:var(--green);">WhatsApp Us</a>
-    </div>
+    <!-- filled by JS based on status_id param -->
+    <div class="success-check" id="statusIcon" aria-hidden="true">&#10003;</div>
+    <h1 class="success-heading" id="statusHeading"></h1>
+    <p class="success-subtext" id="statusBody"></p>
+    <div class="success-actions" id="statusActions"></div>
 
   </div>
 </div>
@@ -192,6 +181,7 @@
 <a href="https://wa.me/60132481071" class="wa-float" aria-label="WhatsApp Us" target="_blank" rel="noopener">💬</a>
 
 <script>
+// ── NAVBAR ──
 const navbar = document.querySelector('.navbar');
 window.addEventListener('scroll', () => {
   navbar.classList.toggle('scrolled', window.scrollY > 40);
@@ -202,6 +192,55 @@ hamburger?.addEventListener('click', () => mobileNav.classList.toggle('open'));
 document.querySelectorAll('.nav-mobile a').forEach(a => {
   a.addEventListener('click', () => mobileNav.classList.remove('open'));
 });
+
+// ── PAYMENT STATUS ──
+// ToyyibPay appends ?status_id=1 (success), 2 (pending), 3 (failed/cancelled)
+const params   = new URLSearchParams(window.location.search);
+const statusId = params.get('status_id');
+
+const icon    = document.getElementById('statusIcon');
+const heading = document.getElementById('statusHeading');
+const body    = document.getElementById('statusBody');
+const actions = document.getElementById('statusActions');
+
+const waUrl = "https://wa.me/60132481071?text=Hello%2C%20I%20just%20placed%20an%20order%20on%20Bani%20Ibrahim%20Farms.";
+
+if (statusId === '1') {
+  // SUCCESS
+  icon.textContent    = '✓';
+  icon.style.background = 'rgba(27,67,50,0.08)';
+  icon.style.color      = 'var(--green)';
+  heading.textContent = 'Payment Confirmed. Thank You.';
+  body.innerHTML      = 'Your order is confirmed. We will prepare it and contact you to arrange collection or delivery.<br><br>Questions? WhatsApp us at <a href="https://wa.me/60132481071" target="_blank" rel="noopener">+60 13-248 1071</a>.';
+  actions.innerHTML   = `
+    <a href="/" class="btn btn-green">Back to Home</a>
+    <a href="${waUrl}" target="_blank" rel="noopener" class="btn btn-outline" style="color:var(--green);border-color:var(--green);">WhatsApp Us</a>
+  `;
+
+} else if (statusId === '2') {
+  // PENDING
+  icon.textContent    = '⏳';
+  icon.style.background = 'rgba(230,180,0,0.1)';
+  icon.style.color      = '#b8860b';
+  heading.textContent = 'Payment Pending.';
+  body.innerHTML      = 'Your payment is being processed. Once confirmed, we will contact you to arrange your order.<br><br>If you have questions, WhatsApp us at <a href="https://wa.me/60132481071" target="_blank" rel="noopener">+60 13-248 1071</a>.';
+  actions.innerHTML   = `
+    <a href="/" class="btn btn-green">Back to Home</a>
+    <a href="${waUrl}" target="_blank" rel="noopener" class="btn btn-outline" style="color:var(--green);border-color:var(--green);">WhatsApp Us</a>
+  `;
+
+} else {
+  // FAILED, CANCELLED, or no status (direct page visit)
+  icon.textContent    = '✕';
+  icon.style.background = 'rgba(192,57,43,0.08)';
+  icon.style.color      = '#c0392b';
+  heading.textContent = 'Payment Not Completed.';
+  body.innerHTML      = 'Your payment was not completed. No charge was made.<br><br>You can try again or WhatsApp us directly at <a href="https://wa.me/60132481071" target="_blank" rel="noopener">+60 13-248 1071</a> to place your order.';
+  actions.innerHTML   = `
+    <a href="/order" class="btn btn-green">Try Again</a>
+    <a href="${waUrl}" target="_blank" rel="noopener" class="btn btn-outline" style="color:var(--green);border-color:var(--green);">WhatsApp Us</a>
+  `;
+}
 </script>
 
 </body>
