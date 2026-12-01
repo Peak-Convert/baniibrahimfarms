@@ -13,7 +13,7 @@ const ALLOWED_ORIGIN = "https://baniibrahimfarms.com";
 const TOYYIBPAY_API  = "https://toyyibpay.com/index.php/api/createBill";
 const RETURN_URL     = "https://baniibrahimfarms.com/order-success";
 const CALLBACK_URL   = "https://baniibrahimfarms.com/api/order-callback";
-const BILL_NAME      = "BIF Order"; // max 30 chars
+const BILL_NAME_PREFIX = "BIF: "; // max 30 chars total
 
 // ── CORS headers ──
 function corsHeaders(origin) {
@@ -117,6 +117,17 @@ export async function onRequest(context) {
     ? rawDescription.substring(0, 97) + "..."
     : rawDescription;
 
+  // Build compact billName (max 30 chars) — this appears in the merchant notification email
+  // Format: "BIF: Leg x2, Rack x1" or "BIF: Leg x2, +3 items" if too long
+  const shortItems = items.map(item => {
+    const shortName = item.name.replace("Lamb ", "").replace("Minced Beef", "Mince").replace("Shabu-Shabu Beef", "Shabu").replace("Meatball", "Ball");
+    return `${shortName} x${item.qty}`;
+  });
+  let compactSummary = shortItems.join(", ");
+  const billName = (BILL_NAME_PREFIX + compactSummary).length <= 30
+    ? BILL_NAME_PREFIX + compactSummary
+    : (BILL_NAME_PREFIX + shortItems[0] + `, +${items.length - 1} more`).substring(0, 30);
+
   // Amount in SEN (ringgit * 100, integer)
   const billAmount = Math.round(total * 100);
 
@@ -127,7 +138,7 @@ export async function onRequest(context) {
   const formData = new URLSearchParams({
     userSecretKey:          secretKey,
     categoryCode:           categoryCode,
-    billName:               BILL_NAME,
+    billName:               billName,
     billDescription:        billDescription,
     billPriceSetting:       "1",          // fixed price
     billPayorInfo:          "1",          // collect payer info
@@ -142,7 +153,7 @@ export async function onRequest(context) {
     billSplitPaymentArgs:   "",
     billPaymentChannel:     "0",          // all channels
     billContentEmail:       "Thank you for your order from Bani Ibrahim Farms. We will contact you to arrange collection or delivery.",
-    billChargeToCustomer:   "0"           // fees absorbed by merchant
+    billChargeToCustomer:   "1"           // 1 = merchant absorbs fee (0 = charge to customer)
   });
 
   // Call ToyyibPay API
