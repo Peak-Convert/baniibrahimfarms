@@ -151,7 +151,8 @@ export async function onRequest(context) {
     billPhone:              phone.trim(),
     billSplitPayment:       "0",
     billSplitPaymentArgs:   "",
-    billPaymentChannel:     "0",          // all channels
+    billPaymentChannel:     "2",          // 0=FPX only, 1=card only, 2=FPX+card
+    enableDuitNowQR:        "1",          // enable DuitNow QR (account must have it activated)
     billContentEmail:       "Thank you for your order from Bani Ibrahim Farms. We will contact you to arrange collection or delivery.",
     billChargeToCustomer:   "1"           // 1 = merchant absorbs fee (0 = charge to customer)
   });
