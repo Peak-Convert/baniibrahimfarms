@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Lamb Cuts Online | Bani Ibrahim Farms | Halal Lamb JB</title>
+  <meta name="description" content="Order fresh halal lamb cuts online. Under 1 month from slaughter. Self-collect in JB or Johor delivery. Secure payment via FPX and credit/debit card.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://baniibrahimfarms.com/order">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Order Lamb Cuts Online | Bani Ibrahim Farms">
+  <meta property="og:description" content="Fresh halal lamb. Under 1 month from slaughter. Order now, pay securely via FPX or credit card.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://baniibrahimfarms.com/order">
+  <meta property="og:locale" content="en_MY">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/subpage.css">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+
+  <style>
+    /* ── ORDER PAGE LAYOUT ── */
+    .order-layout {
+      display: grid;
+      grid-template-columns: 1fr 380px;
+      gap: 32px;
+      align-items: start;
+      margin-top: 40px;
+    }
+
+    /* ── PROMO BANNER ── */
+    .promo-banner {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #c0392b;
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 6px;
+      margin-bottom: 28px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .promo-banner-badge {
+      background: rgba(255,255,255,0.2);
+      padding: 3px 8px;
+      border-radius: 3px;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* ── PRODUCT GRID ── */
+    .order-product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .order-product-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      transition: box-shadow 0.2s, transform 0.2s;
+    }
+    .order-product-card:hover {
+      box-shadow: 0 6px 20px rgba(0,0,0,0.09);
+      transform: translateY(-2px);
+    }
+    .order-product-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: contain;
+      background: #0d0d0d;
+      display: block;
+    }
+    .order-product-body {
+      padding: 14px 16px 16px;
+    }
+    .order-product-name {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--green);
+      margin-bottom: 4px;
+      font-family: 'Playfair Display', serif;
+    }
+    .order-product-weight {
+      font-size: 12px;
+      color: var(--text-light);
+      margin-bottom: 8px;
+    }
+    .order-product-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      margin-bottom: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+    .order-product-price {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--green);
+      line-height: 1;
+    }
+    .order-product-price-unit {
+      font-size: 11px;
+      color: var(--text-light);
+    }
+    .price-badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      background: #c0392b;
+      color: #fff;
+      padding: 2px 7px;
+      border-radius: 3px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* ── QTY CONTROLS ── */
+    .qty-control {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+      width: fit-content;
+    }
+    .qty-btn {
+      width: 36px;
+      height: 36px;
+      background: var(--cream);
+      border: none;
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--green);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.15s;
+      flex-shrink: 0;
+      font-family: 'Inter', sans-serif;
+      line-height: 1;
+    }
+    .qty-btn:hover { background: var(--border); }
+    .qty-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+    .qty-display {
+      width: 40px;
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      background: var(--white);
+      border-left: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    /* ── ORDER SUMMARY (sticky panel) ── */
+    .order-summary-panel {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 24px;
+      position: sticky;
+      top: 88px;
+    }
+    .order-summary-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      color: var(--green);
+      font-weight: 700;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .summary-items-list {
+      min-height: 48px;
+      margin-bottom: 16px;
+    }
+    .summary-empty {
+      font-size: 14px;
+      color: var(--text-light);
+      text-align: center;
+      padding: 16px 0;
+      font-style: italic;
+    }
+    .summary-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 14px;
+      color: var(--text);
+      padding: 6px 0;
+      border-bottom: 1px solid #f0f0eb;
+    }
+    .summary-item-name {
+      flex: 1;
+      font-weight: 500;
+    }
+    .summary-item-qty {
+      font-size: 12px;
+      color: var(--text-light);
+      white-space: nowrap;
+    }
+    .summary-item-total {
+      font-weight: 600;
+      white-space: nowrap;
+      color: var(--green);
+    }
+    .summary-subtotal-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      color: var(--text-light);
+      padding: 10px 0 6px;
+    }
+    .summary-delivery-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      color: var(--text-light);
+      padding: 4px 0 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .summary-total-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--green);
+      padding: 14px 0 0;
+    }
+
+    /* ── DELIVERY TOGGLE ── */
+    .delivery-toggle {
+      margin: 20px 0 0;
+      padding: 16px 0 0;
+      border-top: 1px solid var(--border);
+    }
+    .delivery-toggle-label {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-light);
+      margin-bottom: 10px;
+    }
+    .delivery-option {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      cursor: pointer;
+      margin-bottom: 8px;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .delivery-option:hover { border-color: var(--green); }
+    .delivery-option input[type="radio"] {
+      margin-top: 2px;
+      accent-color: var(--green);
+      flex-shrink: 0;
+    }
+    .delivery-option.selected {
+      border-color: var(--green);
+      background: rgba(27,67,50,0.04);
+    }
+    .delivery-option-text { flex: 1; }
+    .delivery-option-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+      display: block;
+      margin-bottom: 2px;
+    }
+    .delivery-option-desc {
+      font-size: 12px;
+      color: var(--text-light);
+    }
+    .delivery-option-price {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--green);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* ── CUSTOMER FORM ── */
+    .customer-form {
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+    .customer-form-label {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-light);
+      margin-bottom: 12px;
+    }
+    .form-field {
+      margin-bottom: 12px;
+    }
+    .form-field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 5px;
+    }
+    .form-field input,
+    .form-field textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 14px;
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background: var(--white);
+      transition: border-color 0.15s, box-shadow 0.15s;
+      outline: none;
+    }
+    .form-field input:focus,
+    .form-field textarea:focus {
+      border-color: var(--green);
+      box-shadow: 0 0 0 3px rgba(27,67,50,0.08);
+    }
+    .form-field textarea {
+      resize: vertical;
+      min-height: 72px;
+    }
+    .address-field { display: none; }
+    .address-field.visible { display: block; }
+    .selfcollect-note {
+      display: none;
+      background: rgba(27,67,50,0.06);
+      border: 1px solid rgba(27,67,50,0.12);
+      border-radius: 6px;
+      padding: 10px 14px;
+      font-size: 13px;
+      color: var(--green);
+      line-height: 1.6;
+      margin-top: 4px;
+    }
+    .selfcollect-note.visible { display: block; }
+
+    /* ── PROCEED BUTTON ── */
+    .proceed-btn {
+      width: 100%;
+      padding: 16px;
+      background: var(--green);
+      color: var(--white);
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 700;
+      font-family: 'Inter', sans-serif;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s;
+      margin-top: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .proceed-btn:hover:not(:disabled) {
+      background: var(--green-light);
+      transform: translateY(-1px);
+    }
+    .proceed-btn:disabled {
+      background: #aaa;
+      cursor: not-allowed;
+      transform: none;
+    }
+    .proceed-btn.loading {
+      background: var(--green-light);
+      cursor: not-allowed;
+    }
+    .payment-note {
+      font-size: 12px;
+      color: var(--text-light);
+      text-align: center;
+      margin-top: 10px;
+      line-height: 1.6;
+    }
+    .payment-error {
+      display: none;
+      background: #fef2f2;
+      border: 1px solid #fca5a5;
+      border-radius: 6px;
+      padding: 10px 14px;
+      font-size: 13px;
+      color: #c0392b;
+      text-align: center;
+      margin-top: 10px;
+    }
+    .payment-error.visible { display: block; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1024px) {
+      .order-layout {
+        grid-template-columns: 1fr 340px;
+      }
+    }
+    @media (max-width: 860px) {
+      .order-layout {
+        grid-template-columns: 1fr;
+      }
+      .order-summary-panel {
+        position: static;
+        order: 2;
+      }
+      .order-products-col { order: 1; }
+    }
+    @media (max-width: 600px) {
+      .order-product-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      .order-summary-panel {
+        padding: 20px 16px;
+      }
+    }
+    @media (min-width: 400px) and (max-width: 599px) {
+      .order-product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo" aria-label="Bani Ibrahim Farms home">
+        <img src="/logo-white.svg" alt="Bani Ibrahim Farms" class="nav-logo-img" width="180" height="56">
+      </a>
+      <ul class="nav-links">
+        <li><a href="/#about">About</a></li>
+        <li><a href="/#services">Services</a></li>
+        <li><a href="/aqiqah-johor">Aqiqah</a></li>
+        <li><a href="/qurban-johor">Qurban</a></li>
+        <li><a href="/#contact">Contact</a></li>
+        <li>
+          <a href="https://wa.me/60132481071?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20Bani%20Ibrahim%20Farms."
+             target="_blank" rel="noopener"
+             class="btn btn-primary" style="padding:11px 18px;font-size:14px;">WhatsApp Us</a>
+        </li>
+      </ul>
+      <button class="nav-hamburger" aria-label="Open mobile menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="nav-mobile">
+    <a href="/#about">About</a>
+    <a href="/#services">Services</a>
+    <a href="/aqiqah-johor">Aqiqah</a>
+    <a href="/qurban-johor">Qurban</a>
+    <a href="/#contact">Contact</a>
+  </div>
+</nav>
+
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a> <span>›</span> <span>Order</span>
+    </nav>
+    <p class="section-label">Fresh Halal Lamb</p>
+    <h1 class="page-hero-h1">Order Lamb Cuts <span style="color:var(--gold)">Online</span></h1>
+    <p class="page-hero-sub">Fresh halal lamb. Under 1 month from slaughter. Order now, pay securely.</p>
+  </div>
+</section>
+
+
+<!-- ORDER SECTION -->
+<section class="section section-alt">
+  <div class="container">
+
+    <!-- Promo Banner -->
+    <div class="promo-banner" role="note" aria-label="Promotion notice">
+      <span class="promo-banner-badge">Promo</span>
+      Year-End Promo prices valid until 31 Dec 2026. Order before the offer ends.
+    </div>
+
+    <div class="order-layout">
+
+      <!-- LEFT: Product Grid -->
+      <div class="order-products-col">
+        <p class="section-label" style="margin-bottom:16px;">Select your cuts</p>
+
+        <div class="order-product-grid" id="productGrid">
+          <!-- Cards injected by JS -->
+        </div>
+      </div>
+
+      <!-- RIGHT: Order Summary -->
+      <div class="order-summary-panel" id="summaryPanel" aria-label="Order summary">
+        <div class="order-summary-title">Your Order</div>
+
+        <!-- Items List -->
+        <div class="summary-items-list" id="summaryItems">
+          <p class="summary-empty" id="summaryEmpty">No items selected yet.</p>
+        </div>
+
+        <!-- Subtotal -->
+        <div class="summary-subtotal-row">
+          <span>Subtotal</span>
+          <span id="summarySubtotal">RM 0.00</span>
+        </div>
+
+        <!-- Delivery Fee -->
+        <div class="summary-delivery-row">
+          <span>Delivery</span>
+          <span id="summaryDeliveryFee">RM 0.00</span>
+        </div>
+
+        <!-- Total -->
+        <div class="summary-total-row">
+          <span>Total</span>
+          <span id="summaryTotal">RM 0.00</span>
+        </div>
+
+        <!-- Delivery Toggle -->
+        <div class="delivery-toggle">
+          <div class="delivery-toggle-label">Delivery Option</div>
+
+          <label class="delivery-option selected" id="optSelfcollect">
+            <input type="radio" name="delivery" value="selfcollect" checked>
+            <span class="delivery-option-text">
+              <span class="delivery-option-name">Self-Collect in JB</span>
+              <span class="delivery-option-desc">We will confirm collection point via WhatsApp</span>
+            </span>
+            <span class="delivery-option-price">Free</span>
+          </label>
+
+          <label class="delivery-option" id="optDelivery">
+            <input type="radio" name="delivery" value="delivery">
+            <span class="delivery-option-text">
+              <span class="delivery-option-name">JB Delivery</span>
+              <span class="delivery-option-desc">Delivery within Johor Bahru area</span>
+            </span>
+            <span class="delivery-option-price">RM 15.00</span>
+          </label>
+        </div>
+
+        <!-- Self-Collect Note -->
+        <div class="selfcollect-note visible" id="selfcollectNote">
+          We will WhatsApp you to arrange the collection point in JB once your order is confirmed.
+        </div>
+
+        <!-- Customer Form -->
+        <div class="customer-form">
+          <div class="customer-form-label">Your Details</div>
+
+          <div class="form-field">
+            <label for="fieldName">Full Name <span style="color:#c0392b">*</span></label>
+            <input type="text" id="fieldName" name="name" placeholder="e.g. Ahmad bin Ibrahim" autocomplete="name">
+          </div>
+          <div class="form-field">
+            <label for="fieldPhone">Phone Number <span style="color:#c0392b">*</span></label>
+            <input type="tel" id="fieldPhone" name="phone" placeholder="e.g. 0132481071" autocomplete="tel">
+          </div>
+          <div class="form-field">
+            <label for="fieldEmail">Email Address <span style="color:#c0392b">*</span></label>
+            <input type="email" id="fieldEmail" name="email" placeholder="e.g. ahmad@email.com" autocomplete="email">
+          </div>
+          <div class="form-field address-field" id="addressField">
+            <label for="fieldAddress">Delivery Address <span style="color:#c0392b">*</span></label>
+            <textarea id="fieldAddress" name="address" placeholder="Full delivery address including postcode"></textarea>
+          </div>
+        </div>
+
+        <!-- Proceed Button -->
+        <button class="proceed-btn" id="proceedBtn" disabled>
+          Proceed to Payment
+        </button>
+
+        <!-- Payment Error -->
+        <div class="payment-error" id="paymentError" role="alert">
+          Payment setup failed. Please try again or WhatsApp us.
+        </div>
+
+        <!-- Payment Note -->
+        <p class="payment-note">
+          Secure payment via ToyyibPay. FPX (online banking) + credit/debit card accepted.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <img src="/logo-white.svg" alt="Bani Ibrahim Farms" class="footer-logo-img" width="200" height="63">
+        <div class="footer-brand-loc">Gunung Pulai, Johor, Malaysia</div>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/aqiqah-johor">Aqiqah</a>
+        <a href="/qurban-johor">Qurban</a>
+        <a href="/beli-kambing-johor">Beli Kambing</a>
+        <a href="/lawatan-ladang-johor">Lawatan Ladang</a>
+        <a href="/sayur-segar-johor">Sayur Segar</a>
+        <a href="/baja-organik-johor">Baja Organik</a>
+        <a href="/blog/">Blog</a>
+      </nav>
+      <div class="footer-halal">🌙 Halal Certified</div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Bani Ibrahim Farms. All rights reserved.</span>
+      <span>baniibrahimfarms.com</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/60132481071" class="wa-float" aria-label="WhatsApp Us" target="_blank" rel="noopener">💬</a>
+
+<script>
+/* ============================================================
+   ORDER PAGE — Vanilla JS
+   ============================================================ */
+
+// ── PRODUCT DATA ──
+const PRODUCTS = [
+  { id: "lamb-leg",      name: "Lamb Leg",         price: 8.63,  unit: "125g",  img: "/images/products/mutton-legs.jpg" },
+  { id: "lamb-shoulder", name: "Lamb Shoulder",     price: 8.63,  unit: "150g",  img: "/images/products/lamb-shoulder.jpg" },
+  { id: "lamb-mix",      name: "Lamb Mix",          price: 8.63,  unit: "150g",  img: "/images/products/lamb-mix.jpg" },
+  { id: "lamb-rack",     name: "Lamb Rack",         price: 10.35, unit: "100g",  img: "/images/products/mutton-rack.jpg" },
+  { id: "lamb-loin",     name: "Lamb Loin",         price: 11.50, unit: "150g",  img: "/images/products/lamb-loin.jpg" },
+  { id: "lamb-cube",     name: "Lamb Cube",         price: 17.71, unit: "320g",  img: "/images/products/mutton-cubes.jpg" },
+  { id: "meatball",      name: "Meatball",          price: 12.65, unit: "260g",  img: "/images/products/meatballs.jpg" },
+  { id: "minced-beef",   name: "Minced Beef",       price: 17.25, unit: "400g",  img: "/images/products/lamb-mince.jpg" },
+  { id: "shabu-shabu",   name: "Shabu-Shabu Beef",  price: 17.83, unit: "200g",  img: "/images/products/shabu-shabu.jpg" }
+];
+
+// ── CART STATE ──
+const cart = {}; // { productId: quantity }
+PRODUCTS.forEach(p => { cart[p.id] = 0; });
+
+let isDelivery = false;
+const DELIVERY_FEE = 15.00;
+
+// ── HELPERS ──
+function fmt(val) {
+  return "RM " + val.toFixed(2);
+}
+
+function getSubtotal() {
+  return PRODUCTS.reduce((sum, p) => sum + (cart[p.id] * p.price), 0);
+}
+
+function getDeliveryFee() {
+  return isDelivery ? DELIVERY_FEE : 0;
+}
+
+function getTotal() {
+  return getSubtotal() + getDeliveryFee();
+}
+
+function hasItems() {
+  return PRODUCTS.some(p => cart[p.id] > 0);
+}
+
+// ── BUILD PRODUCT CARDS ──
+function buildProductGrid() {
+  const grid = document.getElementById("productGrid");
+  grid.innerHTML = "";
+
+  PRODUCTS.forEach(p => {
+    const card = document.createElement("div");
+    card.className = "order-product-card";
+    card.dataset.id = p.id;
+
+    card.innerHTML = `
+      <img src="${p.img}" alt="${p.name}" loading="lazy" width="400" height="200">
+      <div class="order-product-body">
+        <div class="order-product-name">${p.name}</div>
+        <div class="order-product-weight">${p.unit} per pack</div>
+        <div class="order-product-price-row">
+          <span class="order-product-price">${fmt(p.price)}</span>
+          <span class="order-product-price-unit">/ pack</span>
+          <span class="price-badge">Promo</span>
+        </div>
+        <div class="qty-control" role="group" aria-label="Quantity for ${p.name}">
+          <button class="qty-btn qty-minus" data-id="${p.id}" aria-label="Decrease quantity" disabled>&#8722;</button>
+          <span class="qty-display" id="qty-${p.id}">0</span>
+          <button class="qty-btn qty-plus" data-id="${p.id}" aria-label="Increase quantity">&#43;</button>
+        </div>
+      </div>
+    `;
+
+    grid.appendChild(card);
+  });
+
+  // Attach qty button listeners
+  document.querySelectorAll(".qty-plus").forEach(btn => {
+    btn.addEventListener("click", () => changeQty(btn.dataset.id, 1));
+  });
+  document.querySelectorAll(".qty-minus").forEach(btn => {
+    btn.addEventListener("click", () => changeQty(btn.dataset.id, -1));
+  });
+}
+
+// ── QUANTITY CHANGE ──
+function changeQty(id, delta) {
+  cart[id] = Math.max(0, (cart[id] || 0) + delta);
+  refreshQtyDisplay(id);
+  refreshSummary();
+  validateForm();
+}
+
+function refreshQtyDisplay(id) {
+  const display = document.getElementById("qty-" + id);
+  if (display) display.textContent = cart[id];
+
+  const minusBtn = document.querySelector(`.qty-minus[data-id="${id}"]`);
+  if (minusBtn) minusBtn.disabled = cart[id] === 0;
+}
+
+// ── REFRESH SUMMARY PANEL ──
+function refreshSummary() {
+  const itemsContainer = document.getElementById("summaryItems");
+  const emptyMsg = document.getElementById("summaryEmpty");
+  const subtotalEl = document.getElementById("summarySubtotal");
+  const deliveryFeeEl = document.getElementById("summaryDeliveryFee");
+  const totalEl = document.getElementById("summaryTotal");
+
+  const selectedItems = PRODUCTS.filter(p => cart[p.id] > 0);
+
+  // Remove old item rows (keep the empty message node)
+  const existingRows = itemsContainer.querySelectorAll(".summary-item");
+  existingRows.forEach(r => r.remove());
+
+  if (selectedItems.length === 0) {
+    emptyMsg.style.display = "block";
+  } else {
+    emptyMsg.style.display = "none";
+    selectedItems.forEach(p => {
+      const qty = cart[p.id];
+      const lineTotal = qty * p.price;
+      const row = document.createElement("div");
+      row.className = "summary-item";
+      row.innerHTML = `
+        <span class="summary-item-name">${p.name}</span>
+        <span class="summary-item-qty">x${qty}</span>
+        <span class="summary-item-total">${fmt(lineTotal)}</span>
+      `;
+      itemsContainer.appendChild(row);
+    });
+  }
+
+  subtotalEl.textContent = fmt(getSubtotal());
+  deliveryFeeEl.textContent = isDelivery ? fmt(DELIVERY_FEE) : "Free";
+  totalEl.textContent = fmt(getTotal());
+}
+
+// ── DELIVERY TOGGLE ──
+function setupDeliveryToggle() {
+  const radios = document.querySelectorAll("input[name='delivery']");
+  const addressField = document.getElementById("addressField");
+  const selfcollectNote = document.getElementById("selfcollectNote");
+  const optSelfcollect = document.getElementById("optSelfcollect");
+  const optDelivery = document.getElementById("optDelivery");
+
+  radios.forEach(radio => {
+    radio.addEventListener("change", () => {
+      isDelivery = radio.value === "delivery";
+
+      if (isDelivery) {
+        addressField.classList.add("visible");
+        selfcollectNote.classList.remove("visible");
+        optDelivery.classList.add("selected");
+        optSelfcollect.classList.remove("selected");
+      } else {
+        addressField.classList.remove("visible");
+        selfcollectNote.classList.add("visible");
+        optSelfcollect.classList.add("selected");
+        optDelivery.classList.remove("selected");
+        document.getElementById("fieldAddress").value = "";
+      }
+
+      refreshSummary();
+      validateForm();
+    });
+  });
+}
+
+// ── FORM VALIDATION ──
+function validateForm() {
+  const proceedBtn = document.getElementById("proceedBtn");
+  const name = document.getElementById("fieldName").value.trim();
+  const phone = document.getElementById("fieldPhone").value.trim();
+  const email = document.getElementById("fieldEmail").value.trim();
+  const address = document.getElementById("fieldAddress").value.trim();
+
+  const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  const addressOk = isDelivery ? address.length > 0 : true;
+
+  const valid = hasItems() && name.length > 0 && phone.length > 0 && emailValid && addressOk;
+  proceedBtn.disabled = !valid;
+}
+
+// ── FORM INPUT LISTENERS ──
+function setupFormListeners() {
+  ["fieldName", "fieldPhone", "fieldEmail", "fieldAddress"].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener("input", validateForm);
+  });
+}
+
+// ── PROCEED TO PAYMENT ──
+async function handleProceed() {
+  const proceedBtn = document.getElementById("proceedBtn");
+  const paymentError = document.getElementById("paymentError");
+
+  // Build payload
+  const name = document.getElementById("fieldName").value.trim();
+  const phone = document.getElementById("fieldPhone").value.trim();
+  const email = document.getElementById("fieldEmail").value.trim();
+  const address = document.getElementById("fieldAddress").value.trim();
+
+  const selectedItems = PRODUCTS
+    .filter(p => cart[p.id] > 0)
+    .map(p => ({
+      name: p.name,
+      qty: cart[p.id],
+      price: p.price,
+      subtotal: parseFloat((cart[p.id] * p.price).toFixed(2))
+    }));
+
+  const payload = {
+    name,
+    phone,
+    email,
+    address: isDelivery ? address : "",
+    delivery: isDelivery,
+    deliveryFee: isDelivery ? DELIVERY_FEE : 0,
+    items: selectedItems,
+    total: parseFloat(getTotal().toFixed(2))
+  };
+
+  // Loading state
+  proceedBtn.disabled = true;
+  proceedBtn.classList.add("loading");
+  proceedBtn.textContent = "Processing...";
+  paymentError.classList.remove("visible");
+
+  try {
+    const res = await fetch("/api/create-bill", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    });
+
+    const data = await res.json();
+
+    if (!res.ok || !data.paymentUrl) {
+      throw new Error(data.error || "No payment URL returned");
+    }
+
+    // Redirect to payment
+    window.location.href = data.paymentUrl;
+
+  } catch (err) {
+    console.error("Payment error:", err);
+    paymentError.classList.add("visible");
+    proceedBtn.disabled = false;
+    proceedBtn.classList.remove("loading");
+    proceedBtn.textContent = "Proceed to Payment";
+  }
+}
+
+// ── NAVBAR SCROLL + HAMBURGER ──
+function setupNavbar() {
+  const navbar = document.querySelector(".navbar");
+  window.addEventListener("scroll", () => {
+    navbar.classList.toggle("scrolled", window.scrollY > 40);
+  });
+  const hamburger = document.querySelector(".nav-hamburger");
+  const mobileNav = document.querySelector(".nav-mobile");
+  hamburger?.addEventListener("click", () => mobileNav.classList.toggle("open"));
+  document.querySelectorAll(".nav-mobile a").forEach(a => {
+    a.addEventListener("click", () => mobileNav.classList.remove("open"));
+  });
+}
+
+// ── INIT ──
+function init() {
+  buildProductGrid();
+  refreshSummary();
+  setupDeliveryToggle();
+  setupFormListeners();
+  setupNavbar();
+
+  document.getElementById("proceedBtn").addEventListener("click", handleProceed);
+}
+
+document.addEventListener("DOMContentLoaded", init);
+</script>
+
+</body>
+</html>
