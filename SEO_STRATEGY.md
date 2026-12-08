@@ -20,6 +20,7 @@ Use these when writing any new page, meta or schema. They replace older claims i
 - ✅ Say: sold frozen; less than 1 month from slaughter to customer (vs AU/NZ imports frozen for months); no gamey smell; one of the most affordable prices for its quality
 - ✅ Market framing: "most lamb sold in Singapore and Malaysia is imported" — target both SG and MY (Johor) buyers
 - ❌ Do not say: "never frozen", "fresh"/"segar" for the meat, "slaughtered weekly" (unconfirmed), "every/all lamb is imported", "the only fresh lamb in the market"
+- ❌ Do not say "grass-fed" for the Desaru lamb either (feed not confirmed as grass-only). Use "naturally fed". MS "makan rumput" is OK (eats grass, not grass-only). Updated 2026-12-08.
 
 ---
 
