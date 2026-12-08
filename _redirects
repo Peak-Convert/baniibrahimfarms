@@ -4,3 +4,10 @@ https://www.baniibrahimfarms.com/* https://baniibrahimfarms.com/:splat 301
 # 302 (temporary) so it can be switched back by removing these two lines.
 /order       https://baniibrahimfarms.orderla.co/  302
 /order.html  https://baniibrahimfarms.orderla.co/  302
+
+# ELIXIR product hidden while it is renamed / reformulated. Page files are kept.
+# 302 (temporary): remove these lines to bring the pages back.
+/elixir-natural-health-tonic             /  302
+/elixir-natural-health-tonic.html        /  302
+/elixir-tonik-kesihatan-semulajadi       /  302
+/elixir-tonik-kesihatan-semulajadi.html  /  302
