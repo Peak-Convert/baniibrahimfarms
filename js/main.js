@@ -156,7 +156,7 @@ const T = {
 
     // QUICK ANSWERS
     qa_label:     "About the Farm",
-    qa_h2:        "Clear Answers. No Fluff.",
+    qa_h2:        "The Short Answers About Our Gunung Pulai Farm",
     qa1_q:        "What does Bani Ibrahim Farms do?",
     qa1_a:        "We are a family halal farm in Gunung Pulai, Johor. We raise grass-fed sheep and goats, grow pesticide-free vegetables, and sell premium lamb cuts. We also handle aqiqah and qurban with full Syariah compliance and photo documentation. Everything comes directly from us. No agents, no middlemen.",
     qa2_q:        "Why is the meat grass-fed and what difference does it make?",
@@ -331,7 +331,7 @@ const T = {
 
     // QUICK ANSWERS
     qa_label:     "Tentang Ladang",
-    qa_h2:        "Jawapan Jelas. Tanpa Bunga-Bunga.",
+    qa_h2:        "Jawapan Ringkas Tentang Ladang Kami di Gunung Pulai",
     qa1_q:        "Apa yang ditawarkan Bani Ibrahim Farms?",
     qa1_a:        "Kami adalah ladang halal keluarga di Gunung Pulai, Johor. Kami ternakan biri-biri dan kambing makan rumput, tanam sayur bebas pestisid, dan jual potongan daging premium. Kami juga uruskan aqiqah dan qurban dengan pematuhan Syariah penuh dan dokumentasi foto. Semua terus dari kami. Tiada ejen, tiada orang tengah.",
     qa2_q:        "Kenapa daging kami makan rumput dan apa bezanya?",
