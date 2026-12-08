@@ -1102,3 +1102,18 @@ footer {
 /* Why cards on crimson: darken the card slightly so tallow headings hold 4.5:1 */
 .section-dark .why-card { background: rgba(0,0,0,0.14); border-color: rgba(255,255,255,0.12); }
 .section-dark .why-card:hover { background: rgba(0,0,0,0.2); }
+
+/* ── Mobile usability: larger tap targets and minimum 12px text (2026-12-08) ── */
+@media (max-width: 768px) {
+  .nav-hamburger { min-width: 44px; min-height: 44px; padding: 12px; justify-content: center; align-items: center; }
+  .breadcrumb a { display: inline-block; padding: 10px 0; }
+  .footer-links { gap: 4px 20px; }
+  .footer-links a { display: inline-block; padding: 12px 0; }
+  .service-link,
+  .product-card-body a { display: inline-block; padding: 12px 0; }
+  .section-label { font-size: 12px; }
+  .price-badge,
+  .breed-tag,
+  [style*="font-size:11px"],
+  [style*="font-size:10px"] { font-size: 12px !important; }
+}
