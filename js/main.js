@@ -177,7 +177,7 @@ const T = {
     // FOOTER
     footer_loc:     "Gunung Pulai, Johor, Malaysia",
     footer_halal:   "Halal Certified",
-    footer_copy:    "© 2025 Bani Ibrahim Farms. All rights reserved.",
+    footer_copy:    "© 2026 Bani Ibrahim Farms. All rights reserved.",
   },
 
   ms: {
@@ -352,7 +352,7 @@ const T = {
     // FOOTER
     footer_loc:     "Gunung Pulai, Johor, Malaysia",
     footer_halal:   "Halal Disahkan",
-    footer_copy:    "© 2025 Bani Ibrahim Farms. Hak cipta terpelihara.",
+    footer_copy:    "© 2026 Bani Ibrahim Farms. Hak cipta terpelihara.",
   }
 };
 
