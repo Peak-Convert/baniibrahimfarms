@@ -182,7 +182,7 @@
     }
 
     /* Override subpage.css steps-grid default (repeat(5,1fr)) — only 3 steps here */
-    .steps-grid { grid-template-columns: repeat(3, 1fr); }
+    @media (min-width: 901px) { .steps-grid { grid-template-columns: repeat(3, 1fr); } }
   </style>
 
   <!-- Schema: LocalBusiness / FoodEstablishment -->
@@ -428,7 +428,7 @@
 <!-- PRODUCTS -->
 <section class="section" id="cuts">
   <div class="container">
-    <p class="section-label">11 Cuts Available</p>
+    <p class="section-label">15 Cuts Available</p>
     <h2 class="section-title">Halal Lamb and Beef Cuts | Local Malaysian Farm</h2>
     <p class="section-sub speakable">All cuts from Malaysia's largest established local lamb farm in Desaru, Johor. Less than 1 month from slaughter. Halal. Year-end promo prices until 31 Dec 2026.</p>
 
