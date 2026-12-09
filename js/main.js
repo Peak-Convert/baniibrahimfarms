@@ -16,8 +16,8 @@ const T = {
 
     // HERO
     hero_badge:   "🌿 Halal Livestock Farm · Gunung Pulai, Johor",
-    hero_h1a:     "Rooted in Faith,",
-    hero_h1b:     "Raised with <span style=\"color:var(--gold)\">Care.</span>",
+    hero_h1a:     "Beyond",
+    hero_h1b:     "<span style=\"color:var(--gold)\">Lamb.</span>",
     hero_sub:     "A family halal farm in Gunung Pulai, Johor. Our sheep eat real farm-grown feed, not dedak-only, so the meat has no gamey smell. Aqiqah and qurban done properly, with photo and video proof. Premium lamb cuts and fresh vegetables too. No middlemen. Just one WhatsApp message.",
     hero_cta1:    "WhatsApp Us Now",
     hero_cta2:    "See Our Services",
@@ -191,8 +191,8 @@ const T = {
 
     // HERO
     hero_badge:   "🌿 Ladang Ternakan Halal · Gunung Pulai, Johor",
-    hero_h1a:     "Dibina atas Iman,",
-    hero_h1b:     "Dibesarkan dengan <span style=\"color:var(--gold)\">Amanah.</span>",
+    hero_h1a:     "Beyond",
+    hero_h1b:     "<span style=\"color:var(--gold)\">Lamb.</span>",
     hero_sub:     "Ladang halal keluarga di Gunung Pulai, Johor. Biri-biri kami makan makanan dari ladang sendiri, bukan dedak sahaja, sebab itu dagingnya tak bau hamis. Aqiqah dan qurban dibuat dengan betul, lengkap dengan bukti foto dan video. Daging premium dan sayur segar juga ada. Tiada orang tengah. Cukup satu mesej WhatsApp.",
     hero_cta1:    "WhatsApp Kami Sekarang",
     hero_cta2:    "Lihat Perkhidmatan",
