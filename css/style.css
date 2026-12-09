@@ -1,7 +1,7 @@
 /* ============================================================
    Bani Ibrahim Farms — style.css
    Brand Guidelines v1.0 (Dec 2026)
-   Oxblood Crimson #7E1516 | Marigold Ember #DF7E14 | Ink #211A19
+   Oxblood Crimson #7E1516 | Marigold Ember #DF7E14 | Ink #201A16
    Ground #F7F4EC | Tallow Beige #CAB479 | Dark Oxblood #4E0C0D
    Type: Barlow Condensed (display) + Barlow (text)
    Variable names --green / --gold are kept from the old theme so
@@ -18,7 +18,7 @@ html, body { overflow-x: hidden; }
   --oxblood-dark: #4E0C0D;
   --marigold:     #DF7E14;  /* accent — small areas only */
   --tallow:       #CAB479;
-  --ink:          #211A19;
+  --ink:          #201A16;
   --ground:       #F7F4EC;
 
   /* Semantic roles (legacy names kept) */
@@ -34,12 +34,12 @@ html, body { overflow-x: hidden; }
   --text-light:  #5E5450;              /* muted ink — 6.7:1 on ground */
   --white:       #FFFFFF;
   --border:      #E5DED3;
-  --footer-bg:   #140E0D;
-  --shadow:  0 2px 16px rgba(33,26,25,0.08);
+  --footer-bg:   #130E0B;
+  --shadow:  0 2px 16px rgba(32,26,22,0.08);
 
   /* Type */
   --font-display: 'Barlow Condensed', 'Arial Narrow', 'Roboto Condensed', sans-serif-condensed, Arial, sans-serif;
-  --font-text:    'Barlow', 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-text:    'Source Sans 3', 'Segoe UI', Roboto, Arial, sans-serif;
 }
 
 html { scroll-behavior: smooth; }
@@ -170,7 +170,7 @@ img { max-width: 100%; display: block; }
   position: fixed;
   top: 0; left: 0; right: 0;
   z-index: 1000;
-  background: rgba(33,26,25,0.97);
+  background: rgba(32,26,22,0.97);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid rgba(223,126,20,0.2);
   transition: box-shadow 0.3s;
@@ -297,7 +297,7 @@ img { max-width: 100%; display: block; }
   position: relative;
   min-height: 100vh;
   background:
-    linear-gradient(160deg, rgba(126,21,22,0.62) 0%, rgba(33,26,25,0.82) 70%),
+    linear-gradient(160deg, rgba(126,21,22,0.62) 0%, rgba(32,26,22,0.82) 70%),
     url('/hero-poster.jpg') center center / cover no-repeat;
   display: flex;
   align-items: center;
@@ -331,7 +331,7 @@ img { max-width: 100%; display: block; }
     content: '';
     position: absolute;
     inset: 0;
-    background: linear-gradient(160deg, rgba(126,21,22,0.55) 0%, rgba(33,26,25,0.78) 70%);
+    background: linear-gradient(160deg, rgba(126,21,22,0.55) 0%, rgba(32,26,22,0.78) 70%);
     z-index: 1;
   }
 }
@@ -477,7 +477,7 @@ img { max-width: 100%; display: block; }
 }
 
 .service-card:hover {
-  box-shadow: 0 4px 24px rgba(33,26,25,0.10);
+  box-shadow: 0 4px 24px rgba(32,26,22,0.10);
 }
 
 .service-icon {
@@ -625,7 +625,7 @@ img { max-width: 100%; display: block; }
   border: 1px solid var(--border);
   max-width: 680px;
   margin: 0 auto;
-  box-shadow: 0 4px 32px rgba(33,26,25,0.09);
+  box-shadow: 0 4px 32px rgba(32,26,22,0.09);
 }
 
 .contact-wrapper .section-title { color: var(--green); }
