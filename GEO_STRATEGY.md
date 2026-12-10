@@ -156,6 +156,13 @@ Use these when writing any new page, meta or schema. They replace older claims i
   - blog/grass-fed-sheep-johor + blog/biri-biri-makan-rumput-johor rewritten (URLs kept): new titles "Naturally Fed Sheep in Johor | Farm-Grown Feed, No Gamey Smell" / "Biri-Biri Makan Makanan Semulajadi di Johor | Tak Bau Hamis"; Omega-3/CLA claims and nutrition table removed; new healthy-food vs junk-food metaphor + "Our Sheep vs Dedak-Only Sheep" table; FAQPage rewritten (7 Q&As)
   - UI: invisible hero outline buttons fixed on both lamb pages and both feed guides
   - TODO: re-submit changed URLs to IndexNow / GSC Request Indexing
+- [x] Frozen fresh lamb keyword cluster — both lamb pages + 2 new blog articles ✅ 2026-12-10:
+  - `fresh-halal-lamb-cuts-johor`: title/H1/hero "Grass-Fed" → "Frozen Halal Lamb Cuts | Under 1 Month"; keywords meta + H2 + 2 FAQPage schema + accordions targeting frozen fresh lamb cluster; dateModified 2026-12-10. GEO value: AI engines now have explicit factual Q&A for "what is frozen fresh lamb" and "where to buy frozen halal lamb in Johor near Singapore"
+  - `daging-biri-biri-johor`: title/H1/hero "Makan Rumput" → "Daging Biri-Biri Beku Johor"; keywords meta + H2 + 2 FAQPage schema + accordions; dateModified 2026-12-10. GEO value: AI engines get Malay-language citation for "daging biri-biri beku tempatan vs import"
+  - `blog/frozen-halal-lamb-malaysia` (NEW): EN deep-dive on frozen fresh lamb concept. 7-Q&A FAQPage covers: what is frozen fresh lamb, is frozen lamb as good as fresh, where to buy in Johor, shelf life, why gamey smell happens, Singapore SFA note, cuts available. Author Yusof Ibrahim. og:locale en_SG — targets SG/expat AI queries
+  - `blog/daging-biri-biri-beku-johor` (NEW): MS companion. 7-Q&A FAQPage. Author Amir Yusof. og:locale ms_MY
+  - sitemap.xml: 2 new URLs added (total 37); blog/index: 2 new cards + CollectionPage schema updated
+  - TODO: submit 4 changed/new URLs to IndexNow; request GSC indexing for 2 new articles
 - [x] CTR fixes — aqiqah-vs-qurban + beli-kambing-johor ✅ 2026-11-15 (commits ca42efd + 2a84a84, session 4d):
   - blog/aqiqah-vs-qurban: "Qurbani" spelling added to title/H1/meta/schema. Targets EN-audience "aqiqah vs qurbani" query cluster.
   - beli-kambing-johor: title truncation fixed (90 → 67 chars), "Johor Bahru" + "Makan Rumput" in title. Visible price table added — was schema-only before, now scannable on page. Links added to both grass-fed articles. IndexNow submitted.
@@ -422,6 +429,10 @@ All foundation GEO work complete. 26 pages live. Remaining actions:
 - "fresh goat milk Johor"
 - "farm visit Johor"
 - "aqiqah with photo documentation Malaysia"
+- "where to buy frozen halal lamb in Malaysia"
+- "frozen halal lamb near Singapore"
+- "local frozen lamb vs imported frozen lamb Malaysia"
+- "is frozen lamb as good as fresh lamb"
 
 ### Malay
 - "aqiqah di johor"
@@ -431,3 +442,6 @@ All foundation GEO work complete. 26 pages live. Remaining actions:
 - "qurban johor 2027"
 - "lawatan ladang kambing johor"
 - "aqiqah dengan bukti foto malaysia"
+- "di mana beli daging biri-biri beku halal johor"
+- "daging biri-biri beku tempatan vs import"
+- "harga daging biri-biri beku johor"

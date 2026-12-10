@@ -151,6 +151,14 @@ Use these when writing any new page, meta or schema. They replace older claims i
   - blog/grass-fed-sheep-johor + blog/biri-biri-makan-rumput-johor rewritten (URLs kept): new titles "Naturally Fed Sheep in Johor | Farm-Grown Feed, No Gamey Smell" / "Biri-Biri Makan Makanan Semulajadi di Johor | Tak Bau Hamis"; Omega-3/CLA claims and nutrition table removed; new healthy-food vs junk-food metaphor + "Our Sheep vs Dedak-Only Sheep" table; FAQPage rewritten (7 Q&As)
   - UI: invisible hero outline buttons fixed on both lamb pages and both feed guides
   - TODO: re-submit changed URLs to IndexNow / GSC Request Indexing
+- [x] Frozen fresh lamb keyword cluster — both lamb pages + 2 new blog articles ✅ 2026-12-10:
+  - `fresh-halal-lamb-cuts-johor`: title "Grass-Fed" → "Frozen Halal Lamb Cuts | Under 1 Month | Johor Bahru"; H1 updated; hero label updated; keywords meta expanded with frozen cluster (frozen fresh lamb Malaysia, frozen halal lamb Singapore, buy frozen lamb JB, frozen lamb cuts Malaysia, frozen mutton Malaysia etc.); OG updated; LocalBusiness schema description updated; H2 "Frozen Fresh Lamb vs Frozen Months Later" in comparison section; 2 new FAQPage schema entries + visible accordions (what is frozen fresh lamb, where to buy frozen halal lamb in Johor); link to new blog article added; dateModified 2026-12-10
+  - `daging-biri-biri-johor`: title "Makan Rumput" → "Daging Biri-Biri Beku Johor | Kurang 1 Bulan dari Sembelih"; H1/hero label updated to "Beku"; keywords meta expanded (daging biri-biri beku johor, frozen lamb johor, mutton beku johor etc.); H2 "Daging Biri-Biri Beku Tempatan vs Import Beku"; 2 new FAQPage schema entries + visible accordions; link to new blog article added; dateModified 2026-12-10
+  - `blog/frozen-halal-lamb-malaysia` (NEW): EN article targeting "frozen halal lamb Malaysia", "frozen fresh lamb Malaysia", "frozen lamb Singapore", "frozen lamb Johor", "is frozen lamb good quality", "frozen lamb vs imported lamb". Article + FAQPage (7 Q&As) + LocalBusiness + BreadcrumbList + Speakable. Author: Yusof Ibrahim. og:locale en_SG.
+  - `blog/daging-biri-biri-beku-johor` (NEW): MS companion targeting "daging biri-biri beku johor", "beli daging biri-biri beku johor", "harga daging biri-biri beku". Article + FAQPage (7 Q&As) + LocalBusiness + BreadcrumbList + Speakable. Author: Amir Yusof. og:locale ms_MY.
+  - blog/index.html: 2 new article cards (19th + 20th), CollectionPage schema updated; dateModified 2026-12-10
+  - sitemap.xml: updated lastmod on both lamb service pages; added 2 new blog URLs (total 37 URLs)
+  - TODO: submit changed URLs to IndexNow; request GSC indexing for 2 new articles
 - [x] CTR fixes — aqiqah-vs-qurban + beli-kambing-johor ✅ 2026-11-15 (commits ca42efd + 2a84a84, session 4d):
   - blog/aqiqah-vs-qurban: "Qurbani" spelling added to title, H1, meta, OG, schema headline — targets "aqiqah vs qurbani" (10 impr, pos 35.5, 0 clicks) + "qurbani and aqiqah" (10 impr, pos 73.9). dateModified 2026-11-15.
   - beli-kambing-johor: title shortened 90 → 67 chars ("Beli Kambing Hidup Johor Bahru | Makan Rumput, Terus dari Penternak"); meta updated with grass-fed differentiator; visible price table added (Dorper RM850-2000, Boer RM750-1500, Kacang RM400-800); internal links added to both grass-fed articles. Targets "kambing hidup near me" pos 6.4 (8 impr, 0 clicks), "kambing hidup" pos 5.5.
@@ -323,7 +331,11 @@ Consider separate `/ms/` subpages or a language subdirectory for Malay SEO:
 |---------|----------------------|-------------|----------|
 | aqiqah johor | Medium | Low-Medium | 🔴 |
 | qurban johor | Medium | Low | 🔴 |
-| halal farm johor | Low | Low | 🔴 |
+| frozen halal lamb Malaysia | Low-Medium | Low | 🔴 |
+| frozen fresh lamb Malaysia | Low | Low | 🔴 |
+| frozen lamb Singapore | Low-Medium | Low | 🔴 |
+| frozen lamb Johor | Low | Low | 🔴 |
+| halal farm johor | Low | Low | 🟡 |
 | buy goat johor | Low | Low | 🟡 |
 | goat milk johor | Low | Low | 🟡 |
 | farm visit johor | Low | Low | 🟢 |
@@ -334,6 +346,9 @@ Consider separate `/ms/` subpages or a language subdirectory for Malay SEO:
 |---------|----------------------|-------------|----------|
 | aqiqah johor | Medium-High | Low-Medium | 🔴 |
 | qurban johor | Medium | Low | 🔴 |
+| daging biri-biri beku johor | Low | Low | 🔴 |
+| beli daging biri-biri beku johor | Low | Low | 🔴 |
+| harga daging biri-biri beku | Low | Low | 🟡 |
 | beli kambing johor | Low-Medium | Low | 🟡 |
 | susu kambing johor | Low | Low | 🟡 |
 | ladang kambing johor | Low | Low | 🟡 |
