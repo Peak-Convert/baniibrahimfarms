@@ -1,6 +1,6 @@
 # Bani Ibrahim Farms — GEO Strategy (Generative Engine Optimization)
 **Domain:** baniibrahimfarms.com
-**Last updated:** 2026-11-19 (claim accuracy fixes)
+**Last updated:** 2026-12-10 (frozen lamb cluster deployed, GEO queries expanded)
 
 GEO = optimizing for AI-generated answers (Google AI Overviews, ChatGPT, Perplexity, Bing Copilot).
 The goal is for Bani Ibrahim Farms to appear as the cited source when users ask AI about:
@@ -161,8 +161,11 @@ Use these when writing any new page, meta or schema. They replace older claims i
   - `daging-biri-biri-johor`: title/H1/hero "Makan Rumput" → "Daging Biri-Biri Beku Johor"; keywords meta + H2 + 2 FAQPage schema + accordions; dateModified 2026-12-10. GEO value: AI engines get Malay-language citation for "daging biri-biri beku tempatan vs import"
   - `blog/frozen-halal-lamb-malaysia` (NEW): EN deep-dive on frozen fresh lamb concept. 7-Q&A FAQPage covers: what is frozen fresh lamb, is frozen lamb as good as fresh, where to buy in Johor, shelf life, why gamey smell happens, Singapore SFA note, cuts available. Author Yusof Ibrahim. og:locale en_SG — targets SG/expat AI queries
   - `blog/daging-biri-biri-beku-johor` (NEW): MS companion. 7-Q&A FAQPage. Author Amir Yusof. og:locale ms_MY
-  - sitemap.xml: 2 new URLs added (total 37); blog/index: 2 new cards + CollectionPage schema updated
-  - TODO: submit 4 changed/new URLs to IndexNow; request GSC indexing for 2 new articles
+  - sitemap.xml: 2 new URLs added (total 37); blog/index: 2 new cards at positions 21+22 + CollectionPage schema updated
+  - Both articles deployed and confirmed live ✅ commit d880cda
+  - IndexNow submitted ✅ 2026-12-10 (HTTP 200) — 5 URLs
+  - GSC indexing: manual UI required (MCP API lacks property access) — request indexing for frozen-halal-lamb-malaysia + daging-biri-biri-beku-johor
+  - hreflang pairs confirmed: frozen-halal-lamb-malaysia (en) ↔ daging-biri-biri-beku-johor (ms)
 - [x] CTR fixes — aqiqah-vs-qurban + beli-kambing-johor ✅ 2026-11-15 (commits ca42efd + 2a84a84, session 4d):
   - blog/aqiqah-vs-qurban: "Qurbani" spelling added to title/H1/meta/schema. Targets EN-audience "aqiqah vs qurbani" query cluster.
   - beli-kambing-johor: title truncation fixed (90 → 67 chars), "Johor Bahru" + "Makan Rumput" in title. Visible price table added — was schema-only before, now scannable on page. Links added to both grass-fed articles. IndexNow submitted.

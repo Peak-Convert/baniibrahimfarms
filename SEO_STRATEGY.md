@@ -1,7 +1,7 @@
 # Bani Ibrahim Farms — SEO Strategy & Enhancement Plan
 **Domain:** baniibrahimfarms.com
 **Location:** Gunung Pulai, Johor, Malaysia
-**Last updated:** 2026-11-19 (claim accuracy fixes)
+**Last updated:** 2026-12-10 (frozen lamb cluster, schema fixes, brand guideline sync)
 
 ---
 
@@ -156,9 +156,30 @@ Use these when writing any new page, meta or schema. They replace older claims i
   - `daging-biri-biri-johor`: title "Makan Rumput" → "Daging Biri-Biri Beku Johor | Kurang 1 Bulan dari Sembelih"; H1/hero label updated to "Beku"; keywords meta expanded (daging biri-biri beku johor, frozen lamb johor, mutton beku johor etc.); H2 "Daging Biri-Biri Beku Tempatan vs Import Beku"; 2 new FAQPage schema entries + visible accordions; link to new blog article added; dateModified 2026-12-10
   - `blog/frozen-halal-lamb-malaysia` (NEW): EN article targeting "frozen halal lamb Malaysia", "frozen fresh lamb Malaysia", "frozen lamb Singapore", "frozen lamb Johor", "is frozen lamb good quality", "frozen lamb vs imported lamb". Article + FAQPage (7 Q&As) + LocalBusiness + BreadcrumbList + Speakable. Author: Yusof Ibrahim. og:locale en_SG.
   - `blog/daging-biri-biri-beku-johor` (NEW): MS companion targeting "daging biri-biri beku johor", "beli daging biri-biri beku johor", "harga daging biri-biri beku". Article + FAQPage (7 Q&As) + LocalBusiness + BreadcrumbList + Speakable. Author: Amir Yusof. og:locale ms_MY.
-  - blog/index.html: 2 new article cards (19th + 20th), CollectionPage schema updated; dateModified 2026-12-10
+  - blog/index.html: 2 new article cards (positions 21+22, after remote had added lamb myths articles at 19+20), CollectionPage schema updated; dateModified 2026-12-10
   - sitemap.xml: updated lastmod on both lamb service pages; added 2 new blog URLs (total 37 URLs)
-  - TODO: submit changed URLs to IndexNow; request GSC indexing for 2 new articles
+  - commit d880cda — deployed via GitHub → Cloudflare Pages. Both blog articles confirmed live and serving correct content.
+  - IndexNow submitted ✅ 2026-12-10 (HTTP 200) — 5 URLs: frozen-halal-lamb-malaysia, daging-biri-biri-beku-johor, fresh-halal-lamb-cuts-johor, daging-biri-biri-johor, blog/
+  - GSC indexing: MCP API tool lacks access to this property — must request indexing manually in GSC UI for both new blog articles
+- [x] Schema fixes — fresh-halal-lamb-cuts-johor ✅ 2026-12-10:
+  - Removed incomplete `offers` blocks (priceCurrency only, no price) from positions 10 (Sausages) and 11 (Mutton Shank) — these were causing GSC Product schema ERRORs
+  - Fixed "grass-fed" → "frozen" in FAQPage schema answer (compliance)
+  - Remote (GitHub) had 4 extra products (Lamb Liver/Heart/Lungs/Sheep Tallow, positions 12–15) with same schema errors — resolved by keeping them in schema without offers block
+  - Products 1–9 have full price/image/url in offers schema; products 10–15 are WhatsApp-enquiry only with no offers
+- [x] Brand guideline sync (remote commit 5b616bf / e0d2284) ✅ 2026-12-10:
+  - Font updated: Playfair Display + Inter → Barlow Condensed + Barlow (Joisti brand guidelines)
+  - Colour: --text primary → Ink #211A19, secondary → Ground 2 #140E0D
+  - Favicon + apple-touch-icon added to both lamb service pages
+  - Cut count updated from 9/11 → 15 across titles, metas, schema, hero copy on both lamb pages
+  - Product schema `url` fields added for products 1–9 (orderla.co links)
+- [x] Mobile optimisation audit — both new blog articles ✅ 2026-12-10:
+  - Viewport meta: ✅
+  - Comparison table: ✅ overflow-x:auto wrapper
+  - Cuts grid: ✅ minmax(240px, 1fr) collapses to 1 col on phones
+  - Steps grid: ✅ minmax(220px, 1fr)
+  - Hero CTAs: ✅ subpage.css stacks + full-width at ≤600px
+  - Font sizes: ✅ 14px minimum
+  - Both articles PASS mobile audit with no fixes needed
 - [x] CTR fixes — aqiqah-vs-qurban + beli-kambing-johor ✅ 2026-11-15 (commits ca42efd + 2a84a84, session 4d):
   - blog/aqiqah-vs-qurban: "Qurbani" spelling added to title, H1, meta, OG, schema headline — targets "aqiqah vs qurbani" (10 impr, pos 35.5, 0 clicks) + "qurbani and aqiqah" (10 impr, pos 73.9). dateModified 2026-11-15.
   - beli-kambing-johor: title shortened 90 → 67 chars ("Beli Kambing Hidup Johor Bahru | Makan Rumput, Terus dari Penternak"); meta updated with grass-fed differentiator; visible price table added (Dorper RM850-2000, Boer RM750-1500, Kacang RM400-800); internal links added to both grass-fed articles. Targets "kambing hidup near me" pos 6.4 (8 impr, 0 clicks), "kambing hidup" pos 5.5.
