@@ -347,3 +347,49 @@ After 4 weeks: double down on the format (carousel vs Reel) and pillar with the 
 - **Reply to every comment** in the first hour, especially sceptical ones. A polite, factual reply to "tapi doktor saya kata..." is content in itself.
 - **Re-share** each post to WhatsApp Status and the customer WhatsApp list.
 - **Pin** Post 1 to the top of Instagram and Facebook for the whole campaign.
+
+---
+
+## 8. Copy playbook: Hormozi × Brunson × Kennedy (added 13 Dec 2026)
+
+All 51 posts in Notion (BIF Content Calendar) were rewritten using this playbook.
+
+### What we borrow from each
+
+**Alex Hormozi — attention & giving**
+- **Hook → Retain → Reward.** Every post is one "content unit": a hook that stops the scroll, a body that keeps them reading, and a payoff that delivers on the hook's promise.
+- **Give, give, give, ask.** Roughly 3.5 value posts for every 1 ask. (Our 80/20 split already fits this.)
+- **Give away the "what" for free.** Teach the whole thing (cuts, salt, cooking) and sell the product, not the information.
+- **Hook formulas:** bold claim, surprising number, or a pain-point question in the first line / first 3 seconds. Contrast lines: "X isn't the problem. Y is."
+- **Format:** short lines, lots of white space, lists, one idea per carousel slide, big captions on Reels.
+- **Repurpose winners:** test the idea as a Threads text post first; turn the best performers into Reels and carousels.
+
+**Russell Brunson — story & character**
+- **Hook → Story → Offer.** The hook gets attention, the story creates belief, the offer (or CTA) gives the next step.
+- **Epiphany Bridge story:** backstory → the wall we hit → the "aha" moment → the new way → the result. The reader should feel the same "aha".
+- **Attractive Character:** Yusof and the family are the face of the brand: a farmer-guide who's been where the customer is, is honest about flaws, and takes a clear stand ("kambing bukan musuh").
+- **A CTA on every post,** even educational ones (save, comment, follow, WhatsApp).
+
+**Dan Kennedy — offers that get a response**
+- **Every promo has a specific offer** (what you get, the price, how to get it).
+- **A reason to respond now:** a REAL deadline or limit, and it's enforced. Never extend it quietly.
+- **Reason why:** explain why the offer exists ("we're doing this because...").
+- **Problem → Agitate → Solve** for promo posts.
+- **Unique reason to exist:** why buy from us instead of anyone else (local, naturally fed, < 1 month from slaughter, direct from farm).
+- **Track response:** use a reply keyword ("WhatsApp 'LEAN'") so you know which post sold.
+- **Proof:** use real customer quotes and photos (with permission) whenever you have them. Never invent them.
+
+### Which style leads on which platform
+
+| Platform | Lead style | Shape |
+|---|---|---|
+| **Facebook** | Brunson (story) + Kennedy (promos) | Pattern-interrupt line → short Epiphany Bridge story → lesson → CTA. Promos: PAS → offer → reason why → deadline → reply keyword |
+| **Instagram** | Hormozi (visual hooks) | Slide 1: bold claim in ≤ 8 words. One idea per slide. Last slide = payoff + "save". Short caption. Reels: hook in 3 seconds, big captions |
+| **LinkedIn** | Hormozi (text) + Brunson (founder character) | Contrarian first line. One-sentence paragraphs. "Most people think... / Here's what we found..." → list → one-line lesson → question |
+| **Threads** | Hormozi (aphorisms) | 1-3 punchy lines. Contrast structure. Opinion first, explanation second |
+
+### Guardrails (unchanged)
+- Health posts never say lamb lowers blood pressure or cures anything, and end with "follow your doctor's advice".
+- Keep all product-claim rules from section 1 (no "fresh"/"segar", no "grass-fed", "tak bau hamis" MS only).
+- Stories use real farm facts only. Any detail in [brackets] must be checked or personalised by Yusof before posting.
+- Kennedy-style deadlines and guarantees must be real. If the farm can't honour it, remove it.
