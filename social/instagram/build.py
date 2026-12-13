@@ -109,7 +109,7 @@ def e(t):
 
 def footer(theme, n, total, swipe=True):
     logo = LOGO_D if theme == "light" else LOGO_W
-    s = f'<div class="swipe">Geser &rarr;</div>' if swipe and n < total else ""
+    s = f'<div class="swipe">Swipe &rarr;</div>' if swipe and n < total else ""
     return (f'{s}<div class="footer"><img src="{logo}"><span class="site">baniibrahimfarms.com</span>'
             f'<span class="pg">{f"{n}/{total}" if total > 1 else ""}</span></div>')
 
@@ -169,31 +169,31 @@ def end(n, t, kicker, title, cta, sub="", theme="dark", note=""):
             f'<div><span class="pill">{cta}</span></div></div>{note_html}{footer(theme, n, t, swipe=False)}</div>')
 
 
-DOC = "Ada darah tinggi? Ikut nasihat doktor anda."
+DOC = "Kalau ada darah tinggi, ikut nasihat doktor ya."
 TAG = "#KambingBukanMusuh"
 
 POSTS = {}
 
 # P00 — Series launch (3)
 POSTS["P00-series-launch"] = lambda: [
-    cover(1, 3, "Siri baru · " + TAG, 'Kambing<br><span class="accent">bukan musuh.</span>', "Kami akan buktikan.", "xl"),
+    cover(1, 3, "Siri baru · " + TAG, 'Kambing<br><span class="accent">bukan musuh.</span>', "Kami nak buktikan.", "xl"),
     statement(2, 3, "Satu per satu, kami jawab",
               "", theme="light", size="m").replace('<h1 class="m"></h1>',
               '<ul class="qs"><li>Darah tinggi<span>?</span></li><li>Kolesterol<span>?</span></li>'
               '<li>&ldquo;Panas&rdquo;<span>?</span></li><li>Bau hamis<span>?</span></li></ul>'),
-    end(3, 3, "Mulai esok", 'Satu mitos.<br>Satu post.', "Follow kami",
+    end(3, 3, "Mulai esok", 'Satu post,<br>satu mitos.', "Follow kami",
         "Dari ladang keluarga kami di Gunung Pulai, Johor."),
 ]
 
 # P01 — Darah tinggi (6)
 POSTS["P01-darah-tinggi"] = lambda: [
-    cover(1, 6, "Mitos #1 · Darah tinggi", 'Kambing tak naikkan darah tinggi anda.', "", "l", photo="lamb-cuts-promo.jpg"),
-    statement(2, 6, "Jadi apa sebenarnya?", 'Ini yang<br><span class="accent">naikkan.</span>', size="xl"),
+    cover(1, 6, "Mitos #1 · Darah tinggi", 'Bukan kambing yang naikkan darah tinggi.', "", "l", photo="lamb-cuts-promo.jpg"),
+    statement(2, 6, "Habis tu, apa puncanya?", 'Ni<br><span class="accent">puncanya.</span>', size="xl"),
     statement(3, 6, "Punca 1", '<span class="accent">Garam.</span>',
               "Rakyat Malaysia makan hampir <b>8g</b> sehari.<br>WHO cadangkan <b>bawah 5g</b>, lebih kurang 1 sudu teh.",
               size="xl", note="Sumber: MyCoSS 2017 (KKM); garis panduan natrium WHO."),
     statement(4, 6, "Punca 2", 'Santan pekat<br>+ lauk <span class="accent">goreng.</span>', size="l"),
-    statement(5, 6, "Punca 3", 'Makan <span class="accent">2&ndash;3x</span> ganda dari biasa.', size="l"),
+    statement(5, 6, "Punca 3", 'Makan <span class="accent">2&ndash;3x</span> lebih banyak dari biasa.', size="l"),
     end(6, 6, "Bukan salah kambing", 'Kambing panggang + lada hitam + ulam = <span class="accent">lain cerita.</span>',
         "Save &amp; share", note=DOC),
 ]
@@ -202,13 +202,13 @@ POSTS["P01-darah-tinggi"] = lambda: [
 POSTS["P02-zat-besi"] = lambda: [
     '<div class="slide light"><div class="z grow" style="display:flex;flex-direction:column;justify-content:center;padding-bottom:150px">'
     f'<div class="kicker">Khasiat · {TAG}</div><div class="rule"></div>'
-    '<h1 class="m">Zat besi paling mudah diserap?<br><span class="accent">Bukan dari bayam.</span></h1>'
-    '<p class="sub">Zat besi heme dari daging merah ialah jenis yang paling mudah diserap badan. Sehidang sebesar tapak tangan memberi:</p>'
+    '<h1 class="m">Nak zat besi yang paling senang diserap?<br><span class="accent">Bukan dari bayam.</span></h1>'
+    '<p class="sub">Zat besi heme dari daging merah ni jenis yang paling senang diserap badan. Sehidang sebesar tapak tangan je dah dapat:</p>'
     '<div class="badges">'
     '<div class="badge"><b>Protein</b><span>berkualiti tinggi</span></div>'
     '<div class="badge"><b>Vitamin B12</b><span>saraf &amp; tenaga</span></div>'
-    '<div class="badge"><b>Zink</b><span>imuniti</span></div>'
-    '<div class="badge"><b>Zat besi heme</b><span>paling mudah diserap</span></div>'
+    '<div class="badge"><b>Zink</b><span>daya tahan badan</span></div>'
+    '<div class="badge"><b>Zat besi heme</b><span>paling senang diserap</span></div>'
     '</div></div>' + footer("light", 1, 1, swipe=False) + '</div>'
 ]
 
@@ -218,13 +218,13 @@ POSTS["P04-garam-kenduri"] = lambda: [
     f'<div class="kicker">Kuiz kenduri · {TAG}</div><div class="rule"></div>'
     '<div class="vs"><div><div class="bignum">8g</div><div class="lbl">Purata Malaysia</div></div>'
     '<div class="sep">vs</div><div><div class="bignum" style="color:var(--marigold)">5g</div><div class="lbl">Had WHO</div></div></div>'
-    '<p class="sub" style="font-size:50px">Mana punca sebenar atas pinggan kenduri? Teka dulu, lepas tu geser.</p></div>'
+    '<p class="sub" style="font-size:50px">Apa punca sebenar atas pinggan kenduri? Teka dulu, lepas tu baru swipe.</p></div>'
     + footer("dark", 1, 6) + '</div>',
     meter(2, 6, "Suspek #1", "Kicap &amp;<br>sambal", "Garam", 88),
     meter(3, 6, "Suspek #2", "Acar &amp;<br>keropok", "Garam", 80),
     meter(4, 6, "Suspek #3", "Gulai yang<br>masin", "Garam", 92),
     meter(5, 6, "Suspek #4", "Sirap<br>manis", "Gula", 90),
-    end(6, 6, "Jawapan: semua sekali", 'Kurangkan garam.<br><span class="accent">Bukan kambing.</span>',
+    end(6, 6, "Jawapan: semua sekali", 'Kurangkan garam,<br><span class="accent">bukan kambing.</span>',
         "Save &amp; share", note=DOC + " Sumber: MyCoSS 2017 (KKM); WHO."),
 ]
 
@@ -232,18 +232,18 @@ POSTS["P04-garam-kenduri"] = lambda: [
 POSTS["P05-promo-daging-tempatan"] = lambda: [
     '<div class="slide" style="padding:0"><div class="split">'
     '<div class="a"><div class="kicker" style="color:var(--tallow)">Kebanyakan di pasaran</div>'
-    '<h1 style="margin-top:28px">Berbulan-bulan<br>dalam kapal.</h1><p>Import. Beku. Simpan di gudang. Baru sampai ke dapur anda.</p></div>'
+    '<h1 style="margin-top:28px">Berbulan-bulan<br>atas kapal.</h1><p>Diimport, dibekukan, disimpan dalam gudang. Lepas tu baru sampai ke dapur korang.</p></div>'
     '<div class="b"><div class="kicker" style="color:var(--tallow)">Daging kami</div>'
     '<h1 style="margin-top:28px">Kurang<br><span class="accent">1 bulan</span><br>dari ladang.</h1>'
-    '<p>Biri-biri tempatan, makanan ladang. Tak bau hamis.</p>'
+    '<p>Biri-biri tempatan, makan makanan dari ladang. Tak bau hamis.</p>'
     f'<div class="mini" style="background-image:url({IMG}/lamb-cuts-promo.jpg)"></div></div></div>'
     f'<div class="footer" style="color:#fff;background:var(--oxblood)"><img src="{LOGO_W}"><span class="site">baniibrahimfarms.com</span><span class="pg">1/8</span></div></div>',
-    product(2, 8, "lamb-loin.jpg", "Loin", "Panggang, goreng lada hitam. 150g sepek.", tag="Biri-biri tempatan"),
+    product(2, 8, "lamb-loin.jpg", "Loin", "Panggang, goreng lada hitam. 150g sepeket.", tag="Biri-biri tempatan"),
     product(3, 8, "lamb-shoulder.jpg", "Bahu", "Kurma, masak lemak, masak perlahan.", tag="Biri-biri tempatan"),
-    product(4, 8, "mutton-legs.jpg", "Kaki", "Stik kaki. Roast, sup. 125g sepek.", tag="Biri-biri tempatan"),
-    product(5, 8, "mutton-rack.jpg", "Rack", "Rusuk premium untuk majlis istimewa. 100g sepek.", tag="Biri-biri tempatan"),
-    product(6, 8, "mutton-cubes.jpg", "Kiub", "Potong dadu. Kari, sup. 320g sepek.", tag="Biri-biri tempatan"),
-    product(7, 8, "meatballs.jpg", "Bebola daging", "Bebola biri-biri. 260g sepek.", tag="Biri-biri tempatan"),
+    product(4, 8, "mutton-legs.jpg", "Kaki", "Stik kaki. Bakar, sup. 125g sepeket.", tag="Biri-biri tempatan"),
+    product(5, 8, "mutton-rack.jpg", "Rack", "Rusuk premium untuk majlis istimewa. 100g sepeket.", tag="Biri-biri tempatan"),
+    product(6, 8, "mutton-cubes.jpg", "Kiub", "Potong dadu. Kari, sup. 320g sepeket.", tag="Biri-biri tempatan"),
+    product(7, 8, "meatballs.jpg", "Bebola daging", "Bebola daging biri-biri. 260g sepeket.", tag="Biri-biri tempatan"),
     end(8, 8, "Halal · Terus dari ladang", 'Nak senarai<br>harga penuh?', "DM &ldquo;KAMBING&rdquo;",
         "Atau WhatsApp +60 13-248 1071"),
 ]
@@ -251,36 +251,36 @@ POSTS["P05-promo-daging-tempatan"] = lambda: [
 # P07 — Kambing panas (5)
 POSTS["P07-kambing-panas"] = lambda: [
     cover(1, 5, "Mitos #3 · " + TAG, '&ldquo;Kambing<br><span class="accent">panas.&rdquo;</span>',
-          "Bukan kambing yang buat anda rasa macam tu.", "xl"),
-    statement(2, 5, "Punca 1", 'Makan <span class="accent">2x</span><br>ganda.', size="xl"),
+          "Sebenarnya bukan kambing yang buat korang rasa macam tu.", "xl"),
+    statement(2, 5, "Punca 1", 'Makan<br><span class="accent">berlebihan.</span>', size="xl"),
     statement(3, 5, "Punca 2", 'Santan &amp;<br><span class="accent">minyak.</span>', size="xl"),
-    statement(4, 5, "Punca 3", 'Lewat malam<br>+ kurang <span class="accent">air.</span>', size="l"),
-    checklist(5, 5, "Petua ladang", 'Cuba ni <span class="accent">lain kali:</span>',
-              ["Makan sederhana", "Banyakkan ulam &amp; sayur", "Cukup minum air", "Jalan-jalan pagi esoknya"],
+    statement(4, 5, "Punca 3", 'Makan lewat malam,<br>kurang minum <span class="accent">air.</span>', size="l"),
+    checklist(5, 5, "Petua ladang", 'Lain kali, <span class="accent">cuba ni:</span>',
+              ["Makan berpada-pada", "Banyakkan ulam &amp; sayur", "Minum air cukup-cukup", "Jalan-jalan pagi esoknya"],
               theme="dark", size="m",
-              note="Kami hormat petua orang tua. &ldquo;Panas&rdquo; ialah kepercayaan tradisional, bukan ukuran sains pemakanan."),
+              note="Kami hormat petua orang tua. &ldquo;Panas&rdquo; ni kepercayaan tradisional. Sains pemakanan tak ada ukuran untuk &ldquo;panas&rdquo; makanan."),
 ]
 
 # P08 — Kolesterol (single)
 POSTS["P08-kolesterol"] = lambda: [
     checklist(1, 1, "Mitos #2 · " + TAG,
               'Kolesterol makanan <span class="accent">&ne;</span> kolesterol darah.',
-              ["Pilih kaki &amp; loin (kurang lemak)", "Buang lemak yang nampak", "Sudu keluar minyak di atas kuah"],
-              size="m", note="Nasihat berubah sejak 2015 (Garis Panduan Pemakanan AS). Tapi kambing ada lemak tepu, jadi pilih dengan bijak. "
-              "Ada masalah kolesterol? Ikut nasihat doktor anda.").replace('<div class="swipe">Geser &rarr;</div>', ""),
+              ["Pilih kaki &amp; loin (kurang lemak)", "Buang lemak yang nampak", "Sudukan minyak yang terapung atas kuah"],
+              size="m", note="Nasihat ni dah berubah sejak 2015 (Garis Panduan Pemakanan AS). Tapi kambing memang ada lemak tepu, jadi pilih dengan bijak. "
+              "Kalau ada masalah kolesterol, ikut nasihat doktor ya.").replace('<div class="swipe">Swipe &rarr;</div>', ""),
 ]
 
 # P10 — Panduan potongan (7)
 POSTS["P10-panduan-potongan"] = lambda: [
-    cover(1, 7, "Panduan · " + TAG, 'Simpan ni sebelum beli kambing <span class="accent">lagi.</span>',
-          "Keputusan paling sihat berlaku di kedai, bukan di dapur.", "l", photo="lamb-mix.jpg"),
+    cover(1, 7, "Panduan · " + TAG, 'Save ni sebelum beli kambing <span class="accent">lagi.</span>',
+          "Nak makan sihat, mula masa pilih daging kat kedai lagi.", "l", photo="lamb-mix.jpg"),
     product(2, 7, "lamb-loin.jpg", "Loin", "Kurang lemak. Panggang, goreng lada hitam.", stars=3),
-    product(3, 7, "mutton-legs.jpg", "Kaki", "Kurang lemak. Roast, sup, masak perlahan.", stars=3),
+    product(3, 7, "mutton-legs.jpg", "Kaki", "Kurang lemak. Bakar, sup, masak perlahan.", stars=3),
     product(4, 7, "lamb-shoulder.jpg", "Bahu", "Sederhana. Kurma, masak lemak.", stars=2),
     product(5, 7, "mutton-rack.jpg", "Rack", "Lebih berlemak. Simpan untuk majlis istimewa.", stars=1),
     product(6, 7, "mutton-cubes.jpg", "Kiub", "Bergantung pada bahagian. Kari, sup.", tag="Lemak: bergantung"),
-    checklist(7, 7, "2 tabiat yang beri beza besar", 'Lepas pilih potongan:',
-              ["Buang lemak yang nampak sebelum masak", "Sudu keluar minyak di atas kuah"],
+    checklist(7, 7, "2 tabiat kecil, kesan besar", 'Lepas dah pilih potongan:',
+              ["Buang lemak yang nampak sebelum masak", "Sudukan minyak yang terapung atas kuah"],
               theme="dark", size="m", note="&#9733;&#9733;&#9733; = kurang lemak. &#9733; = lebih berlemak."),
 ]
 
@@ -292,7 +292,7 @@ POSTS["P12-pakej-lean-lamb-cover"] = lambda: [
     '<div class="dark" style="height:710px;padding:64px 88px 0;display:flex;flex-direction:column">'
     '<div class="kicker">Azam 2027 · ' + TAG + '</div><div class="rule" style="margin:24px 0 28px"></div>'
     '<h1 class="m">Pakej<br><span class="accent">Lean Lamb.</span></h1>'
-    '<p class="sub" style="margin-top:24px">Loin + kaki + 3 resepi rendah garam.</p>'
+    '<p class="sub" style="margin-top:24px">Loin + kaki + 3 resepi kurang garam.</p>'
     '<div><span class="pill" style="margin-top:28px;font-size:48px;padding:16px 36px">Tamat 31 Jan</span></div></div>'
     f'<div class="footer" style="color:#fff;background:var(--oxblood)"><img src="{LOGO_W}"><span class="site">baniibrahimfarms.com</span><span class="pg">DM &ldquo;LEAN&rdquo;</span></div></div>'
 ]

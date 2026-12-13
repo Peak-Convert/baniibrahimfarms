@@ -58,6 +58,8 @@ Repeat the pattern for weeks 5–8 using the **idea bank** in section 4.
 
 ## 3. Post copy
 
+> **Note (13 Dec 2026):** the Malay captions below are early drafts. The final Malay copy, rewritten in natural Malaysian casual Malay (see section 9), lives in the Notion **BIF Content Calendar**. Use Notion when posting.
+
 ### Post 1 — Myth: "Makan kambing naik darah tinggi?" 🧠
 **Format:** 5-slide carousel · **Visual:** Slide 1 big bold text over a photo of a lamb dish
 **Slides:** 1) "Makan kambing = darah tinggi?" 2) "Tiada bukti kukuh sepinggan kambing biasa naikkan tekanan darah dengan sendirinya." 3) "Yang biasanya jadi punca: GARAM 🧂" 4) Lihat pinggan kenduri: gulai masin, santan, goreng, air manis, makan 2x ganda 5) "Bukan salah kambing. Salah cara masak & banyaknya."
@@ -393,3 +395,35 @@ All 51 posts in Notion (BIF Content Calendar) were rewritten using this playbook
 - Keep all product-claim rules from section 1 (no "fresh"/"segar", no "grass-fed", "tak bau hamis" MS only).
 - Stories use real farm facts only. Any detail in [brackets] must be checked or personalised by Yusof before posting.
 - Kennedy-style deadlines and guarantees must be real. If the farm can't honour it, remove it.
+
+## 9. Malay voice guide (added 13 Dec 2026)
+
+The first drafts read like English translated into Malay. Use these rules for all Malay copy.
+
+**1. Pick one register and stick to it.** Use casual Malaysian Malay (bahasa santai) on FB, IG and Threads.
+- ✅ "korang" for the reader and "kami" for the farm.
+- ❌ Don't mix formal "anda" with "nak / tak / je / dah". That mix is the main reason the drafts sounded off.
+- Health disclaimer in the same voice: "Kalau ada darah tinggi, ikut nasihat doktor ya."
+
+**2. Write the way Malaysians talk, not translated English.**
+
+| ❌ Sounds translated | ✅ Sounds Malaysian |
+|---|---|
+| Keputusan paling penting berlaku di kedai, bukan di dapur. | Sebenarnya semua bermula masa korang pilih daging kat kedai. |
+| Itulah "aha" kami. | Masa tu baru kami faham. |
+| Kami nak tawarkan jalan yang lebih pendek. | Sebab tu kami pendekkan perjalanan daging dari ladang ke dapur korang. |
+| Kesilapan paling besar orang buat dengan kambing bukan makan dia. | Masalah kambing ni selalunya bukan pada dagingnya. Tapi pada cara kita masak. |
+| Input murah. Output murah. | Bagi makan yang murah, dapatlah hasil yang murah. |
+| Percuma. Jujur. Terus dari ladang. | Semua percuma, kami cerita terus terang, terus dari ladang. |
+| Ini yang naikkan. | Ni puncanya. |
+
+**3. Prefer flowing sentences to one-word fragments.** Hormozi-style punchy fragments work in English but feel stiff in Malay. Use connectors instead: *rupa-rupanya, sebab tu, cuba teka, tau tak, padahal, jadi, lepas tu*.
+
+**4. Use particles lightly.** A little *je, lah, ya, kan, pun* makes copy friendly, but don't add one to every sentence.
+
+**5. Keep the common Malaysian English loanwords:** swipe, save, share, follow, DM, delivery, freezer, team loin/team rack, shoutout.
+- Write *kat* (not *di*), *ni / tu* (not *ini / itu*), *senang* (not *mudah*) and *sikit* (not *sedikit*) in casual copy.
+
+**6. Food words:** use *sepeket*, *bakar* (not "roast"), *sudukan minyak yang terapung atas kuah*, *makan berpada-pada* and *kurang garam* (more common than "rendah garam").
+
+**7. LinkedIn stays in English.** The bilingual "EN:" lines in other captions stay short and plain.
