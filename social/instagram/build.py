@@ -177,12 +177,12 @@ POSTS = {}
 # P00 — Series launch (3)
 POSTS["P00-series-launch"] = lambda: [
     cover(1, 3, "Siri baru · " + TAG, 'Kambing<br><span class="accent">bukan musuh.</span>', "Kami nak buktikan.", "xl"),
-    statement(2, 3, "Satu per satu, kami jawab",
+    statement(2, 3, "Satu-satu kami jawab",
               "", theme="light", size="m").replace('<h1 class="m"></h1>',
               '<ul class="qs"><li>Darah tinggi<span>?</span></li><li>Kolesterol<span>?</span></li>'
               '<li>&ldquo;Panas&rdquo;<span>?</span></li><li>Bau hamis<span>?</span></li></ul>'),
     end(3, 3, "Mulai esok", 'Satu post,<br>satu mitos.', "Follow kami",
-        "Dari ladang keluarga kami di Gunung Pulai, Johor."),
+        "Terus dari ladang keluarga kami kat Gunung Pulai, Johor."),
 ]
 
 # P01 — Darah tinggi (6)
