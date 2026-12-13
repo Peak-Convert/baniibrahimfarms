@@ -136,7 +136,7 @@ Repeat the pattern for weeks 5–8 using the **idea bank** in section 4.
 ---
 
 ### Post 5 — PROMO: Local lamb, less than 1 month from slaughter 🛒
-**Format:** Product carousel · **Images:** `images/products/` — lamb-loin, lamb-shoulder, lamb-mince, shabu-shabu, meatballs, mutton-rack
+**Format:** Product carousel · **Images:** `images/products/` — lamb-loin, lamb-shoulder, mutton-legs, mutton-rack, mutton-cubes, meatballs (note: lamb-mince.jpg and shabu-shabu.jpg are BEEF products, so don't use them in lamb posts)
 **Lead with education, then sell.**
 
 **MS caption:**
@@ -145,11 +145,11 @@ Repeat the pattern for weeks 5–8 using the **idea bank** in section 4.
 > ✅ Tak bau hamis
 > ✅ Halal, disembelih sendiri dengan cara syarie
 > ✅ Terus dari ladang, tiada orang tengah
-> Pilihan: loin, bahu, daging kisar, shabu-shabu, bebola daging & banyak lagi.
+> Pilihan: loin, bahu, kaki, rack, kiub, bebola daging & banyak lagi.
 > 💬 WhatsApp +60 13-248 1071 atau order di baniibrahimfarms.com/order
 
 **EN caption:**
-> Most lamb in Malaysia and Singapore is imported and frozen for months. Ours comes from local, naturally fed sheep, sold frozen and in your kitchen less than a month from slaughter. No gamey smell, halal, straight from the farm. Loin, shoulder, mince, shabu-shabu, meatballs and more. WhatsApp +60 13-248 1071 to order. 🇲🇾🇸🇬
+> Most lamb in Malaysia and Singapore is imported and frozen for months. Ours comes from local, naturally fed sheep, sold frozen and in your kitchen less than a month from slaughter. No gamey smell, halal, straight from the farm. Loin, shoulder, leg, rack, cubes, meatballs and more. WhatsApp +60 13-248 1071 to order. 🇲🇾🇸🇬
 
 **Hashtags:** #DagingBiriBiri #HalalLamb #LambJohor #LambSingapore #BaniIbrahimFarms
 
@@ -237,7 +237,7 @@ Repeat the pattern for weeks 5–8 using the **idea bank** in section 4.
 | Leg | ⭐⭐⭐ Leaner | Roast, slow-cook, soup |
 | Shoulder | ⭐⭐ Medium | Kurma, slow braise |
 | Rack | ⭐ Richer | Special occasions, grill |
-| Mince | Varies | Burger, kebab, keema |
+| Cubes | Varies by part | Curry, soup |
 
 **MS caption:**
 > Nak makan kambing tapi jaga kesihatan? Mula dengan pilih bahagian yang betul. 👇
@@ -297,7 +297,7 @@ Repeat the pattern for weeks 5–8 using the **idea bank** in section 4.
 - Portion guide: what "satu tapak tangan" looks like for kids vs adults
 - Iron for women and teens: why haem iron matters
 - Kambing + ulam pairings (link to the farm's pesticide-free vegetables)
-- Shabu-shabu at home: light, brothy, low-oil
+- Lamb soup at home: light, brothy, low-oil
 
 **Farm transparency**
 - A day on the farm with Yusof (Reel)
