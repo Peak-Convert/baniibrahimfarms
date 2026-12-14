@@ -15,7 +15,7 @@
 |---|---|---|
 | 🧠 **Myth-busting** (darah tinggi, kolesterol, "panas", bau hamis) | 35% | The core of this campaign. Stops the scroll and gets people arguing in comments. |
 | 🥗 **Nutrition & cooking smart** (portion, cuts, low-salt recipes) | 25% | Gives people a way to eat lamb "the right way", without guilt. |
-| 🌾 **Farm transparency** (what our sheep eat, the farm, the family) | 20% | Proves the story. This is why the meat is different. |
+| 🌾 **Farm transparency** (what our sheep eat, the farm, the family) | 20% | Proves the story. Own sheep in Gunung Pulai = aqiqah, qurban, live sales. Lamb cuts come from our partner farm in Desaru: never call them "our sheep". |
 | 🛒 **Promotional** (lamb cuts, WhatsApp order, qurban/aqiqah) | 20% | Soft sell, always tied back to an education point. |
 
 **The core message, every time:**
@@ -104,12 +104,12 @@ Repeat the pattern for weeks 5–8 using the **idea bank** in section 4.
 
 ### Post 3 — Farm: "You are what your food ate" 🌾
 **Format:** 30–45s Reel · **Shots:** cutting napier grass → corn field → mixing silage → sheep eating → Yusof to camera
-**Voiceover (MS):** "Bayangkan dua orang. Seorang makan masakan rumah setiap hari. Seorang lagi makan burger dan mi segera sebab murah. Lima tahun lagi, nampak bezanya. Biri-biri pun sama. Dedak semata-mata ialah 'junk food' ladang. Biri-biri kami makan rumput yang kami potong sendiri, jagung kami sendiri, dan silaj buatan ladang. Apa yang biri-biri makan, itulah yang sampai ke pinggan anda."
+**Voiceover (MS):** "Bayangkan dua orang. Seorang makan masakan rumah setiap hari. Seorang lagi makan burger dan mi segera sebab murah. Lima tahun lagi, nampak bezanya. Biri-biri pun sama. Dedak semata-mata ialah 'junk food' ladang. Biri-biri kami makan rumput yang kami potong sendiri, jagung kami sendiri, dan silaj buatan ladang. Apa yang biri-biri makan, itulah yang sampai ke pinggan tetamu aqiqah anda."
 
 **Caption (MS):**
-> Apa yang biri-biri makan, itulah yang sampai ke pinggan anda. 🌽🌾
+> Apa yang biri-biri makan, itulah yang sampai ke pinggan tetamu aqiqah anda. 🌽🌾
 > Di Gunung Pulai, biri-biri kami makan rumput yang dipotong segar, jagung & sayur yang kami tanam sendiri, dan silaj buatan ladang. Bukan dedak semata-mata.
-> Hasilnya? Daging yang tak bau hamis. Lada hitam & garam pun dah cukup.
+> Biri-biri inilah yang kami sediakan untuk aqiqah, qurban dan jualan hidup.
 > 📍 Nak tengok sendiri? WhatsApp kami untuk lawatan ladang.
 
 **EN caption:**
@@ -143,9 +143,9 @@ Repeat the pattern for weeks 5–8 using the **idea bank** in section 4.
 
 **MS caption:**
 > Tahukah anda? Kebanyakan daging kambing di Malaysia & Singapura diimport dan dibekukan berbulan-bulan sebelum sampai ke dapur anda. 🚢❄️
-> Daging biri-biri kami dari biri-biri tempatan yang diberi makanan semulajadi. Dijual sejuk beku, dan sampai kepada anda kurang sebulan dari sembelihan.
+> Daging biri-biri kami datang dari ladang rakan kongsi kami di Desaru, ladang biri-biri terbesar dan paling mapan di Malaysia. Dijual sejuk beku, dan sampai kepada anda kurang sebulan dari sembelihan.
 > ✅ Tak bau hamis
-> ✅ Halal, disembelih sendiri dengan cara syarie
+> ✅ Halal, disembelih ikut syarak
 > ✅ Terus dari ladang, tiada orang tengah
 > Pilihan: loin, bahu, kaki, rack, kiub, bebola daging & banyak lagi.
 > 💬 WhatsApp +60 13-248 1071 atau order di baniibrahimfarms.com/order
