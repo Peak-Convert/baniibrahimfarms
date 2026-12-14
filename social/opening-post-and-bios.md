@@ -69,7 +69,7 @@ Bani Ibrahim Farms ialah ladang keluarga kat Gunung Pulai, Johor, yang diasaskan
 
 Biri-biri kami makan rumput yang dipotong segar, jagung & sayur yang kami tanam sendiri, dan silaj buatan ladang. Bukan dedak semata-mata. Biri-biri inilah yang kami sediakan untuk aqiqah, qurban dan jualan hidup.
 
-🥩 Daging biri-biri tempatan dari ladang rakan kongsi kami di Desaru, ladang biri-biri terbesar dan paling mapan di Malaysia (sejuk beku, sampai ke tangan korang kurang sebulan lepas disembelih)
+🥩 Daging biri-biri tempatan dari ladang Desaru dalam rangkaian ladang kami, ladang biri-biri terbesar dan paling mapan di Malaysia (sejuk beku, sampai ke tangan korang kurang sebulan lepas disembelih)
 🐑 Aqiqah & qurban ikut syarak, gambar & video dihantar ke emel korang dalam masa 10 hari
 🐏 Jual biri-biri hidup
 🥬 Sayur tanpa racun
@@ -98,7 +98,7 @@ Family halal sheep farm in Johor, Malaysia. Local lamb, aqiqah and qurban, direc
 ```
 Bani Ibrahim Farms is a family farm in Gunung Pulai, Johor, founded by Yusof Ibrahim. We have grown pesticide-free vegetables since 2015 and now raise our own sheep, fed on fresh-cut grass, our own corn and greens, and farm-made silage, not dedak-only.
 
-Most lamb sold in Malaysia and Singapore is imported and frozen for months. Our lamb cuts are local, from our partner farm in Desaru, Johor, Malaysia's largest and most established sheep farm. We are a cluster farm under Aliyah Rizq Holding, and the Desaru sheep are fed the same way as ours. They are sold frozen and reach customers less than a month from slaughter, with no gamey smell.
+Most lamb sold in Malaysia and Singapore is imported and frozen for months. Our lamb cuts are local, from the Desaru farm in our farm network, Malaysia's largest and most established sheep farm. The Desaru sheep are fed the same way as ours. They are sold frozen and reach customers less than a month from slaughter, with no gamey smell.
 
 What we offer:
 • Halal lamb cuts for households, restaurants and caterers

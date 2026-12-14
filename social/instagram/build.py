@@ -235,7 +235,7 @@ POSTS["P05-promo-daging-tempatan"] = lambda: [
     '<h1 style="margin-top:28px">Berbulan-bulan<br>atas kapal.</h1><p>Diimport, dibekukan, disimpan dalam gudang. Lepas tu baru sampai ke dapur korang.</p></div>'
     '<div class="b"><div class="kicker" style="color:var(--tallow)">Daging kami</div>'
     '<h1 style="margin-top:28px">Kurang<br><span class="accent">1 bulan</span><br>dari ladang.</h1>'
-    '<p>Dari ladang rakan kongsi kami di Desaru, Johor. Tak bau hamis.</p>'
+    '<p>Dari rangkaian ladang kami di Desaru, Johor. Tak bau hamis.</p>'
     f'<div class="mini" style="background-image:url({IMG}/lamb-cuts-promo.jpg)"></div></div></div>'
     f'<div class="footer" style="color:#fff;background:var(--oxblood)"><img src="{LOGO_W}"><span class="site">baniibrahimfarms.com</span><span class="pg">1/8</span></div></div>',
     product(2, 8, "lamb-loin.jpg", "Loin", "Panggang, goreng lada hitam. 150g sepeket.", tag="Biri-biri tempatan"),

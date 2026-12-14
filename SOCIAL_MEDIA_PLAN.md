@@ -15,7 +15,7 @@
 |---|---|---|
 | 🧠 **Myth-busting** (darah tinggi, kolesterol, "panas", bau hamis) | 35% | The core of this campaign. Stops the scroll and gets people arguing in comments. |
 | 🥗 **Nutrition & cooking smart** (portion, cuts, low-salt recipes) | 25% | Gives people a way to eat lamb "the right way", without guilt. |
-| 🌾 **Farm transparency** (what our sheep eat, the farm, the family) | 20% | Proves the story. Own sheep in Gunung Pulai = aqiqah, qurban, live sales. Lamb cuts come from our partner farm in Desaru (Aliyah Rizq Holding; BIF is a cluster farm, same feeding): never call them "our sheep". |
+| 🌾 **Farm transparency** (what our sheep eat, the farm, the family) | 20% | Proves the story. Own sheep in Gunung Pulai = aqiqah, qurban, live sales. Lamb cuts come from the Desaru farm in our farm network (same feeding): never call them "our sheep". |
 | 🛒 **Promotional** (lamb cuts, WhatsApp order, qurban/aqiqah) | 20% | Soft sell, always tied back to an education point. |
 
 **The core message, every time:**
@@ -143,7 +143,7 @@ Repeat the pattern for weeks 5–8 using the **idea bank** in section 4.
 
 **MS caption:**
 > Tahukah anda? Kebanyakan daging kambing di Malaysia & Singapura diimport dan dibekukan berbulan-bulan sebelum sampai ke dapur anda. 🚢❄️
-> Daging biri-biri kami datang dari ladang rakan kongsi kami di Desaru, ladang biri-biri terbesar dan paling mapan di Malaysia. Dijual sejuk beku, dan sampai kepada anda kurang sebulan dari sembelihan.
+> Daging biri-biri kami datang dari ladang Desaru dalam rangkaian ladang kami, ladang biri-biri terbesar dan paling mapan di Malaysia. Dijual sejuk beku, dan sampai kepada anda kurang sebulan dari sembelihan.
 > ✅ Tak bau hamis
 > ✅ Halal, disembelih ikut syarak
 > ✅ Terus dari ladang, tiada orang tengah
