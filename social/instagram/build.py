@@ -290,11 +290,11 @@ POSTS["P12-pakej-lean-lamb-cover"] = lambda: [
     '<div class="slide" style="padding:0"><div class="split" style="height:640px">'
     f'<div style="background:url({IMG}/lamb-loin.jpg) center/cover"></div>'
     f'<div style="background:url({IMG}/mutton-legs.jpg) center/cover"></div></div>'
-    '<div class="dark" style="height:710px;padding:64px 88px 0;display:flex;flex-direction:column">'
+    '<div class="dark" style="height:710px;padding:48px 88px 0;display:flex;flex-direction:column">'
     '<div class="kicker">Azam 2027 · ' + TAG + '</div><div class="rule" style="margin:24px 0 28px"></div>'
     '<h1 class="m">Pakej<br><span class="accent">Lean Lamb.</span></h1>'
-    '<p class="sub" style="margin-top:24px">Loin + kaki + 3 resepi kurang garam.</p>'
-    '<div><span class="pill" style="margin-top:28px;font-size:48px;padding:16px 36px">Tamat 31 Jan</span></div></div>'
+    '<p class="sub" style="margin-top:24px">Loin + kaki + tallow biri-biri + 3 resepi kurang garam.</p>'
+    '<div><span class="pill" style="margin-top:20px;font-size:48px;padding:16px 36px">Tamat 31 Jan</span></div></div>'
     f'<div class="footer" style="color:#fff;background:var(--oxblood)"><img src="{LOGO_W}"><span class="site">baniibrahimfarms.com</span><span class="pg">DM &ldquo;LEAN&rdquo;</span></div></div>'
 ]
 
