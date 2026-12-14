@@ -15,7 +15,7 @@
 |---|---|---|
 | 🧠 **Myth-busting** (darah tinggi, kolesterol, "panas", bau hamis) | 35% | The core of this campaign. Stops the scroll and gets people arguing in comments. |
 | 🥗 **Nutrition & cooking smart** (portion, cuts, low-salt recipes) | 25% | Gives people a way to eat lamb "the right way", without guilt. |
-| 🌾 **Farm transparency** (what our sheep eat, the farm, the family) | 20% | Proves the story. Own sheep in Gunung Pulai = aqiqah, qurban, live sales. Lamb cuts come from our partner farm in Desaru: never call them "our sheep". |
+| 🌾 **Farm transparency** (what our sheep eat, the farm, the family) | 20% | Proves the story. Own sheep in Gunung Pulai = aqiqah, qurban, live sales. Lamb cuts come from our partner farm in Desaru (Aliyah Rizq Holding; BIF is a cluster farm, same feeding): never call them "our sheep". |
 | 🛒 **Promotional** (lamb cuts, WhatsApp order, qurban/aqiqah) | 20% | Soft sell, always tied back to an education point. |
 
 **The core message, every time:**
