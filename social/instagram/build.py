@@ -9,6 +9,7 @@ Usage:  python3 social/instagram/build.py
 Output: social/instagram/<post>/<post>-<n>.png
 """
 import asyncio
+import sys
 import html
 import pathlib
 
@@ -192,7 +193,8 @@ POSTS["P01-darah-tinggi"] = lambda: [
     statement(3, 6, "Punca 1", '<span class="accent">Garam.</span>',
               "Rakyat Malaysia makan hampir <b>8g</b> sehari.<br>WHO cadangkan <b>bawah 5g</b>, lebih kurang 1 sudu teh.",
               size="xl", note="Sumber: MyCoSS 2017 (KKM); garis panduan natrium WHO."),
-    statement(4, 6, "Punca 2", 'Santan pekat<br>+ lauk <span class="accent">goreng.</span>', size="l"),
+    statement(4, 6, "Punca 2", 'Gorengan &amp;<br><span class="accent">air manis.</span>',
+              "Lauk goreng dalam minyak yang dipanaskan berulang kali.<br>Sirap manis segelas demi segelas.", size="l"),
     statement(5, 6, "Punca 3", 'Makan <span class="accent">2&ndash;3x</span> lebih banyak dari biasa.', size="l"),
     end(6, 6, "Bukan salah kambing", 'Kambing panggang + lada hitam + ulam = <span class="accent">lain cerita.</span>',
         "Save &amp; share", note=DOC),
@@ -253,7 +255,7 @@ POSTS["P07-kambing-panas"] = lambda: [
     cover(1, 5, "Mitos #3 · " + TAG, '&ldquo;Kambing<br><span class="accent">panas.&rdquo;</span>',
           "Sebenarnya bukan kambing yang buat korang rasa macam tu.", "xl"),
     statement(2, 5, "Punca 1", 'Makan<br><span class="accent">berlebihan.</span>', size="xl"),
-    statement(3, 5, "Punca 2", 'Santan &amp;<br><span class="accent">minyak.</span>', size="xl"),
+    statement(3, 5, "Punca 2", 'Gorengan &amp;<br><span class="accent">air manis.</span>', size="xl"),
     statement(4, 5, "Punca 3", 'Makan lewat malam,<br>kurang minum <span class="accent">air.</span>', size="l"),
     checklist(5, 5, "Petua ladang", 'Lain kali, <span class="accent">cuba ni:</span>',
               ["Makan berpada-pada", "Banyakkan ulam &amp; sayur", "Minum air cukup-cukup", "Jalan-jalan pagi esoknya"],
@@ -265,23 +267,23 @@ POSTS["P07-kambing-panas"] = lambda: [
 POSTS["P08-kolesterol"] = lambda: [
     checklist(1, 1, "Mitos #2 · " + TAG,
               'Kolesterol makanan <span class="accent">&ne;</span> kolesterol darah.',
-              ["Pilih kaki &amp; loin (kurang lemak)", "Buang lemak yang nampak", "Sudukan minyak yang terapung atas kuah"],
-              size="m", note="Nasihat ni dah berubah sejak 2015 (Garis Panduan Pemakanan AS). Tapi kambing memang ada lemak tepu, jadi pilih dengan bijak. "
+              ["Lemak kambing bawa vitamin A, D, E &amp; K", "Makan berpada-pada, tambah sayur", "Tumis guna lemak kambing, bukan minyak biji"],
+              size="m", note="Had harian kolesterol makanan dibuang dalam Garis Panduan Pemakanan AS 2015. Kambing ada lemak tepu dan garis panduan masih suruh kawal, jadi makan berpada-pada. "
               "Kalau ada masalah kolesterol, ikut nasihat doktor ya.").replace('<div class="swipe">Swipe &rarr;</div>', ""),
 ]
 
 # P10 — Panduan potongan (7)
 POSTS["P10-panduan-potongan"] = lambda: [
     cover(1, 7, "Panduan · " + TAG, 'Save ni sebelum beli kambing <span class="accent">lagi.</span>',
-          "Nak makan sihat, mula masa pilih daging kat kedai lagi.", "l", photo="lamb-mix.jpg"),
-    product(2, 7, "lamb-loin.jpg", "Loin", "Kurang lemak. Panggang, goreng lada hitam.", stars=3),
-    product(3, 7, "mutton-legs.jpg", "Kaki", "Kurang lemak. Bakar, sup, masak perlahan.", stars=3),
-    product(4, 7, "lamb-shoulder.jpg", "Bahu", "Sederhana. Kurma, masak lemak.", stars=2),
-    product(5, 7, "mutton-rack.jpg", "Rack", "Lebih berlemak. Simpan untuk majlis istimewa.", stars=1),
+          "Setiap potongan ada tempat dia. Ni panduan dari ladang kami.", "l", photo="lamb-mix.jpg"),
+    product(2, 7, "lamb-loin.jpg", "Loin", "Panggang, goreng lada hitam.", tag="Kurang lemak"),
+    product(3, 7, "mutton-legs.jpg", "Kaki", "Bakar, sup, masak perlahan.", tag="Kurang lemak"),
+    product(4, 7, "lamb-shoulder.jpg", "Bahu", "Kurma, masak lemak.", tag="Lemak sederhana"),
+    product(5, 7, "mutton-rack.jpg", "Rack", "Paling sedap dibakar. Untuk majlis istimewa.", tag="Paling berlemak"),
     product(6, 7, "mutton-cubes.jpg", "Kiub", "Bergantung pada bahagian. Kari, sup.", tag="Lemak: bergantung"),
-    checklist(7, 7, "2 tabiat kecil, kesan besar", 'Lepas dah pilih potongan:',
-              ["Buang lemak yang nampak sebelum masak", "Sudukan minyak yang terapung atas kuah"],
-              theme="dark", size="m", note="&#9733;&#9733;&#9733; = kurang lemak. &#9733; = lebih berlemak."),
+    checklist(7, 7, "Lemak kambing bukan musuh", 'Lepas dah pilih potongan:',
+              ["Simpan lemak kambing, guna untuk tumis", "Elak minyak biji: soya, jagung, kanola, bunga matahari", "Kawal garam, tambah sayur &amp; ulam"],
+              theme="dark", size="m", note="Lemak haiwan bawa vitamin A, D, E &amp; K yang larut lemak, dan lebih stabil bila dimasak."),
 ]
 
 # P12 — Lean Lamb cover (single)
@@ -289,11 +291,11 @@ POSTS["P12-pakej-lean-lamb-cover"] = lambda: [
     '<div class="slide" style="padding:0"><div class="split" style="height:640px">'
     f'<div style="background:url({IMG}/lamb-loin.jpg) center/cover"></div>'
     f'<div style="background:url({IMG}/mutton-legs.jpg) center/cover"></div></div>'
-    '<div class="dark" style="height:710px;padding:64px 88px 0;display:flex;flex-direction:column">'
+    '<div class="dark" style="height:710px;padding:48px 88px 0;display:flex;flex-direction:column">'
     '<div class="kicker">Azam 2027 · ' + TAG + '</div><div class="rule" style="margin:24px 0 28px"></div>'
     '<h1 class="m">Pakej<br><span class="accent">Lean Lamb.</span></h1>'
-    '<p class="sub" style="margin-top:24px">Loin + kaki + 3 resepi kurang garam.</p>'
-    '<div><span class="pill" style="margin-top:28px;font-size:48px;padding:16px 36px">Tamat 31 Jan</span></div></div>'
+    '<p class="sub" style="margin-top:24px">Loin + kaki + tallow biri-biri + 3 resepi kurang garam.</p>'
+    '<div><span class="pill" style="margin-top:20px;font-size:48px;padding:16px 36px">Tamat 31 Jan</span></div></div>'
     f'<div class="footer" style="color:#fff;background:var(--oxblood)"><img src="{LOGO_W}"><span class="site">baniibrahimfarms.com</span><span class="pg">DM &ldquo;LEAN&rdquo;</span></div></div>'
 ]
 
@@ -302,7 +304,10 @@ async def main():
     async with async_playwright() as pw:
         browser = await pw.chromium.launch(executable_path="/opt/pw-browsers/chromium" if pathlib.Path("/opt/pw-browsers/chromium").is_file() else None)
         page = await browser.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=1)
+        only = set(sys.argv[1:])
         for name, build in POSTS.items():
+            if only and name not in only:
+                continue
             folder = OUT / name
             folder.mkdir(parents=True, exist_ok=True)
             for old in folder.glob("*.png"):
