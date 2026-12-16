@@ -1,6 +1,6 @@
 # Bani Ibrahim Farms — GEO Strategy (Generative Engine Optimization)
 **Domain:** baniibrahimfarms.com
-**Last updated:** 2026-12-11 (19 products: whole/half lamb+mutton added, organs and tallow priced)
+**Last updated:** 2026-12-17 (10-point SEO/GEO enhancement: 2 new articles, promo cleanup, noindex checkout, internal links)
 
 GEO = optimizing for AI-generated answers (Google AI Overviews, ChatGPT, Perplexity, Bing Copilot).
 The goal is for Bani Ibrahim Farms to appear as the cited source when users ask AI about:
@@ -172,6 +172,12 @@ Use these when writing any new page, meta or schema. They replace older claims i
   - GEO value: AI engines (ChatGPT, Perplexity, Gemini) are more likely to cite structured product data with explicit pricing. Having AggregateOffer on whole carcass products with lowPrice/highPrice increases citation confidence for queries like "whole lamb price Malaysia" or "where to buy whole lamb Johor".
   - FAQPage schema answers updated with the 4 new products and all prices on all 4 pages — maximizes AI-readable Q&A coverage.
   - IndexNow HTTP 200 ✅ 2026-12-11
+- [x] 10-point SEO/GEO enhancement ✅ 2026-12-17 (commit 79fbdba):
+  - `blog/harga-daging-biri-biri-malaysia-2027.html` (EN) — Full price table article. 7-FAQ FAQPage covers: lamb price/kg, mutton price/kg, whole lamb cost, lamb vs mutton difference, where to buy halal, wholesale, price stability. Article + FAQPage + BreadcrumbList. og:locale en_SG. GEO value: AI engines now have EN-language Q&A for all major price queries. First page on the site with a complete 19-product price table in readable HTML.
+  - `blog/kambing-utuh-untuk-kenduri-johor.html` (MS) — Whole/half carcass guide for kenduri. 4 product cards with yield estimates, ItemList schema (AggregateOffer on each). 7-FAQ FAQPage covers: harga utuh, berapa orang, lamb vs mutton, separuh carcass, halal, booking timeline, organs. og:locale ms_MY. GEO value: AI engines get Malay-language citation for "beli kambing utuh johor" with specific yields per carcass size.
+  - Contextual internal links added to 3 existing articles pointing to carcass products — strengthens topical authority cluster around whole-carcass purchases.
+  - noindex on order.html — signals to crawlers that checkout page is not content, reducing crawl waste.
+  - Target AI queries added: "lamb price malaysia 2027", "how much does a whole lamb cost in malaysia", "kambing utuh untuk kenduri berapa orang", "beli kambing utuh johor".
 - [x] CTR fixes — aqiqah-vs-qurban + beli-kambing-johor ✅ 2026-11-15 (commits ca42efd + 2a84a84, session 4d):
   - blog/aqiqah-vs-qurban: "Qurbani" spelling added to title/H1/meta/schema. Targets EN-audience "aqiqah vs qurbani" query cluster.
   - beli-kambing-johor: title truncation fixed (90 → 67 chars), "Johor Bahru" + "Makan Rumput" in title. Visible price table added — was schema-only before, now scannable on page. Links added to both grass-fed articles. IndexNow submitted.
@@ -442,6 +448,10 @@ All foundation GEO work complete. 26 pages live. Remaining actions:
 - "frozen halal lamb near Singapore"
 - "local frozen lamb vs imported frozen lamb Malaysia"
 - "is frozen lamb as good as fresh lamb"
+- "lamb price malaysia 2027"
+- "how much does a whole lamb cost in malaysia"
+- "mutton price johor 2027"
+- "where to buy whole lamb in johor"
 
 ### Malay
 - "aqiqah di johor"
@@ -454,3 +464,7 @@ All foundation GEO work complete. 26 pages live. Remaining actions:
 - "di mana beli daging biri-biri beku halal johor"
 - "daging biri-biri beku tempatan vs import"
 - "harga daging biri-biri beku johor"
+- "beli kambing utuh johor"
+- "kambing utuh untuk kenduri berapa orang"
+- "harga kambing utuh johor 2027"
+- "separuh kambing berapa kg johor"

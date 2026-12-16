@@ -1,7 +1,7 @@
 # Bani Ibrahim Farms — SEO Strategy & Enhancement Plan
 **Domain:** baniibrahimfarms.com
 **Location:** Gunung Pulai, Johor, Malaysia
-**Last updated:** 2026-12-11 (19 products: whole/half lamb+mutton, organs and tallow priced)
+**Last updated:** 2026-12-17 (10-point SEO/GEO enhancement: 2 new articles, promo cleanup, noindex checkout, internal links)
 
 ---
 
@@ -201,6 +201,17 @@ Use these when writing any new page, meta or schema. They replace older claims i
   - **sitemap.xml:** lastmod 2026-12-11 for all 4 pages.
   - **IndexNow:** HTTP 200 — all 4 URLs submitted 2026-12-11.
   - **GSC:** manual UI indexing request needed for the 2 service pages.
+- [x] 10-point SEO/GEO enhancement ✅ 2026-12-17 (commit 79fbdba):
+  - **Promo cleanup:** Expired year-end promo banners, `price-badge`, `price-until`, and `price-was` struck prices removed from both lamb service pages (EN + MS). Pages now show clean current pricing year-round.
+  - **Qurban urgency updated:** Hero + urgency banner on qurban-johor now reads "Eid al-Adha 2027 is expected on 27 May 2027. That is 5 months away."
+  - **noindex on order.html:** Prevents thin-content penalty; checkout page no longer indexable.
+  - **New blog: `blog/harga-daging-biri-biri-malaysia-2027.html`** (EN) — Full price table (19 cuts in 4 tables: lamb carcass, mutton carcass, retail cuts, organs/tallow), Lamb vs Mutton explainer, 7-FAQ FAQPage. Author: Yusof Ibrahim. og:locale en_SG. Targets: "lamb price malaysia 2027", "whole lamb price malaysia", "mutton price johor".
+  - **New blog: `blog/kambing-utuh-untuk-kenduri-johor.html`** (MS) — 4 carcass product cards, yield estimator table, Lamb vs Mutton for kenduri section, 3-step order guide, 7-FAQ. Author: Umar Yusof. og:locale ms_MY. ItemList schema (4 products with AggregateOffer). Targets: "beli kambing utuh johor", "kambing untuk kenduri johor", "harga kambing utuh johor".
+  - **Internal links:** Contextual carcass product links added to `cara-pilih-kambing.html`, `harga-aqiqah-johor.html`, and `cara-ternakan-kambing-johor.html` (all link to /daging-biri-biri-johor).
+  - **blog/index.html:** 2 new article cards (positions 23+24), CollectionPage schema ItemList updated, dateModified 2026-12-16.
+  - **sitemap.xml:** 2 new URLs added; lastmod bumped to 2026-12-16 on all changed pages (daging-biri-biri-johor, fresh-halal-lamb-cuts-johor, qurban-johor, cara-ternakan-kambing-johor, blog/). Total: 39 URLs.
+  - **IndexNow:** HTTP 200 — 10 URLs submitted 2026-12-17.
+  - **Pending:** Manual GSC UI indexing request for 2 new blog articles.
 
 ---
 
