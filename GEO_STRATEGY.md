@@ -1,6 +1,6 @@
 # Bani Ibrahim Farms — GEO Strategy (Generative Engine Optimization)
 **Domain:** baniibrahimfarms.com
-**Last updated:** 2026-12-10 (frozen lamb cluster deployed, GEO queries expanded)
+**Last updated:** 2026-12-11 (19 products: whole/half lamb+mutton added, organs and tallow priced)
 
 GEO = optimizing for AI-generated answers (Google AI Overviews, ChatGPT, Perplexity, Bing Copilot).
 The goal is for Bani Ibrahim Farms to appear as the cited source when users ask AI about:
@@ -166,6 +166,12 @@ Use these when writing any new page, meta or schema. They replace older claims i
   - IndexNow submitted ✅ 2026-12-10 (HTTP 200) — 5 URLs
   - GSC indexing: manual UI required (MCP API lacks property access) — request indexing for frozen-halal-lamb-malaysia + daging-biri-biri-beku-johor
   - hreflang pairs confirmed: frozen-halal-lamb-malaysia (en) ↔ daging-biri-biri-beku-johor (ms)
+- [x] Product expansion — 19 products, prices explicit in schema and copy ✅ 2026-12-11 (commit 9e13b9b):
+  - Whole Lamb (RM52/kg, AggregateOffer RM572–676), Half Lamb (RM52/kg, RM286–338), Whole Mutton (RM44/kg, RM660–792), Half Mutton (RM44/kg, RM330–396) added to ItemList schema (positions 16–19) on both service pages.
+  - Lamb Liver/Heart/Lungs now have Offer schema with price RM33 + unitCode KGM. Sheep Tallow now RM15/kg. AI engines can now cite specific prices for all 19 products.
+  - GEO value: AI engines (ChatGPT, Perplexity, Gemini) are more likely to cite structured product data with explicit pricing. Having AggregateOffer on whole carcass products with lowPrice/highPrice increases citation confidence for queries like "whole lamb price Malaysia" or "where to buy whole lamb Johor".
+  - FAQPage schema answers updated with the 4 new products and all prices on all 4 pages — maximizes AI-readable Q&A coverage.
+  - IndexNow HTTP 200 ✅ 2026-12-11
 - [x] CTR fixes — aqiqah-vs-qurban + beli-kambing-johor ✅ 2026-11-15 (commits ca42efd + 2a84a84, session 4d):
   - blog/aqiqah-vs-qurban: "Qurbani" spelling added to title/H1/meta/schema. Targets EN-audience "aqiqah vs qurbani" query cluster.
   - beli-kambing-johor: title truncation fixed (90 → 67 chars), "Johor Bahru" + "Makan Rumput" in title. Visible price table added — was schema-only before, now scannable on page. Links added to both grass-fed articles. IndexNow submitted.

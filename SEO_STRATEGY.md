@@ -1,7 +1,7 @@
 # Bani Ibrahim Farms — SEO Strategy & Enhancement Plan
 **Domain:** baniibrahimfarms.com
 **Location:** Gunung Pulai, Johor, Malaysia
-**Last updated:** 2026-12-10 (frozen lamb cluster, schema fixes, brand guideline sync)
+**Last updated:** 2026-12-11 (19 products: whole/half lamb+mutton, organs and tallow priced)
 
 ---
 
@@ -193,6 +193,14 @@ Use these when writing any new page, meta or schema. They replace older claims i
   - sayur-segar: location section (6 towns) added
   - manfaat-susu-kambing: title/meta/OG "near me", FAQPage 2 new location Q&As, location section + 2 visible accordions, dateModified 2026-11-06
   - Targets: "susu kambing near me" pos 10.4 (17 impr), "susu kambing segar near me" pos 8.5 (13 impr), "beza susu lembu dengan susu kambing" pos 7 (4 impr) — all 0 clicks
+- [x] Product expansion — 19 products on both lamb pages ✅ 2026-12-11 (commit 9e13b9b):
+  - **New products:** Whole Lamb (RM52/kg, 11–13kg, est. RM572–676), Half Lamb (RM52/kg, est. RM286–338), Whole Mutton (RM44/kg, 15–18kg, est. RM660–792), Half Mutton (RM44/kg, est. RM330–396). Lamb = sheep under 1 year; Mutton = sheep over 1 year.
+  - **Organs priced:** Lamb Liver/Heart/Lungs RM33/kg, Sheep Tallow RM15/kg (were WhatsApp-only before). Cards now show price-row with RM amount + /kg unit.
+  - **Schema:** Whole/Half Lamb+Mutton as positions 16–19 in ItemList with AggregateOffer (lowPrice/highPrice). Organs at positions 12–15 updated with Offer + price + unitCode KGM. LocalBusiness and ItemList descriptions updated to 19 products.
+  - **Copy:** meta, OG, hero sub-copy, section-label, FAQ schema, visible FAQ — all updated "15 cuts" → "19 products" across both service pages + both blog articles (4 files total).
+  - **sitemap.xml:** lastmod 2026-12-11 for all 4 pages.
+  - **IndexNow:** HTTP 200 — all 4 URLs submitted 2026-12-11.
+  - **GSC:** manual UI indexing request needed for the 2 service pages.
 
 ---
 
