@@ -1156,3 +1156,16 @@ footer {
   .footer-grid ul.footer-links li { margin: 0; }
   .footer-grid .footer-col:last-child ul.footer-links { columns: 1; }
 }
+
+/* ── Mobile: tables and FAQ toggles ──
+   Tighter table cells so price/comparison tables fit phone screens
+   without sideways swiping; taller <summary> hit area (~44px) without
+   changing how the FAQ looks. */
+details > summary { padding: 10px 0; margin: -10px 0; }
+@media (max-width: 600px) {
+  table th, table td {
+    padding: 10px 8px !important;
+    font-size: 13px !important;
+    line-height: 1.45;
+  }
+}
