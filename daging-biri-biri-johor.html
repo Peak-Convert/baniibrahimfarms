@@ -10,7 +10,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="theme-color" content="#211A19">
   <title>Daging Biri-Biri Beku Johor 2027 | Kurang 1 Bulan dari Sembelih | Bani Ibrahim Farms</title>
-  <meta name="description" content="Daging biri-biri beku dari ladang biri-biri terbesar di Malaysia. Kurang 1 bulan dari sembelih, tidak berbau hamis. 26 produk halal termasuk kambing dan biri-biri utuh/separuh. Ambil di JB atau hantar dalam Johor. WhatsApp +60132481071.">
+  <meta name="description" content="Daging biri-biri beku dari ladang biri-biri terbesar di Malaysia. Kurang 1 bulan dari sembelih, tidak berbau hamis. 28 produk halal termasuk kambing dan biri-biri utuh/separuh. Ambil di JB atau hantar dalam Johor. WhatsApp +60132481071.">
   <meta name="keywords" content="daging biri-biri beku johor, beli daging biri-biri beku johor, harga daging biri-biri beku, daging beku halal johor, frozen lamb johor, mutton beku johor, daging biri-biri tempatan beku, beli daging biri-biri online johor, daging biri-biri beku halal, frozen mutton johor bahru, daging biri-biri segar johor, daging kambing potong johor, beli daging biri-biri johor, mutton rack johor, lamb cuts johor, mutton johor, shabu shabu kambing johor, daging kambing segar johor bahru, daging biri-biri tempatan malaysia, daging biri-biri halal johor, daging cincang biri-biri johor, biri-biri dorper, daging dorper johor, beza lamb dan mutton, lamb vs mutton">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://baniibrahimfarms.com/daging-biri-biri-johor">
@@ -19,7 +19,7 @@
 
   <!-- Open Graph -->
   <meta property="og:title" content="Daging Biri-Biri Beku Johor 2027 | Kurang 1 Bulan dari Sembelih | Bani Ibrahim Farms">
-  <meta property="og:description" content="Daging biri-biri beku tempatan dari ladang terbesar di Malaysia. Kurang 1 bulan dari sembelih, tidak berbau hamis. 26 produk halal termasuk kambing utuh dan separuh. Ambil di JB atau hantar dalam Johor.">
+  <meta property="og:description" content="Daging biri-biri beku tempatan dari ladang terbesar di Malaysia. Kurang 1 bulan dari sembelih, tidak berbau hamis. 28 produk halal termasuk kambing utuh dan separuh. Ambil di JB atau hantar dalam Johor.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://baniibrahimfarms.com/daging-biri-biri-johor">
   <meta property="og:locale" content="ms_MY">
@@ -47,6 +47,8 @@
       border-radius: 12px;
       overflow: hidden;
       transition: box-shadow 0.2s, transform 0.2s;
+      display: flex;
+      flex-direction: column;
     }
     .product-card:hover {
       box-shadow: 0 8px 24px rgba(0,0,0,0.10);
@@ -54,14 +56,22 @@
     }
     .product-card img {
       width: 100%;
-      height: 300px;
+      height: auto;
+      aspect-ratio: 4 / 3;
       object-fit: contain;
       background: #0d0d0d;
       display: block;
     }
+    .product-card img.real-photo { object-fit: cover; background: #2a2118; }
     .product-card-body {
       padding: 16px 18px 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
     }
+    /* push price + order link to the bottom so they line up across a row */
+    .product-card-body .product-price { margin-top: auto; }
+    .product-card-body > a { align-self: flex-start; }
     .product-card-body h3 {
       font-size: 17px;
       color: var(--green);
@@ -159,9 +169,6 @@
         grid-template-columns: 1fr;
         gap: 16px;
       }
-      .product-card img {
-        height: 240px;
-      }
       .product-card-body {
         padding: 14px 16px 18px;
       }
@@ -174,9 +181,6 @@
     @media (min-width: 601px) and (max-width: 900px) {
       .product-grid {
         grid-template-columns: repeat(2, 1fr);
-      }
-      .product-card img {
-        height: 260px;
       }
       .cut-guide-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -193,7 +197,7 @@
     "@context": "https://schema.org",
     "@type": ["LocalBusiness", "FoodEstablishment"],
     "name": "Bani Ibrahim Farms",
-    "description": "Pengedar utama daging biri-biri beku tempatan di Johor, kurang 1 bulan dari sembelih. 26 produk halal dari ladang biri-biri terbesar di Malaysia. Lamb Rack, Shoulder, Loin, Cube, Meatballs, Sausages, organ, Lemak Kambing, Kambing Utuh dan Separuh.",
+    "description": "Pengedar utama daging biri-biri beku tempatan di Johor, kurang 1 bulan dari sembelih. 28 produk halal dari ladang biri-biri terbesar di Malaysia. Lamb Rack, Shoulder, Loin, Cube, Meatballs, Sausages, organ, Lemak Kambing, Kambing Utuh dan Separuh.",
     "url": "https://baniibrahimfarms.com/daging-biri-biri-johor",
     "logo": "https://baniibrahimfarms.com/logo-512.png",
     "telephone": "+60132481071",
@@ -224,13 +228,13 @@
   }
   </script>
 
-  <!-- Schema: ItemList (26 products) -->
+  <!-- Schema: ItemList (28 products) -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "Potongan Daging Biri-Biri Tempatan di Johor",
-  "description": "26 produk daging biri-biri tempatan halal dari ladang tempatan terbesar di Malaysia. Lamb RM52/kg, Mutton RM44/kg, organ RM33/kg, lemak RM15/kg. Kambing utuh dan separuh tersedia. Kurang 1 bulan dari sembelih.",
+  "description": "28 produk daging biri-biri tempatan halal dari ladang tempatan terbesar di Malaysia. Lamb RM52/kg, Mutton RM44/kg, organ RM33/kg, lemak RM15/kg. Kambing utuh dan separuh tersedia. Kurang 1 bulan dari sembelih.",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -243,7 +247,7 @@
           "@type": "Brand",
           "name": "Bani Ibrahim Farms"
         },
-        "image": "https://baniibrahimfarms.com/images/products/mutton-cubes.jpg",
+        "image": "https://baniibrahimfarms.com/images/products/real/cube.jpg",
         "offers": {
           "@type": "Offer",
           "url": "https://baniibrahimfarms.orderla.co/p/lamb-cube",
@@ -265,7 +269,7 @@
           "@type": "Brand",
           "name": "Bani Ibrahim Farms"
         },
-        "image": "https://baniibrahimfarms.com/images/products/mutton-rack.jpg",
+        "image": "https://baniibrahimfarms.com/images/products/real/rack.jpg",
         "offers": {
           "@type": "Offer",
           "url": "https://baniibrahimfarms.orderla.co/p/lamb-rack",
@@ -287,7 +291,7 @@
           "@type": "Brand",
           "name": "Bani Ibrahim Farms"
         },
-        "image": "https://baniibrahimfarms.com/images/products/lamb-shoulder.jpg",
+        "image": "https://baniibrahimfarms.com/images/products/real/shoulder.jpg",
         "offers": {
           "@type": "Offer",
           "url": "https://baniibrahimfarms.orderla.co/p/lamb-shoulder",
@@ -309,7 +313,7 @@
           "@type": "Brand",
           "name": "Bani Ibrahim Farms"
         },
-        "image": "https://baniibrahimfarms.com/images/products/mutton-legs.jpg",
+        "image": "https://baniibrahimfarms.com/images/products/real/leg.jpg",
         "offers": {
           "@type": "Offer",
           "url": "https://baniibrahimfarms.orderla.co/p/lamb-leg",
@@ -637,7 +641,7 @@
         "@type": "Product",
         "name": "Mutton Leg (Kaki)",
         "description": "Kaki mutton Dorper, daripada biri-biri melebihi umur 1 tahun. Lembut dan empuk dengan rasa lebih kaya daripada lamb. Untuk kari, gulai, kambing golek dan panggang perlahan. RM51.50/kg.",
-        "image": "https://baniibrahimfarms.com/images/products/mutton-legs.jpg",
+        "image": "https://baniibrahimfarms.com/images/products/real/leg.jpg",
         "brand": {
           "@type": "Brand",
           "name": "Bani Ibrahim Farms"
@@ -658,7 +662,7 @@
         "@type": "Product",
         "name": "Mutton Shoulder (Bahu)",
         "description": "Bahu mutton Dorper bertulang. Kaya dengan lemak semula jadi dan rasa yang mendalam. Potongan klasik untuk kari kambing, beriani dan masakan yang direneh lama. RM49.50/kg.",
-        "image": "https://baniibrahimfarms.com/images/products/lamb-shoulder.jpg",
+        "image": "https://baniibrahimfarms.com/images/products/real/shoulder.jpg",
         "brand": {
           "@type": "Brand",
           "name": "Bani Ibrahim Farms"
@@ -679,7 +683,7 @@
         "@type": "Product",
         "name": "Mutton Rack (Rusuk)",
         "description": "Rusuk mutton Dorper. Lebih berisi dan kaya rasa berbanding lamb rack, tetap lembut dan empuk. Bakar atau panggang dengan garam dan lada hitam. RM66.00/kg.",
-        "image": "https://baniibrahimfarms.com/images/products/mutton-rack.jpg",
+        "image": "https://baniibrahimfarms.com/images/products/real/rack.jpg",
         "brand": {
           "@type": "Brand",
           "name": "Bani Ibrahim Farms"
@@ -700,7 +704,7 @@
         "@type": "Product",
         "name": "Mutton Cube (Kiub)",
         "description": "Mutton Dorper dipotong dadu untuk kari, rendang, sup kambing dan stew. Kekal bentuk dan menyerap rempah dalam masakan yang lama. RM48.50/kg.",
-        "image": "https://baniibrahimfarms.com/images/products/mutton-cubes.jpg",
+        "image": "https://baniibrahimfarms.com/images/products/real/cube.jpg",
         "brand": {
           "@type": "Brand",
           "name": "Bani Ibrahim Farms"
@@ -763,7 +767,7 @@
         "@type": "Product",
         "name": "Mutton Loin",
         "description": "Loin mutton Dorper. Bahagian paling lembut daripada mutton, dengan rasa lebih penuh berbanding lamb loin. Untuk bakar, goreng atau panggang. RM57.90/kg.",
-        "image": "https://baniibrahimfarms.com/images/products/lamb-loin.jpg",
+        "image": "https://baniibrahimfarms.com/images/products/real/loin.jpg",
         "brand": {
           "@type": "Brand",
           "name": "Bani Ibrahim Farms"
@@ -773,6 +777,48 @@
           "availability": "https://schema.org/InStoreOnly",
           "priceCurrency": "MYR",
           "price": "57.90",
+          "unitCode": "KGM"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "item": {
+        "@type": "Product",
+        "name": "Lamb Chump (Pinggul)",
+        "description": "Potongan pinggul lamb, di antara loin dan kaki. Berisi dan lembut, dengan tulang bulat dan lapisan lemak di tepi. Untuk bakar, goreng atau panggang. RM72.90/kg.",
+        "image": "https://baniibrahimfarms.com/images/products/real/chump.jpg",
+        "brand": {
+          "@type": "Brand",
+          "name": "Bani Ibrahim Farms"
+        },
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStoreOnly",
+          "priceCurrency": "MYR",
+          "price": "72.90",
+          "unitCode": "KGM"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "item": {
+        "@type": "Product",
+        "name": "Mutton Chump (Pinggul)",
+        "description": "Potongan pinggul mutton Dorper, di antara loin dan kaki. Berisi, lembut dan empuk dengan rasa lebih penuh. Untuk bakar, panggang atau masak perlahan. RM54.90/kg.",
+        "image": "https://baniibrahimfarms.com/images/products/real/chump.jpg",
+        "brand": {
+          "@type": "Brand",
+          "name": "Bani Ibrahim Farms"
+        },
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStoreOnly",
+          "priceCurrency": "MYR",
+          "price": "54.90",
           "unitCode": "KGM"
         }
       }
@@ -790,12 +836,12 @@
       {
         "@type": "Question",
         "name": "Di mana boleh beli daging biri-biri tempatan di Johor?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Bani Ibrahim Farms ialah pengedar utama daging biri-biri tempatan di Johor. Kami mengedarkan daging dari ladang Desaru dalam rangkaian ladang kami, ladang biri-biri terbesar dan paling mapan di Malaysia. 26 produk tersedia termasuk Lamb Rack, Shoulder, Loin, Leg, Cube, Meatballs, Sausages, organ, Lemak Kambing, Kambing Utuh, Separuh Kambing, Biri-Biri Utuh dan Separuh Biri-Biri. WhatsApp +60132481071 untuk harga dan stok semasa."}
+        "acceptedAnswer": {"@type": "Answer", "text": "Bani Ibrahim Farms ialah pengedar utama daging biri-biri tempatan di Johor. Kami mengedarkan daging dari ladang Desaru dalam rangkaian ladang kami, ladang biri-biri terbesar dan paling mapan di Malaysia. 28 produk tersedia termasuk Lamb Rack, Shoulder, Loin, Leg, Cube, Meatballs, Sausages, organ, Lemak Kambing, Kambing Utuh, Separuh Kambing, Biri-Biri Utuh dan Separuh Biri-Biri. WhatsApp +60132481071 untuk harga dan stok semasa."}
       },
       {
         "@type": "Question",
         "name": "Apakah potongan daging biri-biri yang tersedia?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Kami menyediakan 26 produk: Lamb Leg, Lamb Shoulder, Lamb Mix, Lamb Rack, Lamb Loin, Lamb Cube, Meatball, Minced Beef, Shabu-Shabu Beef, Sausages, Mutton Shank, Mutton Leg, Mutton Shoulder, Mutton Mix, Mutton Rack, Mutton Loin, Mutton Cube, Mutton Shabu-Shabu, Hati Biri-Biri (RM33/kg), Jantung Biri-Biri (RM33/kg), Paru Biri-Biri (RM33/kg), Lemak Kambing (RM15/kg), Kambing Utuh (RM52/kg, 11-13kg), Separuh Kambing (RM52/kg), Biri-Biri Utuh (RM44/kg, 15-18kg) dan Separuh Biri-Biri (RM44/kg). WhatsApp kami untuk semak stok semasa kerana ketersediaan stok berubah-ubah."}
+        "acceptedAnswer": {"@type": "Answer", "text": "Kami menyediakan 28 produk: Lamb Leg, Lamb Shoulder, Lamb Mix, Lamb Rack, Lamb Loin, Lamb Chump, Lamb Cube, Meatball, Minced Beef, Shabu-Shabu Beef, Sausages, Mutton Shank, Mutton Leg, Mutton Shoulder, Mutton Mix, Mutton Rack, Mutton Loin, Mutton Chump, Mutton Cube, Mutton Shabu-Shabu, Hati Biri-Biri (RM33/kg), Jantung Biri-Biri (RM33/kg), Paru Biri-Biri (RM33/kg), Lemak Kambing (RM15/kg), Kambing Utuh (RM52/kg, 11-13kg), Separuh Kambing (RM52/kg), Biri-Biri Utuh (RM44/kg, 15-18kg) dan Separuh Biri-Biri (RM44/kg). WhatsApp kami untuk semak stok semasa kerana ketersediaan stok berubah-ubah."}
       },
       {
         "@type": "Question",
@@ -864,7 +910,7 @@
     "name": "Daging Biri-Biri Beku Johor | Kurang 1 Bulan dari Sembelih | Bani Ibrahim Farms",
     "url": "https://baniibrahimfarms.com/daging-biri-biri-johor",
     "inLanguage": "ms",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "speakable": {"@type":"SpeakableSpecification","cssSelector":[".speakable"]},
     "breadcrumb": {
       "@type": "BreadcrumbList",
@@ -921,7 +967,7 @@
     </nav>
     <p class="section-label">Beku · Kurang 1 Bulan dari Sembelih · Halal · Johor</p>
     <h1 class="page-hero-h1">Daging Biri-Biri Beku.<br><span style="color:var(--gold)">Johor. Kurang 1 Bulan dari Sembelih.</span></h1>
-    <p class="page-hero-sub speakable">Kami pengedar utama daging biri-biri tempatan di Johor, dari ladang biri-biri terbesar dan paling mapan di Malaysia. Kurang 1 bulan dari sembelih ke tangan anda, tidak berbau hamis, dan antara harga paling berpatutan untuk kualiti sebegini. 26 produk tersedia termasuk kambing utuh dan separuh. Halal. Ambil di JB atau penghantaran dalam Johor.</p>
+    <p class="page-hero-sub speakable">Kami pengedar utama daging biri-biri tempatan di Johor, dari ladang biri-biri terbesar dan paling mapan di Malaysia. Kurang 1 bulan dari sembelih ke tangan anda, tidak berbau hamis, dan antara harga paling berpatutan untuk kualiti sebegini. 28 produk tersedia termasuk kambing utuh dan separuh. Halal. Ambil di JB atau penghantaran dalam Johor.</p>
     <div class="hero-ctas" style="margin-top:32px;">
       <a href="https://baniibrahimfarms.orderla.co/" class="btn btn-primary">
         Pesan Sekarang. Bayar Online.
@@ -1013,13 +1059,13 @@
       <div style="padding:28px;background:var(--white);border:2px solid var(--green);border-radius:12px;">
         <h3 style="color:var(--green);margin-bottom:6px;">Lamb</h3>
         <p style="margin:0 0 14px;font-size:13px;font-weight:600;color:var(--accent-text);text-transform:uppercase;letter-spacing:0.5px;">Biri-biri bawah umur 1 tahun</p>
-        <p style="color:var(--text-light);line-height:1.8;margin:0;">Lembut dan empuk. Oleh kerana biri-biri lebih muda, lamb lebih lembut antara kedua-duanya, dengan rasa yang ringan dan bersih. Lamb Leg, Shoulder, Rack, Loin, Cube, Kambing Utuh dan Separuh Kambing kami semuanya lamb.</p>
+        <p style="color:var(--text-light);line-height:1.8;margin:0;">Lembut dan empuk. Oleh kerana biri-biri lebih muda, lamb lebih lembut antara kedua-duanya, dengan rasa yang ringan dan bersih. Lamb Leg, Shoulder, Rack, Loin, Chump, Cube, Kambing Utuh dan Separuh Kambing kami semuanya lamb.</p>
       </div>
 
       <div style="padding:28px;background:var(--white);border:1px solid var(--border);border-radius:12px;">
         <h3 style="color:var(--text);margin-bottom:6px;">Mutton</h3>
         <p style="margin:0 0 14px;font-size:13px;font-weight:600;color:var(--accent-text);text-transform:uppercase;letter-spacing:0.5px;">Biri-biri melebihi umur 1 tahun</p>
-        <p style="color:var(--text-light);line-height:1.8;margin:0;">Juga lembut dan empuk, dengan rasa yang lebih kaya dan mendalam. Cuma kurang sedikit lembut berbanding lamb. Sesuai untuk kari, gulai, kambing golek dan masakan yang dimasak lama. Mutton Leg, Shoulder, Mix, Rack, Loin, Cube, Shabu-Shabu, Shank, Biri-Biri Utuh dan Separuh Biri-Biri kami semuanya mutton.</p>
+        <p style="color:var(--text-light);line-height:1.8;margin:0;">Juga lembut dan empuk, dengan rasa yang lebih kaya dan mendalam. Cuma kurang sedikit lembut berbanding lamb. Sesuai untuk kari, gulai, kambing golek dan masakan yang dimasak lama. Mutton Leg, Shoulder, Mix, Rack, Loin, Chump, Cube, Shabu-Shabu, Shank, Biri-Biri Utuh dan Separuh Biri-Biri kami semuanya mutton.</p>
       </div>
 
     </div>
@@ -1042,7 +1088,7 @@
     <div class="product-grid">
 
       <div class="product-card">
-        <img src="/images/products/mutton-legs.jpg" alt="Lamb Leg Johor — daging kaki biri-biri halal tempatan 125g sepek" loading="lazy" width="848" height="1264">
+        <img class="real-photo" src="/images/products/real/leg.jpg" alt="Lamb Leg Johor — daging kaki biri-biri halal tempatan 125g sepek" loading="lazy" width="1200" height="900">
         <div class="product-card-body">
           <h3>Lamb Leg</h3>
           <p>Stik kaki biri-biri dengan tulang sumsum. Padat dan berperisa semula jadi. Untuk sup, kari, atau digoreng pantas. 125g sepek.</p>
@@ -1057,7 +1103,7 @@
       </div>
 
       <div class="product-card">
-        <img src="/images/products/lamb-shoulder.jpg" alt="Lamb Shoulder Johor — daging bahu biri-biri halal tempatan 150g sepek" loading="lazy" width="1024" height="1535">
+        <img class="real-photo" src="/images/products/real/shoulder.jpg" alt="Lamb Shoulder Johor — daging bahu biri-biri halal tempatan 150g sepek" loading="lazy" width="1200" height="900">
         <div class="product-card-body">
           <h3>Lamb Shoulder</h3>
           <p>Daging bahu biri-biri, kaya dengan lemak semula jadi. Untuk masak perlahan, kari pekat, nasi briyani. Lembut apabila dimasak lama. 150g sepek.</p>
@@ -1087,7 +1133,7 @@
       </div>
 
       <div class="product-card">
-        <img src="/images/products/mutton-rack.jpg" alt="Lamb Rack Johor — rusuk biri-biri premium halal tempatan 100g sepek" loading="lazy" width="1025" height="1535">
+        <img class="real-photo" src="/images/products/real/rack.jpg" alt="Lamb Rack Johor — rusuk biri-biri premium halal tempatan 100g sepek" loading="lazy" width="1200" height="900">
         <div class="product-card-body">
           <h3>Lamb Rack</h3>
           <p>Rusuk biri-biri premium. Untuk majlis istimewa atau hidangan mewah. Bakar, panggang, atau masak oven. Lada hitam dan garam sahaja sudah cukup. 100g sepek.</p>
@@ -1102,7 +1148,7 @@
       </div>
 
       <div class="product-card">
-        <img src="/images/products/lamb-loin.jpg" alt="Lamb Loin Johor — daging loin biri-biri halal tempatan 150g sepek" loading="lazy" width="905" height="1200">
+        <img class="real-photo" src="/images/products/real/loin.jpg" alt="Lamb Loin Johor — daging loin biri-biri halal tempatan 150g sepek" loading="lazy" width="1200" height="900">
         <div class="product-card-body">
           <h3>Lamb Loin</h3>
           <p>Potongan loin dari bahagian paling lembut biri-biri. Daging halus dan cepat masak. Sesuai untuk dibakar, digoreng, atau dipanggang oven. 150g sepek.</p>
@@ -1117,7 +1163,22 @@
       </div>
 
       <div class="product-card">
-        <img src="/images/products/mutton-cubes.jpg" alt="Lamb Cube Johor — daging biri-biri potong kiub halal 320g sepek" loading="lazy" width="1264" height="848">
+        <img class="real-photo" src="/images/products/real/chump.jpg" alt="Lamb Chump Johor — potongan pinggul lamb Dorper halal" loading="lazy" width="1200" height="900">
+        <div class="product-card-body">
+          <h3>Lamb Chump (Pinggul)</h3>
+          <p>Potongan pinggul lamb, di antara loin dan kaki. Berisi dan lembut, dengan tulang bulat dan lapisan lemak di tepi. Untuk bakar, goreng atau panggang.</p>
+          <div class="product-price">
+            <div class="price-row">
+              <span class="price-amount">RM 72.90</span>
+              <span class="price-unit">/kg</span>
+            </div>
+          </div>
+          <a href="https://wa.me/60132481071?text=Salam%2C%20saya%20ingin%20pesan%20Lamb%20Chump%20%28Pinggul%29%20di%20Bani%20Ibrahim%20Farms." target="_blank" rel="noopener">Pesan via WhatsApp →</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img class="real-photo" src="/images/products/real/cube.jpg" alt="Lamb Cube Johor — daging biri-biri potong kiub halal 320g sepek" loading="lazy" width="1200" height="900">
         <div class="product-card-body">
           <h3>Lamb Cube</h3>
           <p>Daging biri-biri dipotong kiub. Menyerap rempah dengan baik. Untuk kari, rendang, semur, dan sup. Tak perlu diperap. 320g sepek.</p>
@@ -1207,7 +1268,7 @@
       </div>
 
       <div class="product-card">
-        <img src="/images/products/mutton-legs.jpg" alt="Mutton Leg Johor — kaki mutton Dorper halal" loading="lazy" width="848" height="1264">
+        <img class="real-photo" src="/images/products/real/leg.jpg" alt="Mutton Leg Johor — kaki mutton Dorper halal" loading="lazy" width="1200" height="900">
         <div class="product-card-body">
           <h3>Mutton Leg (Kaki)</h3>
           <p>Kaki mutton Dorper, daripada biri-biri melebihi umur 1 tahun. Lembut dan empuk dengan rasa lebih kaya daripada lamb. Untuk kari, gulai, kambing golek dan panggang perlahan.</p>
@@ -1222,7 +1283,7 @@
       </div>
 
       <div class="product-card">
-        <img src="/images/products/lamb-shoulder.jpg" alt="Mutton Shoulder Johor — bahu mutton Dorper halal" loading="lazy" width="1024" height="1535">
+        <img class="real-photo" src="/images/products/real/shoulder.jpg" alt="Mutton Shoulder Johor — bahu mutton Dorper halal" loading="lazy" width="1200" height="900">
         <div class="product-card-body">
           <h3>Mutton Shoulder (Bahu)</h3>
           <p>Bahu mutton Dorper bertulang. Kaya dengan lemak semula jadi dan rasa yang mendalam. Potongan klasik untuk kari kambing, beriani dan masakan yang direneh lama.</p>
@@ -1252,7 +1313,7 @@
       </div>
 
       <div class="product-card">
-        <img src="/images/products/mutton-rack.jpg" alt="Mutton Rack Johor — rusuk mutton Dorper halal" loading="lazy" width="1025" height="1535">
+        <img class="real-photo" src="/images/products/real/rack.jpg" alt="Mutton Rack Johor — rusuk mutton Dorper halal" loading="lazy" width="1200" height="900">
         <div class="product-card-body">
           <h3>Mutton Rack (Rusuk)</h3>
           <p>Rusuk mutton Dorper. Lebih berisi dan kaya rasa berbanding lamb rack, tetap lembut dan empuk. Bakar atau panggang dengan garam dan lada hitam.</p>
@@ -1267,7 +1328,7 @@
       </div>
 
       <div class="product-card">
-        <img src="/images/products/lamb-loin.jpg" alt="Mutton Loin Johor — loin mutton Dorper halal" loading="lazy" width="905" height="1200">
+        <img class="real-photo" src="/images/products/real/loin.jpg" alt="Mutton Loin Johor — loin mutton Dorper halal" loading="lazy" width="1200" height="900">
         <div class="product-card-body">
           <h3>Mutton Loin</h3>
           <p>Loin mutton Dorper. Bahagian paling lembut daripada mutton, dengan rasa lebih penuh berbanding lamb loin. Untuk bakar, goreng atau panggang.</p>
@@ -1282,7 +1343,22 @@
       </div>
 
       <div class="product-card">
-        <img src="/images/products/mutton-cubes.jpg" alt="Mutton Cube Johor — mutton Dorper potong dadu halal" loading="lazy" width="1264" height="848">
+        <img class="real-photo" src="/images/products/real/chump.jpg" alt="Mutton Chump Johor — potongan pinggul mutton Dorper halal" loading="lazy" width="1200" height="900">
+        <div class="product-card-body">
+          <h3>Mutton Chump (Pinggul)</h3>
+          <p>Potongan pinggul mutton Dorper, di antara loin dan kaki. Berisi, lembut dan empuk dengan rasa lebih penuh. Untuk bakar, panggang atau masak perlahan.</p>
+          <div class="product-price">
+            <div class="price-row">
+              <span class="price-amount">RM 54.90</span>
+              <span class="price-unit">/kg</span>
+            </div>
+          </div>
+          <a href="https://wa.me/60132481071?text=Salam%2C%20saya%20ingin%20pesan%20Mutton%20Chump%20%28Pinggul%29%20di%20Bani%20Ibrahim%20Farms." target="_blank" rel="noopener">Pesan via WhatsApp →</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img class="real-photo" src="/images/products/real/cube.jpg" alt="Mutton Cube Johor — mutton Dorper potong dadu halal" loading="lazy" width="1200" height="900">
         <div class="product-card-body">
           <h3>Mutton Cube (Kiub)</h3>
           <p>Mutton Dorper dipotong dadu untuk kari, rendang, sup kambing dan stew. Kekal bentuk dan menyerap rempah dalam masakan yang lama.</p>
@@ -1463,6 +1539,10 @@
       <div class="cut-guide-card">
         <h3>Mutton/Lamb Shoulder</h3>
         <p>Masak perlahan, nasi briyani, kari pekat atau daging carik. Kolagennya menjadikan kuah lebih pekat dan sedap bila dimasak lama.</p>
+      </div>
+      <div class="cut-guide-card">
+        <h3>Lamb / Mutton Chump (Pinggul)</h3>
+        <p>Bakar, goreng atau panggang sebagai potongan tebal. Terletak di antara loin dan kaki, jadi lembut seperti loin tetapi lebih berisi, dengan lapisan lemak yang mengekalkan jusnya.</p>
       </div>
       <div class="cut-guide-card">
         <h3>Mutton Shank</h3>
@@ -1707,7 +1787,7 @@
           <span class="faq-chevron" aria-hidden="true">▾</span>
         </button>
         <div class="faq-answer" role="region">
-          <p class="speakable">Bani Ibrahim Farms ialah pengedar utama daging biri-biri tempatan di Johor. Kami mengedarkan daging dari ladang Desaru dalam rangkaian ladang kami, ladang biri-biri terbesar dan paling mapan di Malaysia. 26 produk tersedia termasuk kambing utuh, separuh kambing, biri-biri utuh dan separuh biri-biri. WhatsApp +60132481071 untuk harga dan stok semasa.</p>
+          <p class="speakable">Bani Ibrahim Farms ialah pengedar utama daging biri-biri tempatan di Johor. Kami mengedarkan daging dari ladang Desaru dalam rangkaian ladang kami, ladang biri-biri terbesar dan paling mapan di Malaysia. 28 produk tersedia termasuk kambing utuh, separuh kambing, biri-biri utuh dan separuh biri-biri. WhatsApp +60132481071 untuk harga dan stok semasa.</p>
         </div>
       </div>
 
@@ -1717,7 +1797,7 @@
           <span class="faq-chevron" aria-hidden="true">▾</span>
         </button>
         <div class="faq-answer" role="region">
-          <p>26 produk: Lamb Leg, Lamb Shoulder, Lamb Mix, Lamb Rack, Lamb Loin, Lamb Cube, Meatball, Minced Beef, Shabu-Shabu Beef, Sausages, Mutton Shank, Mutton Leg, Mutton Shoulder, Mutton Mix, Mutton Rack, Mutton Loin, Mutton Cube, Mutton Shabu-Shabu, Hati Biri-Biri (RM33/kg), Jantung (RM33/kg), Paru (RM33/kg), Lemak Kambing (RM15/kg), Kambing Utuh (RM52/kg), Separuh Kambing (RM52/kg), Biri-Biri Utuh (RM44/kg) dan Separuh Biri-Biri (RM44/kg). WhatsApp kami untuk semak stok semasa.</p>
+          <p>28 produk: Lamb Leg, Lamb Shoulder, Lamb Mix, Lamb Rack, Lamb Loin, Lamb Chump, Lamb Cube, Meatball, Minced Beef, Shabu-Shabu Beef, Sausages, Mutton Shank, Mutton Leg, Mutton Shoulder, Mutton Mix, Mutton Rack, Mutton Loin, Mutton Chump, Mutton Cube, Mutton Shabu-Shabu, Hati Biri-Biri (RM33/kg), Jantung (RM33/kg), Paru (RM33/kg), Lemak Kambing (RM15/kg), Kambing Utuh (RM52/kg), Separuh Kambing (RM52/kg), Biri-Biri Utuh (RM44/kg) dan Separuh Biri-Biri (RM44/kg). WhatsApp kami untuk semak stok semasa.</p>
         </div>
       </div>
 

@@ -86,11 +86,13 @@
     }
     .order-product-card img {
       width: 100%;
-      height: 200px;
+      height: auto;
+      aspect-ratio: 4 / 3;
       object-fit: contain;
       background: #0d0d0d;
       display: block;
     }
+    .order-product-card img[src*="/products/real/"] { object-fit: cover; background: #2a2118; }
     .order-product-body {
       padding: 14px 16px 16px;
     }
@@ -495,9 +497,6 @@
         grid-template-columns: repeat(2, 1fr);
         gap: 12px;
       }
-      .order-product-card img {
-        height: 160px;
-      }
       .order-summary-panel {
         padding: 20px 16px;
       }
@@ -506,9 +505,6 @@
       .order-product-grid {
         grid-template-columns: 1fr;
         gap: 12px;
-      }
-      .order-product-card img {
-        height: 200px;
       }
     }
   </style>
@@ -732,12 +728,12 @@
 
 // ── PRODUCT DATA ──
 const PRODUCTS = [
-  { id: "lamb-leg",      name: "Lamb Leg",         price: 8.63,  unit: "125g",  img: "/images/products/mutton-legs.jpg" },
-  { id: "lamb-shoulder", name: "Lamb Shoulder",     price: 8.63,  unit: "150g",  img: "/images/products/lamb-shoulder.jpg" },
+  { id: "lamb-leg",      name: "Lamb Leg",         price: 8.63,  unit: "125g",  img: "/images/products/real/leg.jpg" },
+  { id: "lamb-shoulder", name: "Lamb Shoulder",     price: 8.63,  unit: "150g",  img: "/images/products/real/shoulder.jpg" },
   { id: "lamb-mix",      name: "Lamb Mix",          price: 8.63,  unit: "150g",  img: "/images/products/lamb-mix.jpg" },
-  { id: "lamb-rack",     name: "Lamb Rack",         price: 10.35, unit: "100g",  img: "/images/products/mutton-rack.jpg" },
-  { id: "lamb-loin",     name: "Lamb Loin",         price: 11.50, unit: "150g",  img: "/images/products/lamb-loin.jpg" },
-  { id: "lamb-cube",     name: "Lamb Cube",         price: 17.71, unit: "320g",  img: "/images/products/mutton-cubes.jpg" },
+  { id: "lamb-rack",     name: "Lamb Rack",         price: 10.35, unit: "100g",  img: "/images/products/real/rack.jpg" },
+  { id: "lamb-loin",     name: "Lamb Loin",         price: 11.50, unit: "150g",  img: "/images/products/real/loin.jpg" },
+  { id: "lamb-cube",     name: "Lamb Cube",         price: 17.71, unit: "320g",  img: "/images/products/real/cube.jpg" },
   { id: "meatball",      name: "Beef Meatball",     price: 12.65, unit: "260g",  img: "/images/products/meatballs.jpg" },
   { id: "minced-beef",   name: "Minced Beef",       price: 17.25, unit: "400g",  img: "/images/products/lamb-mince.jpg" },
   { id: "shabu-shabu",   name: "Shabu-Shabu Beef",  price: 17.83, unit: "200g",  img: "/images/products/shabu-shabu.jpg" }
@@ -782,7 +778,7 @@ function buildProductGrid() {
     card.dataset.id = p.id;
 
     card.innerHTML = `
-      <img src="${p.img}" alt="${p.name}" loading="lazy" width="400" height="200">
+      <img src="${p.img}" alt="${p.name}" loading="lazy" width="400" height="300">
       <div class="order-product-body">
         <div class="order-product-name">${p.name}</div>
         <div class="order-product-weight">${p.unit} per pack</div>
