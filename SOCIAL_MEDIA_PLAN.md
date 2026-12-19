@@ -138,7 +138,7 @@ Repeat the pattern for weeks 5–8 using the **idea bank** in section 4.
 ---
 
 ### Post 5 — PROMO: Local lamb, less than 1 month from slaughter 🛒
-**Format:** Product carousel · **Images:** `images/products/` — lamb-loin, lamb-shoulder, mutton-legs, mutton-rack, mutton-cubes, meatballs (note: lamb-mince.jpg and shabu-shabu.jpg are BEEF products, so don't use them in lamb posts)
+**Format:** Product carousel · **Images:** `images/products/` — real/loin, real/shoulder, real/leg, real/rack, real/cube (our own photos of the raw cuts), meatballs (note: lamb-mince.jpg and shabu-shabu.jpg are BEEF products, so don't use them in lamb posts)
 **Lead with education, then sell.**
 
 **MS caption:**
