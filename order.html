@@ -86,7 +86,8 @@
     }
     .order-product-card img {
       width: 100%;
-      height: 200px;
+      height: auto;
+      aspect-ratio: 4 / 3;
       object-fit: contain;
       background: #0d0d0d;
       display: block;
@@ -496,9 +497,6 @@
         grid-template-columns: repeat(2, 1fr);
         gap: 12px;
       }
-      .order-product-card img {
-        height: 160px;
-      }
       .order-summary-panel {
         padding: 20px 16px;
       }
@@ -507,9 +505,6 @@
       .order-product-grid {
         grid-template-columns: 1fr;
         gap: 12px;
-      }
-      .order-product-card img {
-        height: 200px;
       }
     }
   </style>
@@ -783,7 +778,7 @@ function buildProductGrid() {
     card.dataset.id = p.id;
 
     card.innerHTML = `
-      <img src="${p.img}" alt="${p.name}" loading="lazy" width="400" height="200">
+      <img src="${p.img}" alt="${p.name}" loading="lazy" width="400" height="300">
       <div class="order-product-body">
         <div class="order-product-name">${p.name}</div>
         <div class="order-product-weight">${p.unit} per pack</div>

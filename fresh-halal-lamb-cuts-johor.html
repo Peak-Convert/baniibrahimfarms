@@ -10,7 +10,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="theme-color" content="#211A19">
   <title>Frozen Halal Lamb Cuts | Under 1 Month | Johor 2027 | Bani Ibrahim Farms</title>
-  <meta name="description" content="Frozen halal lamb cuts from Malaysia's largest local lamb farm. Under 1 month from slaughter. No gamey smell. 26 products: Whole Lamb, Half Lamb, Whole Mutton, Half Mutton, Lamb Rack, Shoulder, Loin, Cube, Meatball, Mince and more. RM52/kg (lamb) · RM44/kg (mutton). WhatsApp +60132481071.">
+  <meta name="description" content="Frozen halal lamb cuts from Malaysia's largest local lamb farm. Under 1 month from slaughter. No gamey smell. 28 products: Whole Lamb, Half Lamb, Whole Mutton, Half Mutton, Lamb Rack, Shoulder, Loin, Cube, Meatball, Mince and more. RM52/kg (lamb) · RM44/kg (mutton). WhatsApp +60132481071.">
   <meta name="keywords" content="frozen halal lamb Malaysia, frozen fresh lamb Malaysia, frozen lamb Singapore, frozen lamb Johor, frozen mutton Malaysia, frozen lamb cuts Malaysia, local frozen lamb halal, buy frozen lamb JB, frozen lamb delivery Johor, frozen halal lamb near Singapore, fresh halal lamb cuts johor, halal lamb Singapore, fresh mutton Singapore, mutton rack Singapore, buy lamb JB, fresh lamb Johor Bahru, lamb cuts johor, halal lamb johor, fresh mutton johor, mutton rack johor, lamb shabu shabu halal singapore, buy lamb across causeway, mutton shank singapore, mutton cubes singapore, Dorper lamb Malaysia, Dorper lamb Johor, Dorper mutton, lamb vs mutton, difference between lamb and mutton">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://baniibrahimfarms.com/fresh-halal-lamb-cuts-johor">
@@ -19,7 +19,7 @@
 
   <!-- Open Graph -->
   <meta property="og:title" content="Frozen Halal Lamb Cuts | Under 1 Month | Johor 2027 | Bani Ibrahim Farms">
-  <meta property="og:description" content="Frozen halal lamb, under 1 month from slaughter. 26 products from Johor. Whole Lamb RM52/kg, Whole Mutton RM44/kg, Lamb Rack, Shoulder, Loin, Cube, Mince, Meatball and more. No gamey smell. Self-collect JB or Johor delivery.">
+  <meta property="og:description" content="Frozen halal lamb, under 1 month from slaughter. 28 products from Johor. Whole Lamb RM52/kg, Whole Mutton RM44/kg, Lamb Rack, Shoulder, Loin, Cube, Mince, Meatball and more. No gamey smell. Self-collect JB or Johor delivery.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://baniibrahimfarms.com/fresh-halal-lamb-cuts-johor">
   <meta property="og:locale" content="en_SG">
@@ -47,6 +47,8 @@
       border-radius: 12px;
       overflow: hidden;
       transition: box-shadow 0.2s, transform 0.2s;
+      display: flex;
+      flex-direction: column;
     }
     .product-card:hover {
       box-shadow: 0 8px 24px rgba(0,0,0,0.10);
@@ -54,7 +56,8 @@
     }
     .product-card img {
       width: 100%;
-      height: 300px;
+      height: auto;
+      aspect-ratio: 4 / 3;
       object-fit: contain;
       background: #0d0d0d;
       display: block;
@@ -62,7 +65,13 @@
     .product-card img.real-photo { object-fit: cover; background: #2a2118; }
     .product-card-body {
       padding: 16px 18px 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
     }
+    /* push price + order link to the bottom so they line up across a row */
+    .product-card-body .product-price { margin-top: auto; }
+    .product-card-body > a { align-self: flex-start; }
     .product-card-body h3 {
       font-size: 17px;
       color: var(--green);
@@ -160,9 +169,6 @@
         grid-template-columns: 1fr;
         gap: 16px;
       }
-      .product-card img {
-        height: 240px;
-      }
       .product-card-body {
         padding: 14px 16px 18px;
       }
@@ -175,9 +181,6 @@
     @media (min-width: 601px) and (max-width: 900px) {
       .product-grid {
         grid-template-columns: repeat(2, 1fr);
-      }
-      .product-card img {
-        height: 260px;
       }
       .cut-guide-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -225,13 +228,13 @@
   }
   </script>
 
-  <!-- Schema: ItemList (26 products) -->
+  <!-- Schema: ItemList (28 products) -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "Halal Lamb and Beef Cuts from Johor, Malaysia",
-  "description": "26 halal lamb and beef products from Malaysia's largest local lamb farm. Whole Lamb RM52/kg, Whole Mutton RM44/kg, organs RM33/kg. Frozen, less than 1 month from slaughter. Self-collect JB or delivery across Johor.",
+  "description": "28 halal lamb and beef products from Malaysia's largest local lamb farm. Whole Lamb RM52/kg, Whole Mutton RM44/kg, organs RM33/kg. Frozen, less than 1 month from slaughter. Self-collect JB or delivery across Johor.",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -779,6 +782,48 @@
           "unitCode": "KGM"
         }
       }
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "item": {
+        "@type": "Product",
+        "name": "Lamb Chump",
+        "description": "Chump chops from where the loin meets the leg. Meaty and tender, with a round bone and a rich fat edge. For grilling, pan-frying or oven roasting. RM72.90/kg.",
+        "image": "https://baniibrahimfarms.com/images/products/real/chump.jpg",
+        "brand": {
+          "@type": "Brand",
+          "name": "Bani Ibrahim Farms"
+        },
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStoreOnly",
+          "priceCurrency": "MYR",
+          "price": "72.90",
+          "unitCode": "KGM"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "item": {
+        "@type": "Product",
+        "name": "Mutton Chump",
+        "description": "Dorper mutton chump chops, from where the loin meets the leg. Meaty, soft and tender with a fuller flavour. For grilling, roasting or slow cooking. RM54.90/kg.",
+        "image": "https://baniibrahimfarms.com/images/products/real/chump.jpg",
+        "brand": {
+          "@type": "Brand",
+          "name": "Bani Ibrahim Farms"
+        },
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStoreOnly",
+          "priceCurrency": "MYR",
+          "price": "54.90",
+          "unitCode": "KGM"
+        }
+      }
     }
   ]
 }
@@ -793,7 +838,7 @@
       {
         "@type": "Question",
         "name": "Where can I buy local halal lamb in Johor near Singapore?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Bani Ibrahim Farms distributes frozen halal lamb cuts, less than 1 month from slaughter, from the Desaru farm in our farm network, Malaysia's largest and most established sheep farm. 26 products available including Lamb Rack, Shoulder, Loin, Leg, Cube, Mince, Meatballs, Sausages, Shabu Shabu, organs, Sheep Tallow, Whole Lamb, Half Lamb, Whole Mutton and Half Mutton. Self-collect in JB or delivery across Johor. WhatsApp +60132481071 for current stock and pricing."}
+        "acceptedAnswer": {"@type": "Answer", "text": "Bani Ibrahim Farms distributes frozen halal lamb cuts, less than 1 month from slaughter, from the Desaru farm in our farm network, Malaysia's largest and most established sheep farm. 28 products available including Lamb Rack, Shoulder, Loin, Leg, Cube, Mince, Meatballs, Sausages, Shabu Shabu, organs, Sheep Tallow, Whole Lamb, Half Lamb, Whole Mutton and Half Mutton. Self-collect in JB or delivery across Johor. WhatsApp +60132481071 for current stock and pricing."}
       },
       {
         "@type": "Question",
@@ -924,7 +969,7 @@
     </nav>
     <p class="section-label">Frozen Halal Lamb · Under 1 Month from Slaughter · Johor Bahru · Halal</p>
     <h1 class="page-hero-h1">Frozen Halal Lamb Cuts.<br><span style="color:var(--gold)">Johor Bahru. Under 1 Month from Slaughter.</span></h1>
-    <p class="page-hero-sub speakable">Most lamb sold in Singapore and Malaysia is imported from Australia or New Zealand and has been frozen for months. We distribute from the Desaru farm in our farm network, Malaysia's largest and most established sheep farm. Our lamb reaches you less than 1 month from slaughter, with no gamey smell, at one of the most affordable prices for its quality. 26 products available including whole and half carcass. Halal. Self-collect in JB or delivery across Johor.</p>
+    <p class="page-hero-sub speakable">Most lamb sold in Singapore and Malaysia is imported from Australia or New Zealand and has been frozen for months. We distribute from the Desaru farm in our farm network, Malaysia's largest and most established sheep farm. Our lamb reaches you less than 1 month from slaughter, with no gamey smell, at one of the most affordable prices for its quality. 28 products available including whole and half carcass. Halal. Self-collect in JB or delivery across Johor.</p>
     <div class="hero-ctas" style="margin-top:32px;">
       <a href="https://baniibrahimfarms.orderla.co/" class="btn btn-primary">
         Order Now. Pay Online.
@@ -1016,13 +1061,13 @@
       <div style="padding:28px;background:var(--white);border:2px solid var(--green);border-radius:12px;">
         <h3 style="color:var(--green);margin-bottom:6px;">Lamb</h3>
         <p style="margin:0 0 14px;font-size:13px;font-weight:600;color:var(--accent-text);text-transform:uppercase;letter-spacing:0.5px;">Sheep under 1 year old</p>
-        <p style="color:var(--text-light);line-height:1.8;margin:0;">Soft and tender. Because the sheep is younger, lamb is the softer of the two, with a mild, clean taste. Our Lamb Leg, Shoulder, Rack, Loin, Cube, Whole Lamb and Half Lamb are all lamb.</p>
+        <p style="color:var(--text-light);line-height:1.8;margin:0;">Soft and tender. Because the sheep is younger, lamb is the softer of the two, with a mild, clean taste. Our Lamb Leg, Shoulder, Rack, Loin, Chump, Cube, Whole Lamb and Half Lamb are all lamb.</p>
       </div>
 
       <div style="padding:28px;background:var(--white);border:1px solid var(--border);border-radius:12px;">
         <h3 style="color:var(--text);margin-bottom:6px;">Mutton</h3>
         <p style="margin:0 0 14px;font-size:13px;font-weight:600;color:var(--accent-text);text-transform:uppercase;letter-spacing:0.5px;">Sheep over 1 year old</p>
-        <p style="color:var(--text-light);line-height:1.8;margin:0;">Also soft and tender, with a richer, deeper flavour. Just a little less soft than lamb. Great for curry, gulai, kambing golek and slow-cooked dishes. Our Mutton Leg, Shoulder, Mix, Rack, Loin, Cube, Shabu-Shabu, Shank, Whole Mutton and Half Mutton are all mutton.</p>
+        <p style="color:var(--text-light);line-height:1.8;margin:0;">Also soft and tender, with a richer, deeper flavour. Just a little less soft than lamb. Great for curry, gulai, kambing golek and slow-cooked dishes. Our Mutton Leg, Shoulder, Mix, Rack, Loin, Chump, Cube, Shabu-Shabu, Shank, Whole Mutton and Half Mutton are all mutton.</p>
       </div>
 
     </div>
@@ -1130,6 +1175,21 @@
             
           </div>
           <a href="https://baniibrahimfarms.orderla.co/p/lamb-loin">Order Online →</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img class="real-photo" src="/images/products/real/chump.jpg" alt="Lamb Chump Johor — halal Dorper lamb chump chop" loading="lazy" width="1200" height="900">
+        <div class="product-card-body">
+          <h3>Lamb Chump</h3>
+          <p>Chump chops from where the loin meets the leg. Meaty and tender, with a round bone and a rich fat edge. For grilling, pan-frying or oven roasting.</p>
+          <div class="product-price">
+            <div class="price-row">
+              <span class="price-amount">RM 72.90</span>
+              <span class="price-unit">/kg</span>
+            </div>
+          </div>
+          <a href="https://wa.me/60132481071?text=Hello%2C%20I%27d%20like%20to%20order%20Lamb%20Chump%20at%20Bani%20Ibrahim%20Farms." target="_blank" rel="noopener">Order via WhatsApp →</a>
         </div>
       </div>
 
@@ -1307,6 +1367,21 @@
             </div>
           </div>
           <a href="https://wa.me/60132481071?text=Hello%2C%20I%27d%20like%20to%20order%20Mutton%20Loin%20at%20Bani%20Ibrahim%20Farms." target="_blank" rel="noopener">Order via WhatsApp →</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img class="real-photo" src="/images/products/real/chump.jpg" alt="Mutton Chump Johor — halal Dorper mutton chump chop" loading="lazy" width="1200" height="900">
+        <div class="product-card-body">
+          <h3>Mutton Chump</h3>
+          <p>Dorper mutton chump chops, from where the loin meets the leg. Meaty, soft and tender with a fuller flavour. For grilling, roasting or slow cooking.</p>
+          <div class="product-price">
+            <div class="price-row">
+              <span class="price-amount">RM 54.90</span>
+              <span class="price-unit">/kg</span>
+            </div>
+          </div>
+          <a href="https://wa.me/60132481071?text=Hello%2C%20I%27d%20like%20to%20order%20Mutton%20Chump%20at%20Bani%20Ibrahim%20Farms." target="_blank" rel="noopener">Order via WhatsApp →</a>
         </div>
       </div>
 
@@ -1544,6 +1619,10 @@
         <p>Grilling, pan-frying, quick oven roast. The most tender section. Lean and fast to cook.</p>
       </div>
       <div class="cut-guide-card">
+        <h3>Lamb / Mutton Chump</h3>
+        <p>Grilling, pan-frying or roasting as thick chops. Sits between loin and leg, so it is tender like loin but meatier, with a fat edge that keeps it juicy.</p>
+      </div>
+      <div class="cut-guide-card">
         <h3>Lamb Leg</h3>
         <p>Soups, curries, or seared in a pan. Dense, naturally flavourful, marrow bone included.</p>
       </div>
@@ -1761,7 +1840,7 @@
           <span class="faq-chevron" aria-hidden="true">▾</span>
         </button>
         <div class="faq-answer" role="region">
-          <p class="speakable">Bani Ibrahim Farms distributes halal lamb cuts, less than 1 month from slaughter, from the Desaru farm in our farm network, Malaysia's largest and most established sheep farm. 26 products available including Whole Lamb, Half Lamb, Whole Mutton, Half Mutton and all major cuts. Self-collect in JB or delivery across Johor. WhatsApp +60132481071 for current stock and pricing.</p>
+          <p class="speakable">Bani Ibrahim Farms distributes halal lamb cuts, less than 1 month from slaughter, from the Desaru farm in our farm network, Malaysia's largest and most established sheep farm. 28 products available including Whole Lamb, Half Lamb, Whole Mutton, Half Mutton and all major cuts. Self-collect in JB or delivery across Johor. WhatsApp +60132481071 for current stock and pricing.</p>
         </div>
       </div>
 
