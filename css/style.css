@@ -1169,3 +1169,17 @@ details > summary { padding: 10px 0; margin: -10px 0; }
     line-height: 1.45;
   }
 }
+
+/* Mobile readability: lift small card/body text to 14px on phones (2026-12-23) */
+@media (max-width: 600px) {
+  section p[style*="font-size:12px"], section p[style*="font-size: 12px"],
+  section p[style*="font-size:13px"], section p[style*="font-size: 13px"],
+  article p[style*="font-size:12px"], article p[style*="font-size: 12px"],
+  article p[style*="font-size:13px"], article p[style*="font-size: 13px"] {
+    font-size: 14px !important;
+  }
+  .breed-card-header p, .grass-fed-card p, .cut-guide-card p, .practical-card p,
+  .ingredient-card p, .disclaimer-box p, .usage-step p, .order-option p, .payment-note {
+    font-size: 14px !important;
+  }
+}
