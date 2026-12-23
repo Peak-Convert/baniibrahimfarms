@@ -29,7 +29,7 @@ const T = {
     // ABOUT
     about_label:  "Our Story",
     about_h2:     "Rooted in Our Grandfather’s Land",
-    about_legacy: "Bani Ibrahim means “the family of Ibrahim”. The farm carries the name of our grandfather, Ibrahim. He bought this land in the highlands of Gunung Pulai, Johor, and was the first to plant it, with fruit trees. Deep down, we know he did it with good intentions for the generations after him. Now we are carrying on what he started.",
+    about_legacy: "Bani Ibrahim means “the family of Ibrahim”. The farm carries the name of our late grandfather, Ibrahim. He bought this land in the highlands of Gunung Pulai, Johor, and was the first to plant it, with fruit trees. Deep down, we know he did it with good intentions for the generations after him. Now we are carrying on what he started.",
     about_p1:     "In 2015, Yusof Ibrahim started growing vegetables on the same land. In 2026, we added sheep. Today Bani Ibrahim Farms is a family-run halal livestock farm doing aqiqah, qurban and live sheep sales.",
     about_p2:     "Here's something most buyers never hear: what a sheep eats decides how its meat tastes. Dedak-only feed is the junk food of the farm. So our sheep eat natural food grown on our own farm: fresh-cut grass, greens and our own corn, made into silage. That's why our meat has no gamey smell. Our sheep live in a raised pen with a slatted floor: when it is swept and cleaned, droppings fall through the gaps, so they don't pile up where the sheep stand.",
     about_p3:     "You deal with the family that raised the animal. No agents. No middlemen. After the slaughter, photo and video go straight to your email within 10 days, so you can see it was done right. Just honest, halal farming, direct from our farm.",
@@ -204,8 +204,8 @@ const T = {
 
     // ABOUT
     about_label:  "Kisah Kami",
-    about_h2:     "Bermula dari Tanah Datuk Kami",
-    about_legacy: "Bani Ibrahim bermaksud “anak cucu Ibrahim”. Nama ladang ini diambil sempena nama datuk kami, Ibrahim. Datuklah yang beli tanah ini di Gunung Pulai, Johor, dan Datuk juga yang mula-mula tanam pokok buah-buahan di sini. Jauh di sudut hati, kami tahu niat Datuk baik untuk anak cucunya. Sekarang, giliran kami pula meneruskan apa yang Datuk mulakan.",
+    about_h2:     "Bermula dari Tanah Atuk Kami",
+    about_legacy: "Bani Ibrahim bermaksud “anak cucu Ibrahim”. Nama ladang ini diambil sempena nama arwah atuk kami, Ibrahim. Arwah Atuklah yang beli tanah ini di Gunung Pulai, Johor, dan Atuk juga yang mula-mula tanam pokok buah-buahan di sini. Jauh di sudut hati, kami tahu niat arwah baik untuk anak cucunya. Sekarang, giliran kami pula meneruskan apa yang Atuk mulakan.",
     about_p1:     "Pada 2015, Yusof Ibrahim mula tanam sayur di tanah yang sama. Pada 2026, kami mula menternak biri-biri. Hari ini Bani Ibrahim Farms ialah ladang ternakan halal keluarga yang menguruskan aqiqah, qurban dan jualan biri-biri hidup.",
     about_p2:     "Ini sesuatu yang jarang pembeli tahu: apa yang biri-biri makan menentukan rasa dagingnya. Dedak sahaja ibarat makanan segera untuk ternakan. Sebab itu biri-biri kami makan makanan semulajadi dari ladang sendiri: rumput segar, sayur dan jagung kami sendiri, dijadikan silaj. Hasilnya, daging tak bau hamis. Biri-biri kami duduk dalam kandang panggung yang berlantai renggang. Bila kandang disapu dan dicuci, tahi jatuh ke bawah ikut celah lantai, jadi tak bertimbun dalam kandang.",
     about_p3:     "Anda berurusan terus dengan keluarga yang membesarkan haiwan itu. Tiada ejen. Tiada orang tengah. Selepas sembelihan, foto dan video dihantar terus ke emel anda dalam masa 10 hari, supaya anda nampak semuanya dibuat dengan betul. Penternakan halal yang jujur, terus dari ladang kami.",
