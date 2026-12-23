@@ -16,6 +16,10 @@ Use these when writing any new page, meta or schema. They replace older claims i
 - ❌ Do not use grass-fed nutrition claims: Omega-3, CLA, Vitamin E, Omega-6 ratio
 - Keep existing URLs `/blog/grass-fed-sheep-johor` and `/blog/biri-biri-makan-rumput-johor` (ranking), but titles/copy follow the rules above
 
+**Desaru partner farm** (added 2026-12-23)
+- ✅ Say: "the Desaru farm in our farm network, one of Malaysia's largest sheep farms" · MS "salah satu ladang biri-biri terbesar di Malaysia"
+- ❌ Do not say: "Malaysia's largest", "most established"/"paling mapan", and never name the partner farm
+
 **Sheep housing** (added 2026-12-23)
 - ✅ Say: sheep live in a raised pen (MS: "kandang panggung berlantai renggang") with a slatted floor; when it is swept/cleaned, droppings fall through the gaps so they don't pile up in the pen. Fresh-cut grass is brought to them.
 - ❌ Do not say: "raised in the open", "open land", "roam freely", "free-range", "dibela/diternak secara bebas", "bebas ragut", "kawasan terbuka", "dilepaskan ke padang"
