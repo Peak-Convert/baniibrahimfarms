@@ -204,10 +204,10 @@ const T = {
 
     // ABOUT
     about_label:  "Kisah Kami",
-    about_h2:     "Berakar di Tanah Datuk Kami",
-    about_legacy: "Bani Ibrahim bermaksud “anak cucu Ibrahim”. Ladang ini membawa nama datuk kami, Ibrahim. Beliaulah yang membeli tanah ini di tanah tinggi Gunung Pulai, Johor, dan beliaulah yang mula-mula menanamnya dengan pokok buah-buahan. Jauh di sudut hati, kami tahu niat beliau baik untuk generasi selepasnya. Kini kami meneruskan apa yang beliau mulakan.",
-    about_p1:     "Pada 2015, Yusof Ibrahim mula menanam sayur di tanah yang sama. Pada 2026, kami menambah ternakan biri-biri. Hari ini Bani Ibrahim Farms ialah ladang ternakan halal keluarga yang menguruskan aqiqah, qurban dan jualan biri-biri hidup.",
-    about_p2:     "Ini sesuatu yang jarang pembeli tahu: apa yang biri-biri makan menentukan rasa dagingnya. Dedak sahaja ibarat makanan segera untuk ternakan. Sebab itu biri-biri kami makan makanan semulajadi dari ladang sendiri: rumput segar, sayur dan jagung kami sendiri, dijadikan silaj. Hasilnya, daging tak bau hamis. Biri-biri kami tinggal di kandang tinggi berlantai renggang: bila disapu dan dibersihkan, najis jatuh melalui celah lantai, jadi tidak terkumpul di tempat biri-biri berdiri.",
+    about_h2:     "Bermula dari Tanah Datuk Kami",
+    about_legacy: "Bani Ibrahim bermaksud “anak cucu Ibrahim”. Nama ladang ini diambil sempena nama datuk kami, Ibrahim. Datuklah yang beli tanah ini di Gunung Pulai, Johor, dan Datuk juga yang mula-mula tanam pokok buah-buahan di sini. Jauh di sudut hati, kami tahu niat Datuk baik untuk anak cucunya. Sekarang, giliran kami pula meneruskan apa yang Datuk mulakan.",
+    about_p1:     "Pada 2015, Yusof Ibrahim mula tanam sayur di tanah yang sama. Pada 2026, kami mula menternak biri-biri. Hari ini Bani Ibrahim Farms ialah ladang ternakan halal keluarga yang menguruskan aqiqah, qurban dan jualan biri-biri hidup.",
+    about_p2:     "Ini sesuatu yang jarang pembeli tahu: apa yang biri-biri makan menentukan rasa dagingnya. Dedak sahaja ibarat makanan segera untuk ternakan. Sebab itu biri-biri kami makan makanan semulajadi dari ladang sendiri: rumput segar, sayur dan jagung kami sendiri, dijadikan silaj. Hasilnya, daging tak bau hamis. Biri-biri kami duduk dalam kandang panggung yang berlantai renggang. Bila kandang disapu dan dicuci, tahi jatuh ke bawah ikut celah lantai, jadi tak bertimbun dalam kandang.",
     about_p3:     "Anda berurusan terus dengan keluarga yang membesarkan haiwan itu. Tiada ejen. Tiada orang tengah. Selepas sembelihan, foto dan video dihantar terus ke emel anda dalam masa 10 hari, supaya anda nampak semuanya dibuat dengan betul. Penternakan halal yang jujur, terus dari ladang kami.",
     about_s1n:    "100%",
     about_s1l:    "Patuh Syariah",

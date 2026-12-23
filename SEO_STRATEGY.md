@@ -17,7 +17,7 @@ Use these when writing any new page, meta or schema. They replace older claims i
 - Keep existing URLs `/blog/grass-fed-sheep-johor` and `/blog/biri-biri-makan-rumput-johor` (ranking), but titles/copy follow the rules above
 
 **Sheep housing** (added 2026-12-23)
-- ✅ Say: sheep live in a raised pen (kandang tinggi) with a slatted floor; when it is swept/cleaned, droppings fall through the gaps so they don't pile up in the pen. Fresh-cut grass is brought to them.
+- ✅ Say: sheep live in a raised pen (MS: "kandang panggung berlantai renggang") with a slatted floor; when it is swept/cleaned, droppings fall through the gaps so they don't pile up in the pen. Fresh-cut grass is brought to them.
 - ❌ Do not say: "raised in the open", "open land", "roam freely", "free-range", "dibela/diternak secara bebas", "bebas ragut", "kawasan terbuka", "dilepaskan ke padang"
 
 **Lamb meat (`fresh-halal-lamb-cuts-johor`, `daging-biri-biri-johor`)**
