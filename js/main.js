@@ -39,8 +39,8 @@ const T = {
     about_s2l:    "Photo & Video",
     about_s3n:    "0",
     about_s3l:    "Agents",
-    about_s4n:    "365",
-    about_s4l:    "Days Open",
+    about_s4n:    "Open",
+    about_s4l:    "Daily",
 
     // HOW TO BOOK
     steps_label:  "How It Works",
@@ -214,8 +214,8 @@ const T = {
     about_s2l:    "Foto & Video",
     about_s3n:    "0",
     about_s3l:    "Ejen",
-    about_s4n:    "365",
-    about_s4l:    "Hari Dibuka",
+    about_s4n:    "Buka",
+    about_s4l:    "Setiap Hari",
 
     // HOW TO BOOK
     steps_label:  "Cara Ia Berfungsi",
