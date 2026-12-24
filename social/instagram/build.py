@@ -155,7 +155,7 @@ def product(n, t, photo, name, desc, stars=None, tag=None):
     if stars is not None:
         st = '<div class="stars">' + "&#9733;" * stars + f'<span class="off">{"&#9733;" * (3 - stars)}</span></div>'
     tg = f'<div class="tag" style="margin-bottom:18px">{e(tag)}</div>' if tag else ""
-    return (f'<div class="slide prod"><div class="pic" style="background-image:url({IMG}/{photo})"></div>'
+    return (f'<div class="slide prod"><div class="pic" style="background-image:url({IMG}/{photo});{"background-position:right bottom" if photo.startswith("real/") else ""}"></div>'
             f'<div class="band">{tg}<div style="display:flex;justify-content:space-between;align-items:center">'
             f'<h1>{e(name)}</h1>{st}</div><p>{desc}</p></div>'
             f'<div class="footer" style="color:#fff;background:var(--oxblood)"><img src="{LOGO_W}"><span class="site">baniibrahimfarms.com</span><span class="pg">{n}/{t}</span></div></div>')
@@ -236,17 +236,17 @@ POSTS["P05-promo-daging-tempatan"] = lambda: [
     '<div class="a"><div class="kicker" style="color:var(--tallow)">Kebanyakan di pasaran</div>'
     '<h1 style="margin-top:28px">Berbulan-bulan<br>atas kapal.</h1><p>Diimport, dibekukan, disimpan dalam gudang. Lepas tu baru sampai ke dapur korang.</p></div>'
     '<div class="b"><div class="kicker" style="color:var(--tallow)">Daging kami</div>'
-    '<h1 style="margin-top:28px">Kurang<br><span class="accent">1 bulan</span><br>dari ladang.</h1>'
+    '<h1 style="margin-top:28px">Kurang<br><span class="accent">1 bulan</span><br>dari sembelihan.</h1>'
     '<p>Dari rangkaian ladang kami di Desaru, Johor. Tak bau hamis.</p>'
     f'<div class="mini" style="background-image:url({IMG}/lamb-cuts-promo.jpg)"></div></div></div>'
     f'<div class="footer" style="color:#fff;background:var(--oxblood)"><img src="{LOGO_W}"><span class="site">baniibrahimfarms.com</span><span class="pg">1/8</span></div></div>',
-    product(2, 8, "lamb-loin.jpg", "Loin", "Panggang, goreng lada hitam. 150g sepeket.", tag="Biri-biri tempatan"),
-    product(3, 8, "lamb-shoulder.jpg", "Bahu", "Kurma, masak lemak, masak perlahan.", tag="Biri-biri tempatan"),
-    product(4, 8, "mutton-legs.jpg", "Kaki", "Stik kaki. Bakar, sup. 125g sepeket.", tag="Biri-biri tempatan"),
-    product(5, 8, "mutton-rack.jpg", "Rack", "Rusuk premium untuk majlis istimewa. 100g sepeket.", tag="Biri-biri tempatan"),
-    product(6, 8, "mutton-cubes.jpg", "Kiub", "Potong dadu. Kari, sup. 320g sepeket.", tag="Biri-biri tempatan"),
-    product(7, 8, "meatballs.jpg", "Bebola daging", "Bebola daging biri-biri. 260g sepeket.", tag="Biri-biri tempatan"),
-    end(8, 8, "Halal · Terus dari ladang", 'Nak senarai<br>harga penuh?', "DM &ldquo;KAMBING&rdquo;",
+    product(2, 8, "real/loin.jpg", "Loin", "Panggang, goreng lada hitam. 150g sepeket.", tag="Biri-biri tempatan"),
+    product(3, 8, "real/shoulder.jpg", "Bahu", "Kurma, masak lemak, masak perlahan.", tag="Biri-biri tempatan"),
+    product(4, 8, "real/leg.jpg", "Kaki", "Stik kaki. Bakar, sup. 125g sepeket.", tag="Biri-biri tempatan"),
+    product(5, 8, "real/rack.jpg", "Rack", "Rusuk premium untuk majlis. 100g sepeket.", tag="Biri-biri tempatan"),
+    product(6, 8, "real/cube.jpg", "Kiub", "Potong dadu. Kari, sup. 320g sepeket.", tag="Biri-biri tempatan"),
+    product(7, 8, "real/chump.jpg", "Pinggul (chump)", "Antara loin dan kaki. Bakar, goreng, panggang.", tag="Biri-biri tempatan"),
+    end(8, 8, "Halal · Dari rangkaian ladang kami", 'Nak senarai<br>harga penuh?', "DM &ldquo;KAMBING&rdquo;",
         "Atau WhatsApp +60 13-248 1071"),
 ]
 
@@ -275,12 +275,12 @@ POSTS["P08-kolesterol"] = lambda: [
 # P10 — Panduan potongan (7)
 POSTS["P10-panduan-potongan"] = lambda: [
     cover(1, 7, "Panduan · " + TAG, 'Save ni sebelum beli kambing <span class="accent">lagi.</span>',
-          "Setiap potongan ada tempat dia. Ni panduan dari ladang kami.", "l", photo="lamb-mix.jpg"),
-    product(2, 7, "lamb-loin.jpg", "Loin", "Panggang, goreng lada hitam.", tag="Kurang lemak"),
-    product(3, 7, "mutton-legs.jpg", "Kaki", "Bakar, sup, masak perlahan.", tag="Kurang lemak"),
-    product(4, 7, "lamb-shoulder.jpg", "Bahu", "Kurma, masak lemak.", tag="Lemak sederhana"),
-    product(5, 7, "mutton-rack.jpg", "Rack", "Paling sedap dibakar. Untuk majlis istimewa.", tag="Paling berlemak"),
-    product(6, 7, "mutton-cubes.jpg", "Kiub", "Bergantung pada bahagian. Kari, sup.", tag="Lemak: bergantung"),
+          "Setiap potongan ada tempat dia. Ni panduan ringkas dari kami.", "l", photo="lamb-mix.jpg"),
+    product(2, 7, "real/loin.jpg", "Loin", "Panggang, goreng lada hitam.", tag="Kurang lemak"),
+    product(3, 7, "real/leg.jpg", "Kaki", "Bakar, sup, masak perlahan.", tag="Kurang lemak"),
+    product(4, 7, "real/shoulder.jpg", "Bahu", "Kurma, masak lemak.", tag="Lemak sederhana"),
+    product(5, 7, "real/rack.jpg", "Rack", "Paling sedap dibakar. Untuk majlis istimewa.", tag="Paling berlemak"),
+    product(6, 7, "real/cube.jpg", "Kiub", "Bergantung pada bahagian. Kari, sup.", tag="Lemak: bergantung"),
     checklist(7, 7, "Lemak kambing bukan musuh", 'Lepas dah pilih potongan:',
               ["Simpan lemak kambing, guna untuk tumis", "Elak minyak biji: soya, jagung, kanola, bunga matahari", "Kawal garam, tambah sayur &amp; ulam"],
               theme="dark", size="m", note="Lemak haiwan bawa vitamin A, D, E &amp; K yang larut lemak, dan lebih stabil bila dimasak."),
@@ -289,8 +289,8 @@ POSTS["P10-panduan-potongan"] = lambda: [
 # P12 — Lean Lamb cover (single)
 POSTS["P12-pakej-lean-lamb-cover"] = lambda: [
     '<div class="slide" style="padding:0"><div class="split" style="height:640px">'
-    f'<div style="background:url({IMG}/lamb-loin.jpg) center/cover"></div>'
-    f'<div style="background:url({IMG}/mutton-legs.jpg) center/cover"></div></div>'
+    f'<div style="background:url({IMG}/real/loin.jpg) right bottom/cover"></div>'
+    f'<div style="background:url({IMG}/real/leg.jpg) right bottom/cover"></div></div>'
     '<div class="dark" style="height:710px;padding:48px 88px 0;display:flex;flex-direction:column">'
     '<div class="kicker">Azam 2027 · ' + TAG + '</div><div class="rule" style="margin:24px 0 28px"></div>'
     '<h1 class="m">Pakej<br><span class="accent">Lean Lamb.</span></h1>'

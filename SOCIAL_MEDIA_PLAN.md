@@ -138,20 +138,20 @@ Repeat the pattern for weeks 5–8 using the **idea bank** in section 4.
 ---
 
 ### Post 5 — PROMO: Local lamb, less than 1 month from slaughter 🛒
-**Format:** Product carousel · **Images:** `images/products/` — real/loin, real/shoulder, real/leg, real/rack, real/cube (our own photos of the raw cuts), meatballs (note: lamb-mince.jpg and shabu-shabu.jpg are BEEF products, so don't use them in lamb posts)
+**Format:** Product carousel · **Images:** `images/products/` — real/loin, real/shoulder, real/leg, real/rack, real/cube, real/chump (our own photos of the raw cuts) (note: meatballs.jpg, lamb-mince.jpg and shabu-shabu.jpg are BEEF products, so don't use them in lamb posts)
 **Lead with education, then sell.**
 
 **MS caption:**
 > Tahukah anda? Kebanyakan daging kambing di Malaysia & Singapura diimport dan dibekukan berbulan-bulan sebelum sampai ke dapur anda. 🚢❄️
-> Daging biri-biri kami datang dari ladang Desaru dalam rangkaian ladang kami, ladang biri-biri terbesar dan paling mapan di Malaysia. Dijual sejuk beku, dan sampai kepada anda kurang sebulan dari sembelihan.
+> Daging biri-biri kami datang dari ladang Desaru dalam rangkaian ladang kami, salah satu ladang biri-biri terbesar di Malaysia. Dijual sejuk beku, dan sampai kepada anda kurang sebulan dari sembelihan.
 > ✅ Tak bau hamis
 > ✅ Halal, disembelih ikut syarak
-> ✅ Terus dari ladang, tiada orang tengah
-> Pilihan: loin, bahu, kaki, rack, kiub, bebola daging & banyak lagi.
+> ✅ Ambil sendiri kat JB atau delivery dalam Johor
+> Pilihan: loin, bahu, kaki, rack, kiub, pinggul & banyak lagi.
 > 💬 WhatsApp +60 13-248 1071 atau order di baniibrahimfarms.com/order
 
 **EN caption:**
-> Most lamb in Malaysia and Singapore is imported and frozen for months. Ours comes from local, naturally fed sheep, sold frozen and in your kitchen less than a month from slaughter. No gamey smell, halal, straight from the farm. Loin, shoulder, leg, rack, cubes, meatballs and more. WhatsApp +60 13-248 1071 to order. 🇲🇾🇸🇬
+> Most lamb in Malaysia and Singapore is imported and frozen for months. Ours comes from the Desaru farm in our farm network, one of Malaysia's largest sheep farms, sold frozen and in your kitchen less than a month from slaughter. No gamey smell, halal. Loin, shoulder, leg, rack, cubes, chump and more. WhatsApp +60 13-248 1071 to order. 🇲🇾🇸🇬
 
 **Hashtags:** #DagingBiriBiri #HalalLamb #LambJohor #LambSingapore #BaniIbrahimFarms
 
