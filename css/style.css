@@ -404,39 +404,20 @@ img { max-width: 100%; display: block; }
 /* ── ABOUT ── */
 .about-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 64px;
-  align-items: center;
+  grid-template-columns: minmax(0, 1.45fr) minmax(240px, 0.7fr);
+  gap: 48px;
+  align-items: start;
 }
 
-.about-image-placeholder {
-  background: linear-gradient(135deg, var(--green) 0%, var(--green-light) 100%);
-  border-radius: 8px;
-  height: 420px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  color: rgba(255,255,255,0.6);
-  font-size: 64px;
-  gap: 16px;
-  position: relative;
-  overflow: hidden;
-}
-
-.about-image-placeholder p {
-  font-size: 13px;
-  font-family: var(--font-text);
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  color: rgba(255,255,255,0.75);
+.about-copy .section-title {
+  margin-bottom: 20px;
 }
 
 .about-stats {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 16px;
-  margin-top: 32px;
+  margin-top: 0;
 }
 
 .stat-card {
@@ -739,8 +720,8 @@ footer {
 @media (max-width: 900px) {
   .services-grid { grid-template-columns: repeat(2, 1fr); }
   .why-grid { grid-template-columns: repeat(2, 1fr); }
-  .about-grid { grid-template-columns: 1fr; }
-  .about-image-placeholder { height: 280px; }
+  .about-grid { grid-template-columns: 1fr; gap: 32px; }
+  .about-stats { grid-template-columns: 1fr 1fr; }
   .nav-links { display: none; }
   .nav-hamburger { display: flex; }
   .lang-toggle { display: none; }
@@ -763,7 +744,6 @@ footer {
   .hero-content { padding: 0; }
   .steps-grid { gap: 10px; }
   .step-card { padding: 24px 20px; }
-  .testi-grid { gap: 16px; }
   .qa-grid { gap: 12px; }
 }
 
@@ -995,61 +975,6 @@ footer {
 @media (max-width: 900px) {
   .os-grid { grid-template-columns: 1fr; gap: 36px; }
   .os-network-banner { flex-direction: column; align-items: flex-start; }
-}
-
-/* ── TESTIMONIALS ── */
-.testi-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-  margin-top: 48px;
-}
-
-.testi-card {
-  background: rgba(255,255,255,0.07);
-  border: 1px solid rgba(255,255,255,0.1);
-  border-radius: 8px;
-  padding: 32px 28px;
-}
-
-.testi-stars {
-  color: var(--tallow);
-  font-size: 18px;
-  letter-spacing: 2px;
-  margin-bottom: 16px;
-}
-
-.testi-quote {
-  font-size: 15px;
-  color: rgba(255,255,255,0.85);
-  line-height: 1.8;
-  margin-bottom: 20px;
-  font-style: italic;
-}
-
-.testi-author {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-}
-
-.testi-name {
-  font-size: 14px;
-  font-weight: 700;
-  color: var(--tallow);
-}
-
-.testi-label {
-  font-size: 12px;
-  color: rgba(255,255,255,0.7);
-}
-
-@media (max-width: 900px) {
-  .testi-grid { grid-template-columns: 1fr; }
-}
-
-@media (max-width: 600px) {
-  .testi-grid { gap: 16px; }
 }
 
 /* ── FLOATING WHATSAPP ── */

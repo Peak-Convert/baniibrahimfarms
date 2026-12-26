@@ -280,7 +280,7 @@ Each service needs its own page for keyword targeting. Build these as individual
 - [x] Title tag updated with year — "Bani Ibrahim Farms — Halal Livestock Farm Johor | Aqiqah & Qurban 2027" ✅ 2026-09-19
 - [x] Meta description includes "Gunung Pulai" + primary service keywords ✅
 - [x] `dateModified` in WebPage schema on all pages, updated to 2026-09-19 ✅
-- [ ] Add `hreflang` tags for EN/MS versions (once separate URL structure decided)
+- [x] Add `hreflang` tags for EN/MS versions ✅ 2026-12-26 — reciprocal `en` / `ms` / `x-default` on homepage (bilingual URL), paired service pages, and paired blog posts. Canonical URLs match the language self-reference.
 
 ### 2.3 Heading Structure
 - [ ] Add explicit `<h2>` for each section (currently some are styled divs)
@@ -345,8 +345,8 @@ Consider separate `/ms/` subpages or a language subdirectory for Malay SEO:
 ## Phase 5 — Technical SEO (Priority: MEDIUM)
 
 ### 5.1 Performance
-- [ ] Add lazy loading to all images (`loading="lazy"`)
-- [ ] Compress images when added (target <100KB per image, WebP format)
+- [x] Add lazy loading to all images (`loading="lazy"`) ✅ 2026-12-26 — below-the-fold images use `loading="lazy"` and `decoding="async"`; navbar logos stay eager
+- [x] Compress images when added ✅ 2026-12-26 — product JPEGs recompressed and resized for retina card display; WebP conversion still optional
 - [ ] Add `<link rel="preload">` for Google Fonts
 - [ ] Test Core Web Vitals via PageSpeed Insights once live
 

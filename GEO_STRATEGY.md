@@ -47,7 +47,7 @@ Use these when writing any new page, meta or schema. They replace older claims i
 - [x] Event schema — Qurban 2027 on qurban-johor.html ✅ 2026-09-19
 - [x] WebSite schema with SearchAction on homepage ✅ 2026-09-19
 - [x] BreadcrumbList on all subpages + blog ✅ 2026-09-12
-- [x] Testimonials section on homepage (social proof, 3 quotes) ✅ 2026-10-17
+- [x] Testimonials section on homepage (social proof, 3 quotes) ✅ 2026-10-17 — later removed because the quotes were placeholders, not real customer reviews
 - [x] AboutPage schema — about.html ✅ 2026-10-17
 - [x] `blog/aqiqah-vs-qurban.html` — EN comparison guide with FAQPage + Speakable ✅ 2026-10-17
 - [x] `blog/cara-pilih-kambing.html` — HowTo + Article + FAQPage schema ✅ 2026-10-24
@@ -72,7 +72,8 @@ Use these when writing any new page, meta or schema. They replace older claims i
 - [x] Em dashes removed site-wide — zero em dashes across all HTML pages ✅ 2026-11-01 (commit 9555e16)
 - [x] Mobile CSS added to proses-aqiqah.html — HowTo steps stack on ≤480px ✅ 2026-11-01 (commit 9555e16)
 - [x] sitemap.xml updated to 17 URLs ✅ 2026-11-01 (commit 9555e16)
-- [ ] Replace 3 placeholder testimonials with real customer WhatsApp quotes
+- [x] Placeholder testimonials removed from the live homepage ✅ 2026-12-26 — do not republish quotes until real customer WhatsApp or GBP reviews are collected
+- [ ] Add a testimonials section only after real customer WhatsApp quotes are collected
 - [ ] Farm owner name + photo for about.html
 - [ ] Product schemas (susu-kambing, sayur-segar, beli-kambing) — re-add once price ranges + farm photos provided
 - [ ] AggregateRating schema — pending 5+ Google Business Profile reviews
@@ -403,8 +404,8 @@ Each article should have `Article` + `HowTo` or `FAQPage` schema:
 Google and AI models weight content from demonstrably experienced, authoritative sources.
 
 ### 4.1 Reviews & Testimonials
-- [x] Add testimonial section to homepage ✅ 2026-10-17 (3 customer quotes, bilingual)
-- [ ] Collect WhatsApp testimonials from past customers (to replace placeholder quotes)
+- [x] Placeholder testimonial section removed from homepage ✅ 2026-12-26 (fabricated quotes must not stay live)
+- [ ] Collect WhatsApp testimonials from past customers before adding a testimonials section
 - [ ] Add `AggregateRating` schema once 5+ real reviews collected
 - [ ] Encourage Google Business Profile reviews
 
@@ -431,7 +432,7 @@ All foundation GEO work complete. 26 pages live. Remaining actions:
 
 | Action | Impact | Effort | Status |
 |--------|--------|--------|--------|
-| Replace 3 placeholder testimonials with real WhatsApp quotes | High | Low | Pending (client) |
+| Collect real WhatsApp quotes before restoring a testimonials section | High | Low | Pending (client) |
 | AggregateRating schema — need 5+ GBP reviews | High | Low | Pending (client) |
 | GBP photos (farm, goats, slaughter area) | High | Low | Pending (client) |
 | Facebook/Instagram/TikTok `sameAs` links in schema | Medium | Low | Pending (client) |
