@@ -26,7 +26,9 @@
 
 ### Messaging rules (match SEO_STRATEGY.md)
 - ✅ "naturally fed", "farm-grown feed", "not dedak-only", "sold frozen, less than 1 month from slaughter", "no gamey smell" (EN) / "tak bau hamis" (MS)
+- ✅ Desaru partner farm: "the Desaru farm in our farm network, one of Malaysia's largest sheep farms" · MS "salah satu ladang biri-biri terbesar di Malaysia"
 - ❌ Never say "grass-fed", "fresh lamb"/"daging segar", "never frozen", "no dedak", Omega-3/CLA claims
+- ❌ Never say "Malaysia's largest", "most established"/"paling mapan", and never name the partner farm
 - ❌ Never say lamb *lowers* blood pressure or *cures* anything. We say it doesn't cause it **on its own**, and that it's nutritious in sensible portions.
 - ⚕️ Health posts end with a short line: *"Ada darah tinggi? Ikut nasihat doktor anda."* / *"Have high blood pressure? Follow your doctor's advice."* This protects credibility and avoids looking like medical claims.
 - 🔍 Before posting any number, check it against the source noted in the post.
