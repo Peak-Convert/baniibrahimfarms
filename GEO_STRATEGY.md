@@ -189,6 +189,7 @@ Use these when writing any new page, meta or schema. They replace older claims i
   - noindex on order.html — signals to crawlers that checkout page is not content, reducing crawl waste.
   - Target AI queries added: "lamb price malaysia 2027", "how much does a whole lamb cost in malaysia", "kambing utuh untuk kenduri berapa orang", "beli kambing utuh johor".
 - [x] Weekly SEO/GEO optimisation ✅ 2026-12-28: short citeable answers, matching FAQ schema, and clearer WhatsApp or Orderla paths on the qurban price guide, biri-biri aqiqah price guide, lamb and mutton price guide, and Malay aqiqah booking page. Goat milk pages unchanged pending owner confirmation.
+- [x] Bing snapshot ✅ 2026-12-28: 28-day Bing had 1 click and 21 impressions. Bing AI cited `/blog/is-lamb-meat-healthy` 5 times, plus the Singapore vegetables article and homepage once each. Lamb-cut pages now answer rack, loin and shoulder purchases in Johor Bahru, and the cited lamb article links to those pages and Orderla.
 - [x] CTR fixes — aqiqah-vs-qurban + beli-kambing-johor ✅ 2026-11-15 (commits ca42efd + 2a84a84, session 4d):
   - blog/aqiqah-vs-qurban: "Qurbani" spelling added to title/H1/meta/schema. Targets EN-audience "aqiqah vs qurbani" query cluster.
   - beli-kambing-johor: title truncation fixed (90 → 67 chars), "Johor Bahru" + "Makan Rumput" in title. Visible price table added — was schema-only before, now scannable on page. Links added to both grass-fed articles. IndexNow submitted.
