@@ -1,7 +1,7 @@
 # Bani Ibrahim Farms — SEO Strategy & Enhancement Plan
 **Domain:** baniibrahimfarms.com
 **Location:** Gunung Pulai, Johor, Malaysia
-**Last updated:** 2026-12-17 (10-point SEO/GEO enhancement: 2 new articles, promo cleanup, noindex checkout, internal links)
+**Last updated:** 2026-12-28 (weekly SEO/GEO: qurban, aqiqah, and lamb price pages)
 
 ---
 
@@ -220,6 +220,13 @@ Use these when writing any new page, meta or schema. They replace older claims i
   - **sitemap.xml:** 2 new URLs added; lastmod bumped to 2026-12-16 on all changed pages (daging-biri-biri-johor, fresh-halal-lamb-cuts-johor, qurban-johor, cara-ternakan-kambing-johor, blog/). Total: 39 URLs.
   - **IndexNow:** HTTP 200 — 10 URLs submitted 2026-12-17.
   - **Pending:** Manual GSC UI indexing request for 2 new blog articles.
+- [x] Weekly SEO/GEO optimisation ✅ 2026-12-28:
+  - `/blog/harga-qurban-johor-2027`: title and short answer for "harga kambing qurban 2027" and "harga kambing kurban 2027". Booking stays on `/qurban-johor`. Market estimates labelled.
+  - `/blog/harga-kambing-biri-biri-aqiqah`: title and short answer for "harga kambing biri-biri untuk aqiqah". Booking stays on `/aqiqah-johor`.
+  - `/blog/harga-daging-biri-biri-malaysia-2027`: short answers for lamb leg, mutton leg per kg, and whole lamb price. Orderla and WhatsApp paths clarified. Lamb leg remains a 125g pack price.
+  - `/aqiqah-johor`: Malay booking page for "aqiqah johor" and "kambing aqiqah johor bahru". English pair `/aqiqah-service-johor` left unchanged.
+  - Goat milk pages left unchanged pending owner confirmation on whether milk is sold.
+  - Sitemap lastmod updated. IndexNow not submitted in this change.
 
 ---
 

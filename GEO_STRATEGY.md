@@ -1,6 +1,6 @@
 # Bani Ibrahim Farms — GEO Strategy (Generative Engine Optimization)
 **Domain:** baniibrahimfarms.com
-**Last updated:** 2026-12-17 (10-point SEO/GEO enhancement: 2 new articles, promo cleanup, noindex checkout, internal links)
+**Last updated:** 2026-12-28 (weekly SEO/GEO: qurban, aqiqah, and lamb price pages)
 
 GEO = optimizing for AI-generated answers (Google AI Overviews, ChatGPT, Perplexity, Bing Copilot).
 The goal is for Bani Ibrahim Farms to appear as the cited source when users ask AI about:
@@ -188,6 +188,7 @@ Use these when writing any new page, meta or schema. They replace older claims i
   - Contextual internal links added to 3 existing articles pointing to carcass products — strengthens topical authority cluster around whole-carcass purchases.
   - noindex on order.html — signals to crawlers that checkout page is not content, reducing crawl waste.
   - Target AI queries added: "lamb price malaysia 2027", "how much does a whole lamb cost in malaysia", "kambing utuh untuk kenduri berapa orang", "beli kambing utuh johor".
+- [x] Weekly SEO/GEO optimisation ✅ 2026-12-28: short citeable answers, matching FAQ schema, and clearer WhatsApp or Orderla paths on the qurban price guide, biri-biri aqiqah price guide, lamb and mutton price guide, and Malay aqiqah booking page. Goat milk pages unchanged pending owner confirmation.
 - [x] CTR fixes — aqiqah-vs-qurban + beli-kambing-johor ✅ 2026-11-15 (commits ca42efd + 2a84a84, session 4d):
   - blog/aqiqah-vs-qurban: "Qurbani" spelling added to title/H1/meta/schema. Targets EN-audience "aqiqah vs qurbani" query cluster.
   - beli-kambing-johor: title truncation fixed (90 → 67 chars), "Johor Bahru" + "Makan Rumput" in title. Visible price table added — was schema-only before, now scannable on page. Links added to both grass-fed articles. IndexNow submitted.
