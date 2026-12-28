@@ -1,7 +1,7 @@
 # Bani Ibrahim Farms — SEO Strategy & Enhancement Plan
 **Domain:** baniibrahimfarms.com
 **Location:** Gunung Pulai, Johor, Malaysia
-**Last updated:** 2026-12-17 (10-point SEO/GEO enhancement: 2 new articles, promo cleanup, noindex checkout, internal links)
+**Last updated:** 2026-12-28 (weekly SEO/GEO: qurban, aqiqah, and lamb price pages)
 
 ---
 
@@ -220,6 +220,20 @@ Use these when writing any new page, meta or schema. They replace older claims i
   - **sitemap.xml:** 2 new URLs added; lastmod bumped to 2026-12-16 on all changed pages (daging-biri-biri-johor, fresh-halal-lamb-cuts-johor, qurban-johor, cara-ternakan-kambing-johor, blog/). Total: 39 URLs.
   - **IndexNow:** HTTP 200 — 10 URLs submitted 2026-12-17.
   - **Pending:** Manual GSC UI indexing request for 2 new blog articles.
+- [x] Weekly SEO/GEO optimisation ✅ 2026-12-28:
+  - `/blog/harga-qurban-johor-2027`: title and short answer for "harga kambing qurban 2027" and "harga kambing kurban 2027". Booking stays on `/qurban-johor`. Market estimates labelled.
+  - `/blog/harga-kambing-biri-biri-aqiqah`: title and short answer for "harga kambing biri-biri untuk aqiqah". Booking stays on `/aqiqah-johor`.
+  - `/blog/harga-daging-biri-biri-malaysia-2027`: short answers for lamb leg, mutton leg per kg, and whole lamb price. Orderla and WhatsApp paths clarified. Lamb leg remains a 125g pack price.
+  - `/aqiqah-johor`: Malay booking page for "aqiqah johor" and "kambing aqiqah johor bahru". English pair `/aqiqah-service-johor` left unchanged.
+  - Goat milk pages left unchanged pending owner confirmation on whether milk is sold.
+  - Sitemap lastmod updated. IndexNow not submitted in this change.
+- [x] Bing Webmaster Tools snapshot and lamb-cut follow-up ✅ 2026-12-28. Earlier weekly note that Bing data was unavailable is superseded by this export.
+  - 28 Nov to 25 Dec 2026: 1 click, 21 impressions. The only click was "tempah daging kambing biri biriyani", landing on `/blog/harga-kambing-biri-biri-aqiqah`.
+  - Other 28-day buyer queries, each 1 impression and 0 clicks: "harga daging kambing blackhead dorper", "harga kambing biri biri", "harga 1 ekor kambing biri biri qurban 2027", "goat meat farms near me".
+  - 28 Sep to 27 Dec 2026 also showed "goat meat johor", "ladang kambing johor", and "muslim retail meat johor bahru".
+  - Bing AI Performance: 7 citations. `/blog/is-lamb-meat-healthy` (5), `/blog/fresh-vegetables-johor-singapore` (1), homepage (1). No grounding queries.
+  - Follow-up: lamb rack, loin and shoulder answers near the top of `/fresh-halal-lamb-cuts-johor` and `/daging-biri-biri-johor`; cooking-meat link from the aqiqah price page to the Malay lamb cuts page; Orderla and lamb-cut links on the AI-cited lamb article; "ladang kambing johor" added to the live-sheep page keywords.
+  - `priceValidUntil` 2026-12-31 removed from product offers on both lamb pages. The field is optional, and no later end date was confirmed by the owner.
 
 ---
 
