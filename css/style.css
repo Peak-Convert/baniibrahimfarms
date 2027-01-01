@@ -363,6 +363,15 @@ img { max-width: 100%; display: block; }
 
 /* Accent only on the inline-highlighted word (e.g. "Care.") — keep the accent small */
 .hero h1 > span { color: var(--white); }
+/* The location badge sits inside the H1 so search engines read what the farm is; keep its pill look */
+.hero h1 > .hero-badge {
+  display: flex;
+  width: fit-content;
+  font-family: var(--font-text);
+  line-height: 1.6;
+  color: var(--gold);
+  text-shadow: none;
+}
 
 .hero-sub {
   font-size: 19px;
